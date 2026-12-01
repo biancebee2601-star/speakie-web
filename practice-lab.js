@@ -798,11 +798,15 @@ function submitPracticeSelfAssessment(status) { // 'completed' or 'needs_practic
   }
   if (typeof window.recordStudiedReviewItem === 'function') {
     const typeMap = { words: 'word', phrases: 'phrase', sentences: 'sentence', paragraphs: 'paragraph' };
+    const activeVariant = (step === 'sentences' && item.levels)
+      ? (item.levels[currentPracticeSentenceLevel] || item.levels.easy)
+      : null;
     window.recordStudiedReviewItem({
       id: itemId,
       type: typeMap[step] || 'word',
       sound: soundKey,
-      text: item.word || item.phrase || item.sentence || item.text || '',
+      text: activeVariant ? activeVariant.text : (item.word || item.phrase || item.sentence || item.text || ''),
+      audio: (step === 'sentences' || step === 'paragraphs') ? (activeVariant ? activeVariant.audio : (item.audio || null)) : null,
       ipa: item.ipa || sMeta.symbol,
       meaning: item.meaning || '',
       level: item.level || 'B1',
