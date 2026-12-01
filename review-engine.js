@@ -88,8 +88,66 @@ class SpeaKieReviewEngine {
   // 2. TỔNG HỢP & LỌC NGHIÊM NGẶT DỮ LIỆU ĐÃ HỌC TỪ 5 THẺ (WORDS, PHRASES, SENTENCES, PARAGRAPHS, PRACTICE)
   // TUYỆT ĐỐI KHÔNG LẤY BÀI CHƯA HỌC / CHƯA HOÀN THÀNH!
   // ==========================================================================
+  // Xây dựng danh mục chuẩn của toàn bộ 5 Topics mới đã upload (Daily Routine, Health, Technology, Music & Sound, Transportation)
+  // Dùng để lọc bỏ dữ liệu demo Travel cũ và gắn đúng file .mp3 gốc cho từng câu/đoạn
+  getValid5TopicsTextIndex() {
+    if (this._valid5TopicsIndex) return this._valid5TopicsIndex;
+    const idx = new Map();
+    const norm = (s) => String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
+    const catalog = window.SPEAKIE_TOPICS_CATALOG || {};
+
+    Object.values(catalog).forEach(topic => {
+      const tName = topic.name || topic.id;
+      if (topic.soundsData) {
+        Object.entries(topic.soundsData).forEach(([sKey, sd]) => {
+          (sd.words || []).forEach(w => {
+            if (w.word) idx.set(norm(w.word), { type: 'word', sound: sKey, text: w.word, ipa: w.ipa || '', audio: null, topicName: tName });
+          });
+          (sd.phrases || []).forEach(p => {
+            if (p.phrase) idx.set(norm(p.phrase), { type: 'phrase', sound: sKey, text: p.phrase, ipa: p.ipa || '', audio: null, topicName: tName });
+          });
+          (sd.sentences || []).forEach(g => {
+            ['easy', 'medium', 'hard'].forEach(lvl => {
+              if (g[lvl]?.text) idx.set(norm(g[lvl].text), { type: 'sentence', sound: sKey, text: g[lvl].text, ipa: '', audio: g[lvl].audio || null, topicName: tName });
+            });
+          });
+          (sd.paragraphs || []).forEach(p => {
+            ['easy', 'medium', 'hard'].forEach(lvl => {
+              if (p[lvl]?.text) idx.set(norm(p[lvl].text), { type: 'paragraph', sound: sKey, text: p[lvl].text, ipa: '', audio: p[lvl].audio || null, topicName: tName });
+            });
+          });
+        });
+      }
+      const pc = topic.practiceCurriculum;
+      if (pc) {
+        (pc.level1_words || []).forEach(w => {
+          if (w.word) idx.set(norm(w.word), { type: 'word', sound: w.sound, text: w.word, ipa: w.ipa || '', audio: null, topicName: tName });
+        });
+        (pc.level2_phrases || []).forEach(p => {
+          if (p.phrase) idx.set(norm(p.phrase), { type: 'phrase', sound: p.sound, text: p.phrase, ipa: p.ipa || '', audio: null, topicName: tName });
+        });
+        (pc.level3_sentences || []).forEach(g => {
+          if (g.text) idx.set(norm(g.text), { type: 'sentence', sound: g.sound, text: g.text, ipa: '', audio: g.audio || null, topicName: tName });
+          if (g.levels) {
+            ['easy', 'medium', 'hard'].forEach(lvl => {
+              if (g.levels[lvl]?.text) idx.set(norm(g.levels[lvl].text), { type: 'sentence', sound: g.sound, text: g.levels[lvl].text, ipa: '', audio: g.levels[lvl].audio || null, topicName: tName });
+            });
+          }
+        });
+        (pc.level4_paragraphs || []).forEach(p => {
+          if (p.text) idx.set(norm(p.text), { type: 'paragraph', sound: p.sound, text: p.text, ipa: '', audio: p.audio || null, topicName: tName });
+        });
+      }
+    });
+
+    this._valid5TopicsIndex = idx;
+    return idx;
+  }
+
   collectStudiedItemsFromAll5Tabs() {
     const itemMap = new Map();
+    const validIndex = this.getValid5TopicsTextIndex();
+    const norm = (s) => String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
     const typeMeta = {
       word: { label: 'Word', icon: '🔤' },
       phrase: { label: 'Phrase', icon: '💬' },
@@ -99,9 +157,14 @@ class SpeaKieReviewEngine {
 
     const addItem = (raw) => {
       if (!raw || !raw.text || !String(raw.text).trim()) return;
-      const cleanSound = String(raw.sound || 'z').replace(/\//g, '').trim().toLowerCase();
-      const cleanType = String(raw.type || 'word').trim().toLowerCase();
       const cleanText = String(raw.text).trim();
+      const canonical = validIndex.get(norm(cleanText));
+      // CHỈ lấy các bài thuộc 5 Topics mới đã upload (loại sạch dữ liệu demo Travel cũ trong cache nếu còn sót)
+      if (validIndex.size > 0 && !canonical) return;
+
+      const cleanSound = String(canonical?.sound || raw.sound || 'z').replace(/\//g, '').trim().toLowerCase();
+      const cleanType = String(canonical?.type || raw.type || 'word').trim().toLowerCase();
+      const resolvedAudio = canonical?.audio || raw.audio || this.resolveUploadedAudioPath(cleanText) || null;
       const normKey = `${cleanType}__${cleanSound}__${cleanText.toLowerCase()}`;
       const meta = typeMeta[cleanType] || typeMeta.word;
 
@@ -112,7 +175,8 @@ class SpeaKieReviewEngine {
         existing.mistakeCount = Math.max(existing.mistakeCount || 0, raw.mistakeCount || 0);
         existing.studiedAt = Math.max(existing.studiedAt || 0, raw.studiedAt || 0);
         existing.lastReviewedAt = Math.max(existing.lastReviewedAt || 0, raw.lastReviewedAt || 0);
-        if (raw.ipa && !existing.ipa) existing.ipa = raw.ipa;
+        if (resolvedAudio && !existing.audio) existing.audio = resolvedAudio;
+        if ((canonical?.ipa || raw.ipa) && !existing.ipa) existing.ipa = canonical?.ipa || raw.ipa;
         if (raw.meaning && !existing.meaning) existing.meaning = raw.meaning;
         if (raw.priorityReason && !existing.priorityReason) existing.priorityReason = raw.priorityReason;
         return;
@@ -126,10 +190,10 @@ class SpeaKieReviewEngine {
         typeIcon: meta.icon,
         sound: cleanSound,
         soundSymbol: `/${cleanSound}/`,
-        text: cleanText,
-        ipa: raw.ipa || '',
-        audio: raw.audio || null,
-        meaning: raw.meaning || '',
+        text: canonical?.text || cleanText,
+        ipa: canonical?.ipa || raw.ipa || '',
+        audio: resolvedAudio,
+        meaning: raw.meaning || canonical?.topicName || '',
         level: raw.level || 'B1',
         source: raw.source || 'learn',
         studiedAt: raw.studiedAt || Date.now() - 86400000,
@@ -141,7 +205,7 @@ class SpeaKieReviewEngine {
       });
     };
 
-    // Nguồn 1: Kho mục đã học trực tiếp từ 5 thẻ (Words, Phrases, Sentences, Paragraphs, Practice)
+    // Nguồn 1: Kho mục đã học trực tiếp từ 5 thẻ (Words, Phrases, Sentences, Paragraphs, Practice) thuộc 5 Topics mới
     try {
       const studiedList = (typeof window.getStudiedReviewItems === 'function')
         ? window.getStudiedReviewItems()
@@ -149,15 +213,16 @@ class SpeaKieReviewEngine {
       studiedList.forEach(it => addItem(it));
     } catch (e) {}
 
-    // Nguồn 2: Tiến độ đã hoàn thành / đang luyện trong thẻ Practice (speaKie_practice_progress)
+    // Nguồn 2: Tiến độ đã hoàn thành / đang luyện trong thẻ Practice trên TẤT CẢ 5 Topics
     try {
       const prog = JSON.parse(localStorage.getItem('speaKie_practice_progress') || '{}');
-      if (typeof TRAVEL_PRACTICE_CURRICULUM !== 'undefined') {
+      const activePc = (typeof TRAVEL_PRACTICE_CURRICULUM !== 'undefined') ? TRAVEL_PRACTICE_CURRICULUM : null;
+      if (activePc) {
         const mapDefs = [
-          { list: TRAVEL_PRACTICE_CURRICULUM.level1_words || [], step: 'words', type: 'word', textFn: x => x.word },
-          { list: TRAVEL_PRACTICE_CURRICULUM.level2_phrases || [], step: 'phrases', type: 'phrase', textFn: x => x.phrase },
-          { list: TRAVEL_PRACTICE_CURRICULUM.level3_sentences || [], step: 'sentences', type: 'sentence', textFn: x => x.text },
-          { list: TRAVEL_PRACTICE_CURRICULUM.level4_paragraphs || [], step: 'paragraphs', type: 'paragraph', textFn: x => x.text }
+          { list: activePc.level1_words || [], step: 'words', type: 'word', textFn: x => x.word },
+          { list: activePc.level2_phrases || [], step: 'phrases', type: 'phrase', textFn: x => x.phrase },
+          { list: activePc.level3_sentences || [], step: 'sentences', type: 'sentence', textFn: x => x.text },
+          { list: activePc.level4_paragraphs || [], step: 'paragraphs', type: 'paragraph', textFn: x => x.text }
         ];
         mapDefs.forEach(({ list, step, type, textFn }) => {
           const bySoundIdx = {};
@@ -168,27 +233,47 @@ class SpeaKieReviewEngine {
             const itemId = `practice_${s}_${step}_${it.index || localIdx}`;
             const rec = prog[itemId];
             if (rec && (rec.status === 'completed' || rec.status === 'needs_practice')) {
-              addItem({
-                id: itemId,
-                type,
-                sound: s,
-                text: textFn(it),
-                audio: it.audio || null,
-                ipa: it.ipa || '',
-                meaning: it.meaning || '',
-                level: it.level || 'B1',
-                source: 'practice',
-                studiedAt: rec.updatedAt ? new Date(rec.updatedAt).getTime() : Date.now() - 3600000,
-                isNeedsPractice: rec.status === 'needs_practice',
-                mistakeCount: rec.status === 'needs_practice' ? 1 : 0
-              });
+              if (step === 'sentences' && it.levels) {
+                ['easy', 'medium', 'hard'].forEach(lvl => {
+                  if (it.levels[lvl]?.text) {
+                    addItem({
+                      id: `${itemId}_${lvl}`,
+                      type: 'sentence',
+                      sound: s,
+                      text: it.levels[lvl].text,
+                      audio: it.levels[lvl].audio || null,
+                      meaning: it.meaning || '',
+                      level: lvl.toUpperCase(),
+                      source: 'practice',
+                      studiedAt: rec.updatedAt ? new Date(rec.updatedAt).getTime() : Date.now() - 3600000,
+                      isNeedsPractice: rec.status === 'needs_practice',
+                      mistakeCount: rec.status === 'needs_practice' ? 1 : 0
+                    });
+                  }
+                });
+              } else {
+                addItem({
+                  id: itemId,
+                  type,
+                  sound: s,
+                  text: textFn(it),
+                  audio: it.audio || null,
+                  ipa: it.ipa || '',
+                  meaning: it.meaning || '',
+                  level: it.level || 'B1',
+                  source: 'practice',
+                  studiedAt: rec.updatedAt ? new Date(rec.updatedAt).getTime() : Date.now() - 3600000,
+                  isNeedsPractice: rec.status === 'needs_practice',
+                  mistakeCount: rec.status === 'needs_practice' ? 1 : 0
+                });
+              }
             }
           });
         });
       }
     } catch (e) {}
 
-    // Nguồn 3: Các chặng đã hoàn thành trong Study Streak (soundStageProgress: roadmap/travel)
+    // Nguồn 3: Các chặng đã hoàn thành trong Study Streak (Words, Phrases, Sentences 3 levels, Paragraphs 3 levels)
     try {
       const streak = (typeof window.getStreakData === 'function') ? window.getStreakData() : null;
       const stageProg = streak?.soundStageProgress || {};
@@ -206,13 +291,24 @@ class SpeaKieReviewEngine {
             sd.phrases.forEach((p, i) => addItem({ id: `rm_p_${sKey}_${i}`, type: 'phrase', sound: sKey, text: p.phrase, ipa: p.ipa || '', meaning: p.meaning || '', source: 'phrases' }));
           }
           if (st.sentences && Array.isArray(sd.sentences)) {
-            sd.sentences.forEach((s, i) => addItem({ id: `rm_s_${sKey}_${i}`, type: 'sentence', sound: sKey, text: s.sentence, ipa: s.ipa || '', meaning: s.meaning || '', source: 'sentences' }));
+            sd.sentences.forEach((g, i) => {
+              ['easy', 'medium', 'hard'].forEach(lvl => {
+                if (g[lvl]?.text) addItem({ id: `rm_s_${sKey}_${i}_${lvl}`, type: 'sentence', sound: sKey, text: g[lvl].text, audio: g[lvl].audio || null, meaning: g[lvl].meaning || '', source: 'sentences' });
+              });
+            });
+          }
+          if (st.paragraphs && Array.isArray(sd.paragraphs)) {
+            sd.paragraphs.forEach((p, i) => {
+              ['easy', 'medium', 'hard'].forEach(lvl => {
+                if (p[lvl]?.text) addItem({ id: `rm_pa_${sKey}_${i}_${lvl}`, type: 'paragraph', sound: sKey, text: p[lvl].text, audio: p[lvl].audio || null, meaning: p[lvl].translation || '', source: 'paragraphs' });
+              });
+            });
           }
         }
       });
     } catch (e) {}
 
-    // Nguồn 4: Personal Notebook (mục tự đánh giá sai hoặc được bạn bè Peer Check feedback cần luyện lại)
+    // Nguồn 4: Personal Notebook (mục tự đánh giá sai hoặc được bạn bè Peer Check feedback cần luyện lại thuộc 5 Topics mới)
     try {
       const rawNb = localStorage.getItem('speaKie_notebook');
       const nbList = rawNb ? JSON.parse(rawNb) : [];
@@ -226,6 +322,7 @@ class SpeaKieReviewEngine {
             type: inferredType,
             sound: (nb.sound || 'z').replace(/\//g, '').trim(),
             text: nb.word,
+            audio: this.resolveUploadedAudioPath(nb.word),
             ipa: nb.ipa || '',
             meaning: nb.meaning || '',
             level: nb.level || 'B1',
