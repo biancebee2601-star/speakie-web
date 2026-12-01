@@ -599,67 +599,21 @@ function formatEndingSoundInText(text, soundKey) {
   if (!text) return '';
 
   return text.split(' ').map(rawWord => {
-    const m = rawWord.match(/^(.*?)(\.|,|\?|!|:|;|—|"|\))?$/);
-    const wordCore = m ? m[1] : rawWord;
-    const punctuation = m ? (m[2] || '') : '';
+    const m = rawWord.match(/^([("'\u201C]*)([a-zA-Z0-9'-]+)([.,?!:;—"')\]\u201D]*)$/);
+    if (!m) return rawWord;
+    const prefix = m[1] || '';
+    const wordCore = m[2] || rawWord;
+    const punctuation = m[3] || '';
 
-    let formatted = wordCore;
-
-    if (soundKey === 'z') {
-      if (/se$/i.test(wordCore)) {
-        formatted = wordCore.replace(/se$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>se</b></u>');
-      } else if (/s$/i.test(wordCore)) {
-        formatted = wordCore.replace(/s$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>s</b></u>');
+    if (typeof window.matchWordEndingForSound === 'function') {
+      const hit = window.matchWordEndingForSound(wordCore, soundKey);
+      if (hit) {
+        return `${prefix}${hit.lead}<u style="text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2.5px; font-weight:900; color:#2563eb;"><b>${hit.ending}</b></u>${punctuation}`;
       }
-    } else if (soundKey === 's') {
-      if (/ce$/i.test(wordCore)) {
-        formatted = wordCore.replace(/ce$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>ce</b></u>');
-      } else if (/ss$/i.test(wordCore)) {
-        formatted = wordCore.replace(/ss$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>ss</b></u>');
-      } else if (/s$/i.test(wordCore)) {
-        formatted = wordCore.replace(/s$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>s</b></u>');
-      }
-    } else if (soundKey === 't') {
-      if (/ed$/i.test(wordCore)) {
-        formatted = wordCore.replace(/ed$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>ed</b></u>');
-      } else if (/t$/i.test(wordCore)) {
-        formatted = wordCore.replace(/t$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>t</b></u>');
-      }
-    } else if (soundKey === 'v') {
-      if (/ve$/i.test(wordCore)) {
-        formatted = wordCore.replace(/ve$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>ve</b></u>');
-      }
-    } else if (soundKey === 'k') {
-      if (/que$/i.test(wordCore)) {
-        formatted = wordCore.replace(/que$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>que</b></u>');
-      } else if (/ck$/i.test(wordCore)) {
-        formatted = wordCore.replace(/ck$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>ck</b></u>');
-      } else if (/k$/i.test(wordCore)) {
-        formatted = wordCore.replace(/k$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>k</b></u>');
-      } else if (/c$/i.test(wordCore)) {
-        formatted = wordCore.replace(/c$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>c</b></u>');
-      }
-    } else if (soundKey === 'dʒ') {
-      if (/dge$/i.test(wordCore)) {
-        formatted = wordCore.replace(/dge$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>dge</b></u>');
-      } else if (/ge$/i.test(wordCore)) {
-        formatted = wordCore.replace(/ge$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>ge</b></u>');
-      }
-    } else if (soundKey === 'l') {
-      if (/ll$/i.test(wordCore)) {
-        formatted = wordCore.replace(/ll$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>ll</b></u>');
-      } else if (/le$/i.test(wordCore)) {
-        formatted = wordCore.replace(/le$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>le</b></u>');
-      } else if (/l$/i.test(wordCore)) {
-        formatted = wordCore.replace(/l$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>l</b></u>');
-      }
-    } else if (soundKey === 'ʃ') {
-      if (/sh$/i.test(wordCore)) {
-        formatted = wordCore.replace(/sh$/i, '<u style="text-decoration:underline; font-weight:900; color:#2563eb;"><b>sh</b></u>');
-      }
+      return rawWord;
     }
 
-    return formatted + punctuation;
+    return rawWord;
   }).join(' ');
 }
 
