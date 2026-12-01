@@ -952,10 +952,59 @@ class SpeaKieReviewEngine {
   // ==========================================================================
   // 9. NATIVE AUDIO & RECORDING HELPERS
   // ==========================================================================
+  // Tra cứu chính xác đường dẫn file .mp3 đã upload trong audio/topics/... theo nội dung text (khớp 100% cho mọi Sentence & Paragraph của cả 5 Topics)
+  resolveUploadedAudioPath(text) {
+    if (!text || typeof window.SPEAKIE_TOPICS_CATALOG === 'undefined') return null;
+    if (!this._uploadedAudioLookup) {
+      const map = new Map();
+      const norm = (s) => String(s || '').trim().toLowerCase().replace(/\s+/g, ' ');
+      Object.values(window.SPEAKIE_TOPICS_CATALOG).forEach(topic => {
+        // 1. Learn Sentences & Paragraphs
+        if (topic.soundsData) {
+          Object.values(topic.soundsData).forEach(sd => {
+            (sd.sentences || []).forEach(g => {
+              ['easy', 'medium', 'hard'].forEach(lvl => {
+                if (g[lvl]?.text && g[lvl]?.audio) {
+                  map.set(norm(g[lvl].text), g[lvl].audio);
+                }
+              });
+            });
+            (sd.paragraphs || []).forEach(p => {
+              ['easy', 'medium', 'hard'].forEach(lvl => {
+                if (p[lvl]?.text && p[lvl]?.audio) {
+                  map.set(norm(p[lvl].text), p[lvl].audio);
+                }
+              });
+            });
+          });
+        }
+        // 2. Practice Sentences (3 levels) & Paragraphs
+        const pc = topic.practiceCurriculum;
+        if (pc) {
+          (pc.level3_sentences || []).forEach(g => {
+            if (g.text && g.audio) map.set(norm(g.text), g.audio);
+            if (g.levels) {
+              ['easy', 'medium', 'hard'].forEach(lvl => {
+                if (g.levels[lvl]?.text && g.levels[lvl]?.audio) {
+                  map.set(norm(g.levels[lvl].text), g.levels[lvl].audio);
+                }
+              });
+            }
+          });
+          (pc.level4_paragraphs || []).forEach(p => {
+            if (p.text && p.audio) map.set(norm(p.text), p.audio);
+          });
+        }
+      });
+      this._uploadedAudioLookup = map;
+    }
+    const key = String(text).trim().toLowerCase().replace(/\s+/g, ' ');
+    return this._uploadedAudioLookup.get(key) || null;
+  }
+
   playNativeAudio(text, audioPath = null) {
     const curItem = this.sessionQueue && this.sessionQueue[this.currentIndex];
-    const isMediaType = curItem && (curItem.type === 'sentence' || curItem.type === 'paragraph');
-    const resolvedAudio = isMediaType ? (audioPath || curItem.audio || null) : null;
+    const resolvedAudio = audioPath || (curItem && curItem.audio) || this.resolveUploadedAudioPath(text) || null;
 
     if (resolvedAudio && typeof playModelAudioClip === 'function') {
       playModelAudioClip(resolvedAudio, text);
