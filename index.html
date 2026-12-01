@@ -4145,7 +4145,7 @@
                     </div>
                     <h4 style="font-size:1.15rem; font-weight:900;">Practice</h4>
                   </div>
-                  <p class="home-card-desc">Practice 8 target ending sounds through 4 levels: Words, Phrases, Sentences, and Paragraphs in Travel & Tourism topic.</p>
+                  <p class="home-card-desc">Practice 8 target ending sounds through 4 levels: Words, Phrases, Sentences, and Paragraphs across all 5 topics.</p>
                 </div>
                 <button class="home-card-btn" onclick="selectSection('practice')">
                   <span>Start Practice</span>
@@ -4291,10 +4291,12 @@
                     </svg>
                   </div>
                   <!-- Hidden transparent select overlay for 100% native picker support without duplicate arrow -->
-                  <select id="wordTopicSelect" onchange="changeWordTopic()" style="position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer;">
-                    <option value="travel" selected>🚗 Travel & Transport</option>
-                    <option value="daily">☕ Daily Life & Habits</option>
-                    <option value="tech">💻 Technology & Work</option>
+                  <select id="wordTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer;">
+                    <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
+                    <option value="environment">🌿 Topic 2: Environment</option>
+                    <option value="technology">💻 Topic 3: Technology</option>
+                    <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
+                    <option value="transportation">🚆 Topic 5: Transportation</option>
                   </select>
                 </div>
               </div>
@@ -4448,10 +4450,12 @@
                     </svg>
                   </div>
                   <!-- Hidden transparent select overlay for 100% native picker support without duplicate arrow -->
-                  <select id="phraseTopicSelect" onchange="changePhraseTopic()" style="position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer;">
-                    <option value="travel" selected>🚗 Travel & Transport</option>
-                    <option value="daily">☕ Daily Life & Habits</option>
-                    <option value="tech">💻 Technology & Work</option>
+                  <select id="phraseTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer;">
+                    <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
+                    <option value="environment">🌿 Topic 2: Environment</option>
+                    <option value="technology">💻 Topic 3: Technology</option>
+                    <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
+                    <option value="transportation">🚆 Topic 5: Transportation</option>
                   </select>
                 </div>
               </div>
@@ -4567,10 +4571,12 @@
               
               <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap;">
                 <!-- Topic Select for Sentences -->
-                <select id="sentenceTopicSelect" onchange="changeSentenceTopic()" style="padding:0.35rem 0.85rem; border-radius:var(--radius-full); border:1.5px solid var(--card-border); background:var(--card-bg); color:var(--text-main); font-weight:800; font-family:inherit; font-size:0.85rem;">
-                  <option value="travel" selected>🚗 Travel & Transport</option>
-                  <option value="daily">☕ Daily Life & Habits</option>
-                  <option value="tech">💻 Technology & Work</option>
+                <select id="sentenceTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="padding:0.35rem 0.85rem; border-radius:var(--radius-full); border:1.5px solid var(--card-border); background:var(--card-bg); color:var(--text-main); font-weight:800; font-family:inherit; font-size:0.85rem;">
+                  <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
+                  <option value="environment">🌿 Topic 2: Environment</option>
+                  <option value="technology">💻 Topic 3: Technology</option>
+                  <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
+                  <option value="transportation">🚆 Topic 5: Transportation</option>
                 </select>
 
                 <!-- 3 Level Pills for Sentences (Easy - Medium - Hard) -->
@@ -4663,10 +4669,12 @@
 
               <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap;">
                 <!-- Topic Select for Paragraphs -->
-                <select id="shadowTopicSelect" onchange="changeShadowingTopic()" style="padding:0.42rem 0.95rem; border-radius:var(--radius-full); border:1.5px solid var(--card-border); background:var(--card-bg); color:var(--text-main); font-weight:800; font-family:inherit; font-size:0.875rem;">
-                  <option value="travel" selected>🚗 Travel & Transport (Destination B1/B2)</option>
-                  <option value="daily">☕ Daily Routine & Habits (IELTS Part 1)</option>
-                  <option value="business">💼 Work & Technology</option>
+                <select id="shadowTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="padding:0.42rem 0.95rem; border-radius:var(--radius-full); border:1.5px solid var(--card-border); background:var(--card-bg); color:var(--text-main); font-weight:800; font-family:inherit; font-size:0.875rem;">
+                  <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
+                  <option value="environment">🌿 Topic 2: Environment</option>
+                  <option value="technology">💻 Topic 3: Technology</option>
+                  <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
+                  <option value="transportation">🚆 Topic 5: Transportation</option>
                 </select>
 
                 <!-- 3 Level Pills (Easy - Medium - Hard) -->
@@ -4764,16 +4772,22 @@
     <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1rem; margin-bottom:1.5rem;">
       <div>
         <h2 style="font-size:1.6rem; font-weight:900; color:var(--text-main); margin-bottom:0.35rem; display:flex; align-items:center; gap:0.6rem;">
-          <span>🎯 Practice Lab: 8 Sounds Curriculum (Travel & Tourism)</span>
+          <span id="practiceLabHeaderTitle">🎯 Practice Lab: 8 Sounds Curriculum (Daily Routine)</span>
           <span class="badge" style="background:#e0e7ff; color:#3730a3; font-size:0.75rem;">8 Ending Sounds Curriculum</span>
         </h2>
         <p style="font-size:0.95rem; color:var(--text-muted); margin:0;">
-          Practice 8 target ending sounds sequentially through <strong>Words → Phrases (Collocations & Phrasal Verbs) → Sentences → Paragraphs</strong>.
+          Practice 8 target ending sounds sequentially through <strong>Words → Phrases → Sentences → Paragraphs</strong>.
         </p>
       </div>
 
-      <div style="display:flex; align-items:center; gap:0.5rem; background:#eff6ff; border:1px solid #bfdbfe; padding:0.4rem 0.85rem; border-radius:var(--radius-full); font-weight:800; font-size:0.85rem; color:#1d4ed8;">
-        <span>Topic: Travel & Tourism</span>
+      <div style="display:flex; align-items:center; gap:0.5rem;">
+        <select id="practiceTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="background:#eff6ff; border:1.5px solid #bfdbfe; padding:0.45rem 0.95rem; border-radius:var(--radius-full); font-weight:800; font-size:0.85rem; color:#1d4ed8; font-family:inherit; cursor:pointer;">
+          <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
+          <option value="environment">🌿 Topic 2: Environment</option>
+          <option value="technology">💻 Topic 3: Technology</option>
+          <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
+          <option value="transportation">🚆 Topic 5: Transportation</option>
+        </select>
       </div>
     </div>
 
@@ -5398,7 +5412,7 @@
   </div>
 
   <!-- TRAVEL & TOURISM UNIFIED 8 SOUNDS CURRICULUM & PRACTICE LAB CONTROLLER -->
-<script src="travel-curriculum-data.js"></script>
+<script src="travel-curriculum-data.js?v=20261201_5topics"></script>
 <script src="practice-lab.js"></script>
   <script src="ocean-pool.js"></script>
   <script src="review-engine.js"></script>
@@ -5432,7 +5446,7 @@ function selectCurriculumTopic(topicId) {
   currentSentenceIndex = 0;
   currentParagraphIndex = 0;
 
-  // Cập nhật trạng thái active cho tất cả nút chọn Topic
+  // Cập nhật trạng thái active cho tất cả nút & dropdown chọn Topic ở mọi thẻ
   document.querySelectorAll('.speakie-topic-pill').forEach(btn => {
     const isAct = btn.getAttribute('data-topic-id') === topicId;
     btn.classList.toggle('active', isAct);
@@ -5440,6 +5454,13 @@ function selectCurriculumTopic(topicId) {
     btn.style.color = isAct ? '#ffffff' : '#1e3a8a';
     btn.style.borderColor = isAct ? '#2563eb' : '#bfdbfe';
   });
+  document.querySelectorAll('.speakie-topic-select').forEach(sel => {
+    if (sel.value !== topicId) sel.value = topicId;
+  });
+  const pracTitle = document.getElementById('practiceLabHeaderTitle');
+  if (pracTitle) {
+    pracTitle.textContent = `🎯 Practice Lab: 8 Sounds Curriculum (${topicObj.name})`;
+  }
 
   // Cập nhật các thẻ đang mở
   if (typeof loadSound === 'function') loadSound(currentSoundKey || 'z');
