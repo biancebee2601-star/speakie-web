@@ -8857,13 +8857,43 @@ function initSpeechEngine() {
  * - Với từ đơn: Ưu tiên phát âm thanh MP3 người bản xứ thật 100% (Google / Oxford Dictionary CDN).
  * - Với câu / cụm từ: Phát bằng Natural Reader Speech Engine tự nhiên, không bị robot.
  */
-function speakText(text, options = {}, onEndCallback = null) {
-  if (!text || typeof text !== 'string') return;
-  const cleanText = text.trim();
-  if (!cleanText) return;
+window._currentPlayingAudioKey = null;
+window._activeAudioTriggerBtn = null;
 
-  // Dừng bất kỳ âm thanh nào đang phát trước đó và hủy queue SpeechSynthesis ngay lập tức
-  if (activeNaturalAudio) {
+function restoreActiveAudioBtnUI() {
+  const btn = window._activeAudioTriggerBtn;
+  if (btn && btn.dataset && btn.dataset.origHtml) {
+    btn.innerHTML = btn.dataset.origHtml;
+    if (btn.dataset.origBg !== undefined) btn.style.background = btn.dataset.origBg;
+    delete btn.dataset.origHtml;
+    delete btn.dataset.origBg;
+  }
+  window._activeAudioTriggerBtn = null;
+  const sDisp = document.getElementById('sentenceDisplayText');
+  if (sDisp) sDisp.style.opacity = '1';
+  const pDisp = document.getElementById('shadowEnglishDisplay');
+  if (pDisp) pDisp.style.opacity = '1';
+}
+
+function setActiveAudioBtnPlaying(btnEl) {
+  restoreActiveAudioBtnUI();
+  if (!btnEl || btnEl.tagName !== 'BUTTON') return;
+  btnEl.dataset.origHtml = btnEl.innerHTML;
+  btnEl.dataset.origBg = btnEl.style.background || '';
+  btnEl.style.background = '#ef4444';
+  btnEl.innerHTML = '<span>⏹ Stop Audio</span>';
+  window._activeAudioTriggerBtn = btnEl;
+}
+
+function stopAllSpeaKieAudio() {
+  if (typeof currentActiveAudioInstance !== 'undefined' && currentActiveAudioInstance) {
+    try {
+      currentActiveAudioInstance.pause();
+      currentActiveAudioInstance.currentTime = 0;
+    } catch (e) {}
+    currentActiveAudioInstance = null;
+  }
+  if (typeof activeNaturalAudio !== 'undefined' && activeNaturalAudio) {
     try {
       activeNaturalAudio.pause();
       activeNaturalAudio.currentTime = 0;
@@ -8871,10 +8901,32 @@ function speakText(text, options = {}, onEndCallback = null) {
     activeNaturalAudio = null;
   }
   if (window.speechSynthesis) {
-    try {
-      window.speechSynthesis.cancel();
-    } catch (e) {}
+    try { window.speechSynthesis.cancel(); } catch (e) {}
   }
+  window._currentPlayingAudioKey = null;
+  restoreActiveAudioBtnUI();
+}
+window.stopAllSpeaKieAudio = stopAllSpeaKieAudio;
+
+function speakText(text, options = {}, onEndCallback = null) {
+  if (!text || typeof text !== 'string') return;
+  const cleanText = text.trim();
+  if (!cleanText) return;
+
+  // Nếu đang phát chính nội dung này và người dùng bấm lại nút Audio -> NGỪNG AUDIO ngay!
+  const isSamePlaying = window._currentPlayingAudioKey === cleanText && (
+    (activeNaturalAudio && !activeNaturalAudio.paused && !activeNaturalAudio.ended) ||
+    (window.speechSynthesis && window.speechSynthesis.speaking)
+  );
+  if (isSamePlaying) {
+    stopAllSpeaKieAudio();
+    if (typeof onEndCallback === 'function') onEndCallback();
+    return;
+  }
+
+  // Dừng bất kỳ âm thanh nào đang phát trước đó và hủy queue SpeechSynthesis ngay lập tức
+  stopAllSpeaKieAudio();
+  window._currentPlayingAudioKey = cleanText;
 
   let finished = false;
   const finish = () => {
@@ -8882,6 +8934,10 @@ function speakText(text, options = {}, onEndCallback = null) {
     finished = true;
     activeNaturalAudio = null;
     activeUtterance = null;
+    if (window._currentPlayingAudioKey === cleanText) {
+      window._currentPlayingAudioKey = null;
+      restoreActiveAudioBtnUI();
+    }
     if (typeof onEndCallback === 'function') {
       onEndCallback();
     }
@@ -9647,16 +9703,27 @@ function renderCurrentSentenceCard() {
 
 let currentActiveAudioInstance = null;
 
-function playModelAudioClip(audioPath, fallbackText, onEndCallback) {
-  if (currentActiveAudioInstance) {
-    try {
-      currentActiveAudioInstance.pause();
-      currentActiveAudioInstance.currentTime = 0;
-    } catch (e) {}
-    currentActiveAudioInstance = null;
+function playModelAudioClip(audioPath, fallbackText, onEndCallback, triggerBtn = null) {
+  const audioKey = audioPath || fallbackText || '';
+  const isSamePlaying = audioKey && window._currentPlayingAudioKey === audioKey && (
+    (currentActiveAudioInstance && !currentActiveAudioInstance.paused && !currentActiveAudioInstance.ended) ||
+    (activeNaturalAudio && !activeNaturalAudio.paused && !activeNaturalAudio.ended) ||
+    (window.speechSynthesis && window.speechSynthesis.speaking)
+  );
+
+  // Bấm lại nút Audio khi đang phát -> NGỪNG AUDIO ngay lập tức!
+  if (isSamePlaying) {
+    stopAllSpeaKieAudio();
+    if (typeof onEndCallback === 'function') onEndCallback();
+    return;
   }
-  if (window.speechSynthesis) {
-    try { window.speechSynthesis.cancel(); } catch (e) {}
+
+  stopAllSpeaKieAudio();
+  window._currentPlayingAudioKey = audioKey;
+
+  const btnEl = triggerBtn || (typeof event !== 'undefined' && event && event.target ? event.target.closest('button') : null);
+  if (btnEl && /audio|listen|stop/i.test(btnEl.textContent || '')) {
+    setActiveAudioBtnPlaying(btnEl);
   }
 
   if (audioPath) {
@@ -9667,19 +9734,29 @@ function playModelAudioClip(audioPath, fallbackText, onEndCallback) {
       if (finished) return;
       finished = true;
       if (currentActiveAudioInstance === audio) currentActiveAudioInstance = null;
+      if (window._currentPlayingAudioKey === audioKey) {
+        window._currentPlayingAudioKey = null;
+        restoreActiveAudioBtnUI();
+      }
       if (typeof onEndCallback === 'function') onEndCallback();
     };
     audio.onended = finish;
     audio.onerror = () => {
       console.warn("Failed to play audio file, falling back to TTS:", audioPath);
-      speakText(fallbackText, { rate: 0.88, pitch: 1.0 }, onEndCallback);
+      window._currentPlayingAudioKey = null;
+      speakText(fallbackText, { rate: 0.88, pitch: 1.0 }, finish);
     };
     audio.play().catch(err => {
       console.warn("Audio play blocked or failed, falling back to TTS:", err);
-      speakText(fallbackText, { rate: 0.88, pitch: 1.0 }, onEndCallback);
+      window._currentPlayingAudioKey = null;
+      speakText(fallbackText, { rate: 0.88, pitch: 1.0 }, finish);
     });
   } else {
-    speakText(fallbackText, { rate: 0.88, pitch: 1.0 }, onEndCallback);
+    window._currentPlayingAudioKey = null;
+    speakText(fallbackText, { rate: 0.88, pitch: 1.0 }, () => {
+      restoreActiveAudioBtnUI();
+      if (typeof onEndCallback === 'function') onEndCallback();
+    });
   }
 }
 
