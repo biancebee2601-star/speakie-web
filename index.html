@@ -8693,6 +8693,68 @@ const VOCAB_DICT = {
 // ========================================================
 // PER-WORD HOVER POPOVER TOKENIZER & RENDERER
 // ========================================================
+function matchWordEndingForSound(token, targetSound) {
+  if (!token || !targetSound) return null;
+  const clean = token.toLowerCase();
+  if (clean.length < 2) return null;
+
+  let m = null;
+  if (targetSound === 'z') {
+    const voicelessSExceptions = new Set([
+      'this', 'bus', 'us', 'yes', 'plus', 'gas', 'thus', 'focus', 'campus', 'status', 'virus', 'bonus', 'minus', 'atlas',
+      'christmas', 'canvas', 'chaos', 'basis', 'crisis', 'thesis', 'oasis', 'analysis', 'diagnosis', 'emphasis', 'hypothesis',
+      'its', "it's", "that's", "what's", "let's", 'house', 'mouse', 'case', 'base', 'chase', 'release', 'increase', 'decrease',
+      'purpose', 'promise', 'purchase', 'license', 'sense', 'intense', 'tense', 'dense', 'course', 'source', 'force', 'horse',
+      'nurse', 'purse', 'worse', 'verse', 'reverse', 'diverse', 'universe', 'else', 'pulse', 'false', 'loose', 'goose', 'moose'
+    ]);
+    if (voicelessSExceptions.has(clean) || /ss$/.test(clean) || /[ptkf]s$/.test(clean)) return null;
+    if (/ze$/i.test(token)) m = token.match(/ze$/i);
+    else if (/z$/i.test(token)) m = token.match(/z$/i);
+    else if (/se$/i.test(token)) m = token.match(/se$/i);
+    else if (/(?:[bdglmnrvwyaeiou]s|es|ies|thes)$/i.test(token)) m = token.match(/(?:es|s)$/i);
+  } else if (targetSound === 's') {
+    const voicedSExceptions = new Set([
+      'is', 'as', 'has', 'was', 'his', 'hers', 'ours', 'yours', 'theirs', 'always', 'sometimes', 'news',
+      'use', 'choose', 'close', 'please', 'cause', 'pause', 'raise', 'praise', 'noise', 'cruise', 'bruise', 'disease', 'exercise', 'browse', 'these', 'those', 'whose', 'because'
+    ]);
+    if (voicedSExceptions.has(clean)) return null;
+    if (/ce$/i.test(token)) m = token.match(/ce$/i);
+    else if (/ss$/i.test(token)) m = token.match(/ss$/i);
+    else if (/se$/i.test(token) && /(?:house|mouse|case|base|chase|lease|crease|pose|mise|chase|cense|sense|tense|dense|course|source|force|horse|nurse|purse|worse|verse|else|pulse|false|loose|goose|moose)$/i.test(clean)) m = token.match(/se$/i);
+    else if (/[ptkf]s$/i.test(token) || /^(?:this|bus|us|yes|plus|gas|focus|campus|status|virus|bonus|minus|basis|crisis|thesis|analysis|diagnosis|emphasis|its)$/i.test(clean)) m = token.match(/s$/i);
+    else if (/x$/i.test(token)) m = token.match(/x$/i);
+  } else if (targetSound === 't') {
+    if (/th$/i.test(token)) return null;
+    if (/te$/i.test(token)) m = token.match(/te$/i);
+    else if (/t$/i.test(token)) m = token.match(/t$/i);
+    else if (/(?:p|k|f|s|sh|ch|x|ce)ed$/i.test(token) && !/(?:need|seed|feed|bleed|speed|breed|weed|red|bed|fed|led|wed|shed|fled)$/i.test(clean)) m = token.match(/ed$/i);
+  } else if (targetSound === 'v') {
+    if (/ve$/i.test(token)) m = token.match(/ve$/i);
+    else if (/v$/i.test(token)) m = token.match(/v$/i);
+  } else if (targetSound === 'k') {
+    if (/que$/i.test(token)) m = token.match(/que$/i);
+    else if (/ck$/i.test(token)) m = token.match(/ck$/i);
+    else if (/ke$/i.test(token)) m = token.match(/ke$/i);
+    else if (/k$/i.test(token)) m = token.match(/k$/i);
+    else if (/c$/i.test(token)) m = token.match(/c$/i);
+  } else if (targetSound === 'dʒ') {
+    if (/dge$/i.test(token)) m = token.match(/dge$/i);
+    else if (/ge$/i.test(token)) m = token.match(/ge$/i);
+  } else if (targetSound === 'l') {
+    if (/ll$/i.test(token)) m = token.match(/ll$/i);
+    else if (/le$/i.test(token)) m = token.match(/le$/i);
+    else if (/l$/i.test(token)) m = token.match(/l$/i);
+  } else if (targetSound === 'ʃ') {
+    if (/sh$/i.test(token)) m = token.match(/sh$/i);
+  }
+
+  if (!m) return null;
+  const ending = m[0];
+  const lead = token.slice(0, token.length - ending.length);
+  return { lead, ending };
+}
+window.matchWordEndingForSound = matchWordEndingForSound;
+
 function renderInteractiveText(text, targetSound = currentSoundKey) {
   if (!text) return '';
   // Match words (letters, apostrophes) or punctuation/whitespace
@@ -8711,11 +8773,15 @@ function renderInteractiveText(text, targetSound = currentSoundKey) {
     };
 
     const cefr = info.cefr || 'B1';
-    const isTarget = info.isTarget || (targetSound && clean.endsWith(targetSound));
+    const matchInfo = matchWordEndingForSound(token, targetSound);
+    const isTarget = Boolean(matchInfo);
     const tipHtml = info.tip ? `<div class="bubble-pop-tip">💡 ${info.tip}</div>` : '';
+    const displayWordHtml = matchInfo
+      ? `${matchInfo.lead}<u style="text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2.5px; font-weight:900; color:#2563eb;"><b>${matchInfo.ending}</b></u>`
+      : token;
 
     return `<span class="interactive-word ${isTarget ? 'is-target' : ''}" onclick="event.stopPropagation(); speakText('${token.replace(/'/g, "\'")}', {rate: 0.85})" title="Click to listen: ${token}">` +
-      `<span class="word-text">${token}</span>` +
+      `<span class="word-text">${displayWordHtml}</span>` +
       `<div class="word-popover-bubble">` +
         `<div class="bubble-pop-header">` +
           `<span class="cefr-badge cefr-${cefr.toLowerCase()}">${cefr}</span>` +
