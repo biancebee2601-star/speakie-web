@@ -4680,8 +4680,8 @@ const SPEAKIE_TOPICS_CATALOG = {
   "environment": {
     "id": "environment",
     "index": 2,
-    "name": "Environment",
-    "icon": "🌿",
+    "name": "Health",
+    "icon": "❤️",
     "soundsData": {
       "z": {
         "symbol": "/z/",
@@ -4698,7 +4698,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "se",
             "sound": "z",
             "ipa": "/ˈeksəsaɪz/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /z/ clearly"
           },
@@ -4709,7 +4709,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "se",
             "sound": "z",
             "ipa": "/dɪˈziːz/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /z/ clearly"
           },
@@ -4720,7 +4720,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "se",
             "sound": "z",
             "ipa": "/bruːz/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /z/ clearly"
           },
@@ -4731,7 +4731,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ze",
             "sound": "z",
             "ipa": "/sniːz/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /z/ clearly"
           },
@@ -4742,7 +4742,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "s",
             "sound": "z",
             "ipa": "/ˈvɪtəmɪnz/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /z/ clearly"
           }
@@ -4754,7 +4754,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " exercise",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           },
@@ -4764,7 +4764,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " disease",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           },
@@ -4774,7 +4774,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " bruise",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           },
@@ -4784,7 +4784,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " loudly",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           },
@@ -4794,7 +4794,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " vitamins",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           }
@@ -4805,17 +4805,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Regular exercise helps prevent heart disease.",
-              "meaning": "Environment — Group 1 (Easy)",
+              "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/z/g1-easy.mp3"
             },
             "medium": {
               "text": "Doing regular exercise at the gym helps people prevent heart disease and stay in shape.",
-              "meaning": "Environment — Group 1 (Medium)",
+              "meaning": "Health — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/z/g1-medium.mp3"
             },
             "hard": {
               "text": "Doctors strongly advise that doing regular exercise, combined with taking daily vitamins, can significantly reduce the risk of developing chronic heart disease later in life.",
-              "meaning": "Environment — Group 1 (Hard)",
+              "meaning": "Health — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/z/g1-hard.mp3"
             }
           },
@@ -4824,17 +4824,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Dust makes me sneeze.",
-              "meaning": "Environment — Group 2 (Easy)",
+              "meaning": "Health — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/z/g2-easy.mp3"
             },
             "medium": {
               "text": "Breathing in dust often makes me sneeze and affects my eyes.",
-              "meaning": "Environment — Group 2 (Medium)",
+              "meaning": "Health — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/z/g2-medium.mp3"
             },
             "hard": {
               "text": "Whenever I clean an old, dusty room without wearing a mask, the fine particles immediately irritate my nose and make me sneeze uncontrollably.",
-              "meaning": "Environment — Group 2 (Hard)",
+              "meaning": "Health — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/z/g2-hard.mp3"
             }
           },
@@ -4843,17 +4843,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "He got a small bruise on his arm.",
-              "meaning": "Environment — Group 3 (Easy)",
+              "meaning": "Health — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/z/g3-easy.mp3"
             },
             "medium": {
               "text": "He fell off his bike yesterday and got a nasty bruise on his arm.",
-              "meaning": "Environment — Group 3 (Medium)",
+              "meaning": "Health — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/z/g3-medium.mp3"
             },
             "hard": {
               "text": "Although he fell heavily off his bicycle on the wet road yesterday, he was fortunate to escape with only a minor bruise on his left arm.",
-              "meaning": "Environment — Group 3 (Hard)",
+              "meaning": "Health — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/z/g3-hard.mp3"
             }
           }
@@ -4862,17 +4862,17 @@ const SPEAKIE_TOPICS_CATALOG = {
           {
             "easy": {
               "text": "Tom wants to stay healthy. Every morning, he does some exercise in the park. He also eats fresh fruit to get enough vitamins. Because of this, he rarely catches a disease.",
-              "translation": "Environment — Sound /z/ (Easy Level)",
+              "translation": "Health — Sound /z/ (Easy Level)",
               "audio": "audio/topics/environment/paragraphs/z/p-easy.mp3"
             },
             "medium": {
               "text": "Last spring, Tom realized he needed to improve his lifestyle because he used to sneeze every time the weather changed. He decided to take regular exercise and eat meals rich in natural vitamins. Even when he got a small bruise while jogging, he recovered quickly.",
-              "translation": "Environment — Sound /z/ (Medium Level)",
+              "translation": "Health — Sound /z/ (Medium Level)",
               "audio": "audio/topics/environment/paragraphs/z/p-medium.mp3"
             },
             "hard": {
               "text": "Having suffered from low energy and frequent allergies that made him sneeze constantly, Tom finally committed to a complete lifestyle overhaul. He began doing vigorous exercise five times a week and adjusted his diet to include essential vitamins and minerals. Consequently, his immune system grew much stronger, drastically lowering his vulnerability to seasonal diseases and helping minor injuries like a bruise heal in half the time.",
-              "translation": "Environment — Sound /z/ (Hard Level)",
+              "translation": "Health — Sound /z/ (Hard Level)",
               "audio": "audio/topics/environment/paragraphs/z/p-hard.mp3"
             }
           }
@@ -4893,7 +4893,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ss",
             "sound": "s",
             "ipa": "/stres/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /s/ clearly"
           },
@@ -4904,7 +4904,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "se",
             "sound": "s",
             "ipa": "/nɜːs/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /s/ clearly"
           },
@@ -4915,7 +4915,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "se",
             "sound": "s",
             "ipa": "/pʌls/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /s/ clearly"
           },
@@ -4926,7 +4926,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "se",
             "sound": "s",
             "ipa": "/dəʊs/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /s/ clearly"
           },
@@ -4937,7 +4937,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "se",
             "sound": "s",
             "ipa": "/əʊˈbiːs/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /s/ clearly"
           }
@@ -4949,7 +4949,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " stress",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /s/ clearly in connected speech"
           },
@@ -4959,7 +4959,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " nurse",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /s/ clearly in connected speech"
           },
@@ -4969,7 +4969,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " pulse",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /s/ clearly in connected speech"
           },
@@ -4979,7 +4979,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " dose",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /s/ clearly in connected speech"
           },
@@ -4989,7 +4989,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " obese",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /s/ clearly in connected speech"
           }
@@ -5000,17 +5000,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "The nurse checked my pulse.",
-              "meaning": "Environment — Group 1 (Easy)",
+              "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/s/g1-easy.mp3"
             },
             "medium": {
               "text": "The friendly nurse quickly checked my pulse before giving me a dose of medicine.",
-              "meaning": "Environment — Group 1 (Medium)",
+              "meaning": "Health — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/s/g1-medium.mp3"
             },
             "hard": {
               "text": "As soon as I arrived at the emergency room, the experienced nurse calmly checked my pulse and blood pressure before administering a precise dose of painkillers.",
-              "meaning": "Environment — Group 1 (Hard)",
+              "meaning": "Health — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/s/g1-hard.mp3"
             }
           },
@@ -5019,17 +5019,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Too much stress is unhealthy.",
-              "meaning": "Environment — Group 2 (Easy)",
+              "meaning": "Health — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/s/g2-easy.mp3"
             },
             "medium": {
               "text": "Suffering from too much work stress can cause headaches and poor sleep.",
-              "meaning": "Environment — Group 2 (Medium)",
+              "meaning": "Health — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/s/g2-medium.mp3"
             },
             "hard": {
               "text": "Psychologists warn that carrying high levels of mental stress over a long period can weaken your immune system and lead to serious heart problems.",
-              "meaning": "Environment — Group 2 (Hard)",
+              "meaning": "Health — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/s/g2-hard.mp3"
             }
           },
@@ -5038,17 +5038,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Junk food can make people obese.",
-              "meaning": "Environment — Group 3 (Easy)",
+              "meaning": "Health — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/s/g3-easy.mp3"
             },
             "medium": {
               "text": "Eating too much fast food and never exercising can make people become obese.",
-              "meaning": "Environment — Group 3 (Medium)",
+              "meaning": "Health — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/s/g3-medium.mp3"
             },
             "hard": {
               "text": "Doctors emphasize that consuming high-calorie junk food daily while living a sedentary lifestyle dramatically increases the risk of becoming clinically obese.",
-              "meaning": "Environment — Group 3 (Hard)",
+              "meaning": "Health — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/s/g3-hard.mp3"
             }
           }
@@ -5057,17 +5057,17 @@ const SPEAKIE_TOPICS_CATALOG = {
           {
             "easy": {
               "text": "David works too hard and has a lot of stress. He eats fast food and is becoming obese. Yesterday, he felt sick and went to the hospital. A kind nurse checked his pulse and told him to rest.",
-              "translation": "Environment — Sound /s/ (Easy Level)",
+              "translation": "Health — Sound /s/ (Easy Level)",
               "audio": "audio/topics/environment/paragraphs/s/p-easy.mp3"
             },
             "medium": {
               "text": "Because of his demanding job, David suffered from constant stress and rarely had time to cook healthy meals. Over two years, he gained weight and became nearly obese. During a routine check-up, a nurse noticed his rapid pulse and warned him about his lifestyle.",
-              "translation": "Environment — Sound /s/ (Medium Level)",
+              "translation": "Health — Sound /s/ (Medium Level)",
               "audio": "audio/topics/environment/paragraphs/s/p-medium.mp3"
             },
             "hard": {
               "text": "Working sixty hours a week under immense pressure, David experienced chronic stress that severely disrupted his eating and sleeping habits. Relying entirely on processed takeaway food, he gradually became obese and lethargic. When he finally visited a clinic for persistent chest tightness, the attending nurse immediately measured his elevated pulse and advised an urgent reduction in workload alongside a balanced nutritional plan.",
-              "translation": "Environment — Sound /s/ (Hard Level)",
+              "translation": "Health — Sound /s/ (Hard Level)",
               "audio": "audio/topics/environment/paragraphs/s/p-hard.mp3"
             }
           }
@@ -5088,7 +5088,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "t",
             "sound": "t",
             "ipa": "/plɑːnt/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           },
@@ -5099,7 +5099,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "t",
             "sound": "t",
             "ipa": "/ˈfɒr.ɪst/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           },
@@ -5110,7 +5110,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "t",
             "sound": "t",
             "ipa": "/prəˈtekt/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           },
@@ -5121,7 +5121,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "te",
             "sound": "t",
             "ipa": "/ˈklaɪ.mət/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           },
@@ -5132,7 +5132,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "te",
             "sound": "t",
             "ipa": "/pəˈluːt/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           }
@@ -5144,7 +5144,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " tree",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /t/ clearly in connected speech"
           },
@@ -5154,7 +5154,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " rainforest",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /t/ clearly in connected speech"
           },
@@ -5164,7 +5164,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " environment",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /t/ clearly in connected speech"
           },
@@ -5174,7 +5174,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " change",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /t/ clearly in connected speech"
           },
@@ -5184,7 +5184,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " air",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /t/ clearly in connected speech"
           }
@@ -5195,17 +5195,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Factories must not pollute the river.",
-              "meaning": "Environment — Group 1 (Easy)",
+              "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/t/g1-easy.mp3"
             },
             "medium": {
               "text": "Local factories must not pollute the river with dangerous chemical waste.",
-              "meaning": "Environment — Group 1 (Medium)",
+              "meaning": "Health — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/t/g1-medium.mp3"
             },
             "hard": {
               "text": "Strict environmental laws state that industrial factories must not pollute the river, or they will face heavy fines and immediate closure.",
-              "meaning": "Environment — Group 1 (Hard)",
+              "meaning": "Health — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/t/g1-hard.mp3"
             }
           },
@@ -5214,17 +5214,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Students plant trees in the forest.",
-              "meaning": "Environment — Group 2 (Easy)",
+              "meaning": "Health — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/t/g2-easy.mp3"
             },
             "medium": {
               "text": "High school students plant young trees in the damaged forest every spring.",
-              "meaning": "Environment — Group 2 (Medium)",
+              "meaning": "Health — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/t/g2-medium.mp3"
             },
             "hard": {
               "text": "Every spring, hundreds of students volunteer to plant native saplings in the deforested valley to restore soil health and prevent erosion.",
-              "meaning": "Environment — Group 2 (Hard)",
+              "meaning": "Health — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/t/g2-hard.mp3"
             }
           },
@@ -5233,17 +5233,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "We must protect our climate.",
-              "meaning": "Environment — Group 3 (Easy)",
+              "meaning": "Health — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/t/g3-easy.mp3"
             },
             "medium": {
               "text": "Governments must work together to protect the global climate from rapid warming.",
-              "meaning": "Environment — Group 3 (Medium)",
+              "meaning": "Health — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/t/g3-medium.mp3"
             },
             "hard": {
               "text": "Unless international leaders take immediate action to cut carbon emissions and protect our climate, extreme weather events will become unstoppable.",
-              "meaning": "Environment — Group 3 (Hard)",
+              "meaning": "Health — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/t/g3-hard.mp3"
             }
           }
@@ -5252,17 +5252,17 @@ const SPEAKIE_TOPICS_CATALOG = {
           {
             "easy": {
               "text": "Our school had a green day yesterday. We went to a nearby forest to plant young trees. Our teacher told us how to protect nature and fight climate change. It was a great day.",
-              "translation": "Environment — Sound /t/ (Easy Level)",
+              "translation": "Health — Sound /t/ (Easy Level)",
               "audio": "audio/topics/environment/paragraphs/t/p-easy.mp3"
             },
             "medium": {
               "text": "Last Friday, our school organized an environmental project to help combat climate change. All the students traveled to a damaged forest outside the city to plant hundreds of native trees. Our biology teacher explained that healthy forests absorb carbon dioxide and protect local wildlife from extinction.",
-              "translation": "Environment — Sound /t/ (Medium Level)",
+              "translation": "Health — Sound /t/ (Medium Level)",
               "audio": "audio/topics/environment/paragraphs/t/p-medium.mp3"
             },
             "hard": {
               "text": "Determined to raise awareness about global climate change, our high school launched a reforestation initiative last month. Over two hundred students volunteered to visit a deforested valley, where they worked alongside ecologists to plant drought-resistant saplings. Through this hands-on experience, we learned that restoring a single forest can prevent soil erosion, filter groundwater, and protect biodiversity for future generations.",
-              "translation": "Environment — Sound /t/ (Hard Level)",
+              "translation": "Health — Sound /t/ (Hard Level)",
               "audio": "audio/topics/environment/paragraphs/t/p-hard.mp3"
             }
           }
@@ -5283,7 +5283,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/seɪv/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           },
@@ -5294,7 +5294,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/kənˈsɜːv/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           },
@@ -5305,7 +5305,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/səˈvaɪv/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           },
@@ -5316,7 +5316,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/prɪˈzɜːv/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           },
@@ -5327,7 +5327,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/lɪv/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           }
@@ -5339,7 +5339,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " species",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /v/ clearly in connected speech"
           },
@@ -5349,7 +5349,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " energy",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /v/ clearly in connected speech"
           },
@@ -5359,7 +5359,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " survive",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /v/ clearly in connected speech"
           },
@@ -5369,7 +5369,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " wilderness",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /v/ clearly in connected speech"
           },
@@ -5379,7 +5379,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " sustainably",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /v/ clearly in connected speech"
           }
@@ -5390,17 +5390,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "We must save clean water.",
-              "meaning": "Environment — Group 1 (Easy)",
+              "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/v/g1-easy.mp3"
             },
             "medium": {
               "text": "Everyone needs to conserve water at home so that future generations can survive.",
-              "meaning": "Environment — Group 1 (Medium)",
+              "meaning": "Health — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/v/g1-medium.mp3"
             },
             "hard": {
               "text": "Unless communities learn to conserve fresh water and live more sustainably, many regions will struggle to survive severe water shortages.",
-              "meaning": "Environment — Group 1 (Hard)",
+              "meaning": "Health — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/v/g1-hard.mp3"
             }
           },
@@ -5409,17 +5409,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Wild tigers live in this jungle.",
-              "meaning": "Environment — Group 2 (Easy)",
+              "meaning": "Health — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/v/g2-easy.mp3"
             },
             "medium": {
               "text": "Rare Bengal tigers live in this national park, and rangers work hard to save them.",
-              "meaning": "Environment — Group 2 (Medium)",
+              "meaning": "Health — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/v/g2-medium.mp3"
             },
             "hard": {
               "text": "Because poachers threaten the few Bengal tigers that still live in the wild, conservationists patrol the jungle day and night to save the species.",
-              "meaning": "Environment — Group 2 (Hard)",
+              "meaning": "Health — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/v/g2-hard.mp3"
             }
           },
@@ -5428,17 +5428,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Parks preserve natural beauty.",
-              "meaning": "Environment — Group 3 (Easy)",
+              "meaning": "Health — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/v/g3-easy.mp3"
             },
             "medium": {
               "text": "National parks help preserve the wilderness and protect animals that live there.",
-              "meaning": "Environment — Group 3 (Medium)",
+              "meaning": "Health — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/v/g3-medium.mp3"
             },
             "hard": {
               "text": "Establishing strict marine sanctuaries is essential to preserve fragile coral reefs and ensure that vulnerable sea creatures continue to survive.",
-              "meaning": "Environment — Group 3 (Hard)",
+              "meaning": "Health — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/v/g3-hard.mp3"
             }
           }
@@ -5447,17 +5447,17 @@ const SPEAKIE_TOPICS_CATALOG = {
           {
             "easy": {
               "text": "Many sea turtles live near this island. Volunteers work hard to save them. They clean the beach so baby turtles can survive. We must all help preserve nature.",
-              "translation": "Environment — Sound /v/ (Easy Level)",
+              "translation": "Health — Sound /v/ (Easy Level)",
               "audio": "audio/topics/environment/paragraphs/v/p-easy.mp3"
             },
             "medium": {
               "text": "Thousands of sea turtles live in the warm waters around this protected island. Every summer, marine biologists and volunteers work together to save their nesting grounds from plastic pollution. By keeping the beaches clean and dark at night, they help thousands of hatchlings survive their dangerous journey to the ocean.",
-              "translation": "Environment — Sound /v/ (Medium Level)",
+              "translation": "Health — Sound /v/ (Medium Level)",
               "audio": "audio/topics/environment/paragraphs/v/p-medium.mp3"
             },
             "hard": {
               "text": "Coral reefs and endangered sea turtles live in delicate harmony along the coast of this tropical archipelago. To preserve this fragile marine ecosystem, local conservationists have established strict no-fishing zones and launched campaigns to save damaged coral beds. Through these collective efforts, vulnerable marine species not only manage to survive but gradually thrive in their natural habitat.",
-              "translation": "Environment — Sound /v/ (Hard Level)",
+              "translation": "Health — Sound /v/ (Hard Level)",
               "audio": "audio/topics/environment/paragraphs/v/p-hard.mp3"
             }
           }
@@ -5478,7 +5478,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "c",
             "sound": "k",
             "ipa": "/ˈplæs.tɪk/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           },
@@ -5489,7 +5489,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "c",
             "sound": "k",
             "ipa": "/ˈtɒk.sɪk/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           },
@@ -5500,7 +5500,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "c",
             "sound": "k",
             "ipa": "/ɔːˈɡæn.ɪk/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           },
@@ -5511,7 +5511,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ke",
             "sound": "k",
             "ipa": "/leɪk/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           },
@@ -5522,7 +5522,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "k",
             "sound": "k",
             "ipa": "/pɑːk/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           }
@@ -5534,7 +5534,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " plastic",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /k/ clearly in connected speech"
           },
@@ -5544,7 +5544,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " chemicals",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /k/ clearly in connected speech"
           },
@@ -5554,7 +5554,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " food",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /k/ clearly in connected speech"
           },
@@ -5564,7 +5564,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " lake",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /k/ clearly in connected speech"
           },
@@ -5574,7 +5574,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " park",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /k/ clearly in connected speech"
           }
@@ -5585,17 +5585,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Do not throw plastic in the lake.",
-              "meaning": "Environment — Group 1 (Easy)",
+              "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/k/g1-easy.mp3"
             },
             "medium": {
               "text": "Visitors must not throw plastic bottles into the clean mountain lake.",
-              "meaning": "Environment — Group 1 (Medium)",
+              "meaning": "Health — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/k/g1-medium.mp3"
             },
             "hard": {
               "text": "Because microplastics harm aquatic wildlife, park rangers strictly forbid visitors from throwing any plastic waste into the crystal-clear lake.",
-              "meaning": "Environment — Group 1 (Hard)",
+              "meaning": "Health — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/k/g1-hard.mp3"
             }
           },
@@ -5604,17 +5604,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Farmers grow healthy organic food.",
-              "meaning": "Environment — Group 2 (Easy)",
+              "meaning": "Health — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/k/g2-easy.mp3"
             },
             "medium": {
               "text": "Local farmers grow organic vegetables without using any toxic chemical sprays.",
-              "meaning": "Environment — Group 2 (Medium)",
+              "meaning": "Health — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/k/g2-medium.mp3"
             },
             "hard": {
               "text": "Choosing to buy locally grown organic produce supports sustainable agriculture and prevents toxic pesticides from contaminating nearby rivers and soil.",
-              "meaning": "Environment — Group 2 (Hard)",
+              "meaning": "Health — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/k/g2-hard.mp3"
             }
           },
@@ -5623,17 +5623,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "We cleaned the city park today.",
-              "meaning": "Environment — Group 3 (Easy)",
+              "meaning": "Health — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/k/g3-easy.mp3"
             },
             "medium": {
               "text": "Volunteers picked up plastic bags and bottles in the central park this morning.",
-              "meaning": "Environment — Group 3 (Medium)",
+              "meaning": "Health — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/k/g3-medium.mp3"
             },
             "hard": {
               "text": "To preserve biodiversity in our national park, authorities banned disposable plastic containers and installed new recycling stations along every trail.",
-              "meaning": "Environment — Group 3 (Hard)",
+              "meaning": "Health — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/k/g3-hard.mp3"
             }
           }
@@ -5642,17 +5642,17 @@ const SPEAKIE_TOPICS_CATALOG = {
           {
             "easy": {
               "text": "Our family visited a national park last Sunday. We had a picnic near a blue lake. We brought organic fruit in reusable boxes instead of plastic bags. Everyone kept the park clean.",
-              "translation": "Environment — Sound /k/ (Easy Level)",
+              "translation": "Health — Sound /k/ (Easy Level)",
               "audio": "audio/topics/environment/paragraphs/k/p-easy.mp3"
             },
             "medium": {
               "text": "Last Sunday, my family spent the afternoon hiking in a protected national park. We stopped for lunch beside a peaceful lake and ate fresh organic snacks packed in glass containers rather than single-use plastic. It was wonderful to see how clean the water was without any toxic trash around.",
-              "translation": "Environment — Sound /k/ (Medium Level)",
+              "translation": "Health — Sound /k/ (Medium Level)",
               "audio": "audio/topics/environment/paragraphs/k/p-medium.mp3"
             },
             "hard": {
               "text": "During our weekend expedition to the northern national park, we were amazed by the pristine condition of its glacial lake. To minimize our environmental impact, we packed only locally grown organic food and avoided bringing any disposable plastic items. Local authorities strictly monitor the area to ensure nearby industries never release toxic runoff into the watershed.",
-              "translation": "Environment — Sound /k/ (Hard Level)",
+              "translation": "Health — Sound /k/ (Hard Level)",
               "audio": "audio/topics/environment/paragraphs/k/p-hard.mp3"
             }
           }
@@ -5673,7 +5673,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/ˈdæm.ɪdʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           },
@@ -5684,7 +5684,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/ˈɡɑː.bɪdʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           },
@@ -5695,7 +5695,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/ˈsuː.ɪdʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           },
@@ -5706,7 +5706,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/tʃeɪndʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           },
@@ -5717,7 +5717,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/ˈʃɔː.tɪdʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           }
@@ -5729,7 +5729,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " damage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
           },
@@ -5739,7 +5739,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " garbage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
           },
@@ -5749,7 +5749,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " sewage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
           },
@@ -5759,7 +5759,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " change",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
           },
@@ -5769,7 +5769,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " shortage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
           }
@@ -5780,17 +5780,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Storms cause heavy damage.",
-              "meaning": "Environment — Group 1 (Easy)",
+              "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/dz/g1-easy.mp3"
             },
             "medium": {
               "text": "Strong tropical storms cause severe damage to coastal forests and towns.",
-              "meaning": "Environment — Group 1 (Medium)",
+              "meaning": "Health — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/dz/g1-medium.mp3"
             },
             "hard": {
               "text": "Scientists warn that accelerating climate change will trigger more violent hurricanes, causing irreversible damage to vulnerable coastal ecosystems.",
-              "meaning": "Environment — Group 1 (Hard)",
+              "meaning": "Health — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/dz/g1-hard.mp3"
             }
           },
@@ -5799,17 +5799,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Trucks collect our garbage weekly.",
-              "meaning": "Environment — Group 2 (Easy)",
+              "meaning": "Health — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/dz/g2-easy.mp3"
             },
             "medium": {
               "text": "City trucks collect household garbage and take recyclable materials to sorting centers.",
-              "meaning": "Environment — Group 2 (Medium)",
+              "meaning": "Health — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/dz/g2-medium.mp3"
             },
             "hard": {
               "text": "When municipalities fail to manage household garbage and treat raw sewage properly, toxic pollutants seep into rivers and endanger public health.",
-              "meaning": "Environment — Group 2 (Hard)",
+              "meaning": "Health — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/dz/g2-hard.mp3"
             }
           },
@@ -5818,17 +5818,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Hot summers cause a water shortage.",
-              "meaning": "Environment — Group 3 (Easy)",
+              "meaning": "Health — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/dz/g3-easy.mp3"
             },
             "medium": {
               "text": "Extreme heat and climate change often cause a severe water shortage in farming towns.",
-              "meaning": "Environment — Group 3 (Medium)",
+              "meaning": "Health — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/dz/g3-medium.mp3"
             },
             "hard": {
               "text": "To prevent a catastrophic water shortage during prolonged droughts, local authorities are encouraging residents to change their daily water habits.",
-              "meaning": "Environment — Group 3 (Hard)",
+              "meaning": "Health — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/dz/g3-hard.mp3"
             }
           }
@@ -5837,17 +5837,17 @@ const SPEAKIE_TOPICS_CATALOG = {
           {
             "easy": {
               "text": "Our town had a big garbage problem. People left trash near the river, causing serious damage. Now, we have a new recycling center. This positive change keeps our water clean.",
-              "translation": "Environment — Sound /dʒ/ (Easy Level)",
+              "translation": "Health — Sound /dʒ/ (Easy Level)",
               "audio": "audio/topics/environment/paragraphs/dz/p-easy.mp3"
             },
             "medium": {
               "text": "Two years ago, our coastal town suffered from a severe water shortage and heavy environmental damage. Improperly treated sewage and overflowing garbage were polluting the local bay. Fortunately, the community demanded a change, leading to the construction of a modern waste treatment plant.",
-              "translation": "Environment — Sound /dʒ/ (Medium Level)",
+              "translation": "Health — Sound /dʒ/ (Medium Level)",
               "audio": "audio/topics/environment/paragraphs/dz/p-medium.mp3"
             },
             "hard": {
               "text": "Rapid urban expansion once caused widespread ecological damage across our region, as untreated sewage and tons of household garbage contaminated nearby waterways. Compounded by a prolonged summer water shortage, the crisis forced local officials to take immediate action. By overhauling waste management infrastructure and educating citizens about climate change, the city successfully restored its river ecosystems.",
-              "translation": "Environment — Sound /dʒ/ (Hard Level)",
+              "translation": "Health — Sound /dʒ/ (Hard Level)",
               "audio": "audio/topics/environment/paragraphs/dz/p-hard.mp3"
             }
           }
@@ -5868,7 +5868,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "le",
             "sound": "l",
             "ipa": "/ˌriːˈsaɪ.kəl/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           },
@@ -5879,7 +5879,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "l",
             "sound": "l",
             "ipa": "/sɔɪl/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           },
@@ -5890,7 +5890,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "l",
             "sound": "l",
             "ipa": "/ˈfɒs.əl/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           },
@@ -5901,7 +5901,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "l",
             "sound": "l",
             "ipa": "/ˈɡləʊ.bəl/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           },
@@ -5912,7 +5912,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "l",
             "sound": "l",
             "ipa": "/ˈnætʃ.ər.əl/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           }
@@ -5924,7 +5924,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " metal",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /l/ clearly in connected speech"
           },
@@ -5934,7 +5934,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " soil",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /l/ clearly in connected speech"
           },
@@ -5944,7 +5944,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " fuels",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /l/ clearly in connected speech"
           },
@@ -5954,7 +5954,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " warming",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /l/ clearly in connected speech"
           },
@@ -5964,7 +5964,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " habitats",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /l/ clearly in connected speech"
           }
@@ -5975,17 +5975,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "We should recycle old paper.",
-              "meaning": "Environment — Group 1 (Easy)",
+              "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/l/g1-easy.mp3"
             },
             "medium": {
               "text": "Everyone should recycle cardboard, glass, and metal to reduce landfill waste.",
-              "meaning": "Environment — Group 1 (Medium)",
+              "meaning": "Health — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/l/g1-medium.mp3"
             },
             "hard": {
               "text": "When communities actively recycle aluminum and paper products, industries require far less energy and fewer natural resources to manufacture new goods.",
-              "meaning": "Environment — Group 1 (Hard)",
+              "meaning": "Health — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/l/g1-hard.mp3"
             }
           },
@@ -5994,17 +5994,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Healthy soil helps plants grow.",
-              "meaning": "Environment — Group 2 (Easy)",
+              "meaning": "Health — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/l/g2-easy.mp3"
             },
             "medium": {
               "text": "Farmers use natural compost to keep their farm soil rich and healthy.",
-              "meaning": "Environment — Group 2 (Medium)",
+              "meaning": "Health — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/l/g2-medium.mp3"
             },
             "hard": {
               "text": "Avoiding synthetic pesticides protects beneficial microbes in the soil and prevents toxic chemicals from polluting natural groundwater supplies.",
-              "meaning": "Environment — Group 2 (Hard)",
+              "meaning": "Health — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/l/g2-hard.mp3"
             }
           },
@@ -6013,17 +6013,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Fossil fuels cause global warming.",
-              "meaning": "Environment — Group 3 (Easy)",
+              "meaning": "Health — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/l/g3-easy.mp3"
             },
             "medium": {
               "text": "Burning fossil fuels like coal and gas accelerates global warming around the world.",
-              "meaning": "Environment — Group 3 (Medium)",
+              "meaning": "Health — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/l/g3-medium.mp3"
             },
             "hard": {
               "text": "Transitioning from fossil fuels to renewable energy is the most urgent step nations must take to slow down global warming.",
-              "meaning": "Environment — Group 3 (Hard)",
+              "meaning": "Health — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/l/g3-hard.mp3"
             }
           }
@@ -6032,17 +6032,17 @@ const SPEAKIE_TOPICS_CATALOG = {
           {
             "easy": {
               "text": "Healthy soil helps plants grow well. Farmers use natural compost instead of chemicals. We should also recycle food waste at home. This helps fight global warming.",
-              "translation": "Environment — Sound /l/ (Easy Level)",
+              "translation": "Health — Sound /l/ (Easy Level)",
               "audio": "audio/topics/environment/paragraphs/l/p-easy.mp3"
             },
             "medium": {
               "text": "Healthy, fertile soil is essential for growing organic crops without harmful chemicals. By composting kitchen scraps and choosing to recycle organic waste, gardeners can enrich the earth naturally. Reducing our dependence on synthetic fertilizers and fossil fuels is a vital step toward slowing global warming.",
-              "translation": "Environment — Sound /l/ (Medium Level)",
+              "translation": "Health — Sound /l/ (Medium Level)",
               "audio": "audio/topics/environment/paragraphs/l/p-medium.mp3"
             },
             "hard": {
               "text": "Modern agriculture often degrades fertile soil through excessive chemical use and over-farming, which releases trapped carbon into the atmosphere. To reverse this trend and mitigate global warming, sustainable farmers enrich their land with natural compost rather than synthetic alternatives. Combined with community initiatives to recycle organic waste and phase out fossil fuels, these practices help restore ecological balance.",
-              "translation": "Environment — Sound /l/ (Hard Level)",
+              "translation": "Health — Sound /l/ (Hard Level)",
               "audio": "audio/topics/environment/paragraphs/l/p-hard.mp3"
             }
           }
@@ -6063,7 +6063,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/træʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           },
@@ -6074,7 +6074,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/ˈrʌb.ɪʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           },
@@ -6085,7 +6085,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/fɪʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           },
@@ -6096,7 +6096,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/freʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           },
@@ -6107,7 +6107,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/bʊʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           }
@@ -6119,7 +6119,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " trash",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
           },
@@ -6129,7 +6129,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " rubbish",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
           },
@@ -6139,7 +6139,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " fish",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
           },
@@ -6149,7 +6149,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " air",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
           },
@@ -6159,7 +6159,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " bush",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Environment",
+            "meaning": "Health",
             "cefr": "B1",
             "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
           }
@@ -6170,17 +6170,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Please throw your trash away.",
-              "meaning": "Environment — Group 1 (Easy)",
+              "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/sh/g1-easy.mp3"
             },
             "medium": {
               "text": "Visitors must throw their trash into the recycling bins at the park entrance.",
-              "meaning": "Environment — Group 1 (Medium)",
+              "meaning": "Health — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/sh/g1-medium.mp3"
             },
             "hard": {
               "text": "When hikers carelessly leave plastic trash along mountain trails, rain washes the debris into streams and harms native fish populations.",
-              "meaning": "Environment — Group 1 (Hard)",
+              "meaning": "Health — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/sh/g1-hard.mp3"
             }
           },
@@ -6189,17 +6189,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Trees give us fresh air.",
-              "meaning": "Environment — Group 2 (Easy)",
+              "meaning": "Health — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/sh/g2-easy.mp3"
             },
             "medium": {
               "text": "Planting trees and every green bush in the city helps keep the air fresh.",
-              "meaning": "Environment — Group 2 (Medium)",
+              "meaning": "Health — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/sh/g2-medium.mp3"
             },
             "hard": {
               "text": "Urban green spaces filled with dense trees and native flowering bushes filter air pollutants so residents can breathe fresh air every day.",
-              "meaning": "Environment — Group 2 (Hard)",
+              "meaning": "Health — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/sh/g2-hard.mp3"
             }
           },
@@ -6208,17 +6208,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Dirty water can kill river fish.",
-              "meaning": "Environment — Group 3 (Easy)",
+              "meaning": "Health — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/sh/g3-easy.mp3"
             },
             "medium": {
               "text": "Dumping household rubbish near rivers pollutes the water and harms local fish.",
-              "meaning": "Environment — Group 3 (Medium)",
+              "meaning": "Health — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/sh/g3-medium.mp3"
             },
             "hard": {
               "text": "Strict laws against dumping industrial rubbish into waterways have helped clean the river and allowed rare fish species to return.",
-              "meaning": "Environment — Group 3 (Hard)",
+              "meaning": "Health — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/sh/g3-hard.mp3"
             }
           }
@@ -6227,17 +6227,17 @@ const SPEAKIE_TOPICS_CATALOG = {
           {
             "easy": {
               "text": "Our class cleaned the river park today. We picked up a lot of trash and old rubbish from under every bush. Now the water is clean for the fish, and we can enjoy the fresh air.",
-              "translation": "Environment — Sound /ʃ/ (Easy Level)",
+              "translation": "Health — Sound /ʃ/ (Easy Level)",
               "audio": "audio/topics/environment/paragraphs/sh/p-easy.mp3"
             },
             "medium": {
               "text": "Last Saturday, our community gathered at the riverbank to clear away piles of abandoned rubbish. Volunteers carefully pulled plastic bags out of every thorny bush and sorted the trash into recycling bins. Thanks to their hard work, the stream remains clean for local fish, and families can breathe fresh air during their weekend walks.",
-              "translation": "Environment — Sound /ʃ/ (Medium Level)",
+              "translation": "Health — Sound /ʃ/ (Medium Level)",
               "audio": "audio/topics/environment/paragraphs/sh/p-medium.mp3"
             },
             "hard": {
               "text": "Illegal dumping of household rubbish along the watershed had severely degraded the local ecosystem, choking native vegetation and threatening river fish. To reverse the damage, environmental volunteers spent the entire weekend extracting tangled plastic trash from beneath every riverside bush. Restoring the natural beauty of the park not only protects aquatic biodiversity but allows residents to enjoy clean water and fresh air once again.",
-              "translation": "Environment — Sound /ʃ/ (Hard Level)",
+              "translation": "Health — Sound /ʃ/ (Hard Level)",
               "audio": "audio/topics/environment/paragraphs/sh/p-hard.mp3"
             }
           }
@@ -6246,7 +6246,7 @@ const SPEAKIE_TOPICS_CATALOG = {
     },
     "practiceCurriculum": {
       "topicId": "environment",
-      "topicName": "Environment",
+      "topicName": "Health",
       "level1_words": [
         {
           "index": 1,
@@ -6254,10 +6254,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "allergies",
           "ipa": "/ˈælədʒiz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -6265,10 +6265,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "calories",
           "ipa": "/ˈkæləriz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -6276,10 +6276,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "diagnose",
           "ipa": "/ˈdaɪəɡnəʊz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -6287,10 +6287,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "pills",
           "ipa": "/pɪlz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -6298,10 +6298,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "muscles",
           "ipa": "/ˈmʌslz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -6309,10 +6309,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "lungs",
           "ipa": "/lʌŋz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -6320,10 +6320,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "nerves",
           "ipa": "/nɜːvz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -6331,10 +6331,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "remedies",
           "ipa": "/ˈremədiz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -6342,10 +6342,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "symptoms",
           "ipa": "/ˈsɪmptəmz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -6353,10 +6353,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "word": "wheeze",
           "ipa": "/wiːz/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -6364,10 +6364,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "coughs",
           "ipa": "/kɒfs/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -6375,10 +6375,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "fitness",
           "ipa": "/ˈfɪtnəs/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -6386,10 +6386,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "illness",
           "ipa": "/ˈɪlnəs/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -6397,10 +6397,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "ice",
           "ipa": "/aɪs/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -6408,10 +6408,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "joints",
           "ipa": "/dʒɔɪnts/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -6419,10 +6419,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "lips",
           "ipa": "/lɪps/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -6430,10 +6430,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "hips",
           "ipa": "/hɪps/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -6441,10 +6441,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "reduce",
           "ipa": "/rɪˈdjuːs/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -6452,10 +6452,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "rinse",
           "ipa": "/rɪns/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -6463,10 +6463,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "word": "weakness",
           "ipa": "/ˈwiːknəs/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -6474,10 +6474,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "sunlight",
           "ipa": "/ˈsʌn.laɪt/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -6485,10 +6485,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "habitat",
           "ipa": "/ˈhæb.ɪ.tæt/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -6496,10 +6496,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "drought",
           "ipa": "/draʊt/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -6507,10 +6507,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "extinct",
           "ipa": "/ɪkˈstɪŋkt/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -6518,10 +6518,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "planet",
           "ipa": "/ˈplæn.ɪt/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -6529,10 +6529,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "heat",
           "ipa": "/hiːt/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -6540,10 +6540,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "melt",
           "ipa": "/melt/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -6551,10 +6551,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "threat",
           "ipa": "/θret/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -6562,10 +6562,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "desert",
           "ipa": "/ˈdez.ət/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -6573,10 +6573,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "word": "watt",
           "ipa": "/wɒt/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -6584,10 +6584,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "solve",
           "ipa": "/sɒlv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -6595,10 +6595,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "remove",
           "ipa": "/rɪˈmuːv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -6606,10 +6606,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "improve",
           "ipa": "/ɪmˈpruːv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -6617,10 +6617,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "reserve",
           "ipa": "/rɪˈzɜːv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -6628,10 +6628,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "wave",
           "ipa": "/weɪv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -6639,10 +6639,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "cave",
           "ipa": "/keɪv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -6650,10 +6650,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "thrive",
           "ipa": "/θraɪv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -6661,10 +6661,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "dissolve",
           "ipa": "/dɪˈzɒlv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -6672,10 +6672,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "evolve",
           "ipa": "/ɪˈvɒlv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -6683,10 +6683,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "word": "starve",
           "ipa": "/stɑːv/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -6694,10 +6694,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "rock",
           "ipa": "/rɒk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -6705,10 +6705,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "smoke",
           "ipa": "/sməʊk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -6716,10 +6716,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "leak",
           "ipa": "/liːk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -6727,10 +6727,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "sink",
           "ipa": "/sɪŋk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -6738,10 +6738,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "creek",
           "ipa": "/kriːk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -6749,10 +6749,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "arctic",
           "ipa": "/ˈɑːk.tɪk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -6760,10 +6760,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "peak",
           "ipa": "/piːk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -6771,10 +6771,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "bike",
           "ipa": "/baɪk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -6782,10 +6782,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "truck",
           "ipa": "/trʌk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -6793,10 +6793,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "word": "electric",
           "ipa": "/ɪˈlek.trɪk/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -6804,10 +6804,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "manage",
           "ipa": "/ˈmæn.ɪdʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -6815,10 +6815,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "encourage",
           "ipa": "/ɪnˈkʌr.ɪdʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -6826,10 +6826,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "pledge",
           "ipa": "/pledʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -6837,10 +6837,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "village",
           "ipa": "/ˈvɪl.ɪdʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -6848,10 +6848,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "edge",
           "ipa": "/edʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -6859,10 +6859,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "bridge",
           "ipa": "/brɪdʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -6870,10 +6870,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "storage",
           "ipa": "/ˈstɔː.rɪdʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -6881,10 +6881,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "foliage",
           "ipa": "/ˈfəʊ.li.ɪdʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -6892,10 +6892,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "discharge",
           "ipa": "/dɪsˈtʃɑːdʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -6903,10 +6903,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "word": "usage",
           "ipa": "/ˈjuː.sɪdʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -6914,10 +6914,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "fuel",
           "ipa": "/ˈfjuː.əl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -6925,10 +6925,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "coal",
           "ipa": "/kəʊl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -6936,10 +6936,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "oil",
           "ipa": "/ɔɪl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -6947,10 +6947,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "landfill",
           "ipa": "/ˈlænd.fɪl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -6958,10 +6958,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "chemical",
           "ipa": "/ˈkem.ɪ.kəl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -6969,10 +6969,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "coastal",
           "ipa": "/ˈkəʊ.stəl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -6980,10 +6980,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "tropical",
           "ipa": "/ˈtrɒp.ɪ.kəl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -6991,10 +6991,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "disposal",
           "ipa": "/dɪˈspəʊ.zəl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7002,10 +7002,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "survival",
           "ipa": "/səˈvaɪ.vəl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7013,10 +7013,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "word": "sustainable",
           "ipa": "/səˈsteɪ.nə.bəl/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -7024,10 +7024,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "wash",
           "ipa": "/wɒʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7035,10 +7035,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "crash",
           "ipa": "/kræʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7046,10 +7046,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "splash",
           "ipa": "/splæʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7057,10 +7057,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "crush",
           "ipa": "/krʌʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7068,10 +7068,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "extinguish",
           "ipa": "/ɪkˈstɪŋ.ɡwɪʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7079,10 +7079,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "nourish",
           "ipa": "/ˈnʌr.ɪʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7090,10 +7090,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "flourish",
           "ipa": "/ˈflʌr.ɪʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7101,10 +7101,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "vanish",
           "ipa": "/ˈvæn.ɪʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7112,10 +7112,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "marsh",
           "ipa": "/mɑːʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7123,10 +7123,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "word": "brush",
           "ipa": "/brʌʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         }
       ],
       "level2_phrases": [
@@ -7136,10 +7136,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "burn excess calories",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7147,10 +7147,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "suffer from food allergies",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7158,10 +7158,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "diagnose an illness",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7169,10 +7169,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "swallow bitter pills",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7180,10 +7180,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "strengthen your muscles",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7191,10 +7191,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "clear your lungs",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7202,10 +7202,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "calm your nerves",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7213,10 +7213,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "try herbal remedies",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7224,10 +7224,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "relieve mild symptoms",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7235,10 +7235,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "phrase": "start to wheeze",
           "ipa": "/z/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -7246,10 +7246,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "improve physical fitness",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7257,10 +7257,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "recover from a serious illness",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7268,10 +7268,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "apply an ice pack",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7279,10 +7279,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "protect stiff joints",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7290,10 +7290,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "soothe dry lips",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7301,10 +7301,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "stretch tight hips",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7312,10 +7312,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "reduce sugar intake",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7323,10 +7323,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "rinse your mouth",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7334,10 +7334,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "experience muscle weakness",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7345,10 +7345,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "phrase": "have dry coughs",
           "ipa": "/s/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -7356,10 +7356,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "natural sunlight",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7367,10 +7367,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "destroy a habitat",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7378,10 +7378,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "survive a drought",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7389,10 +7389,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "become extinct",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7400,10 +7400,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "save the planet",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7411,10 +7411,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "trap heat",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7422,10 +7422,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "melt away",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7433,10 +7433,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "pose a threat",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7444,10 +7444,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "turn into a desert",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7455,10 +7455,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "phrase": "cut down on waste",
           "ipa": "/t/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -7466,10 +7466,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "solve environmental problems",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7477,10 +7477,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "remove toxic waste",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7488,10 +7488,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "improve air quality",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7499,10 +7499,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "nature reserve",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7510,10 +7510,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "tidal wave",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7521,10 +7521,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "limestone cave",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7532,10 +7532,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "thrive in the wild",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7543,10 +7543,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "dissolve in water",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7554,10 +7554,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "adapt and evolve",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7565,10 +7565,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "phrase": "starve to death",
           "ipa": "/v/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -7576,10 +7576,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "black smoke",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7587,10 +7587,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "fix an oil leak",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7598,10 +7598,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "sink to the bottom",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7609,10 +7609,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "mountain creek",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7620,10 +7620,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "arctic ice",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7631,10 +7631,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "mountain peak",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7642,10 +7642,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "ride a bike",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7653,10 +7653,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "garbage truck",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7664,10 +7664,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "electric cars",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7675,10 +7675,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "phrase": "rock erosion",
           "ipa": "/k/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -7686,10 +7686,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "manage natural resources",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7697,10 +7697,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "encourage recycling",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7708,10 +7708,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "sign a green pledge",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7719,10 +7719,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "rural village",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7730,10 +7730,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "edge of the forest",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7741,10 +7741,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "cross the bridge",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7752,10 +7752,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "battery storage",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7763,10 +7763,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "dense foliage",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7774,10 +7774,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "chemical discharge",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7785,10 +7785,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "phrase": "reduce water usage",
           "ipa": "/dʒ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -7796,10 +7796,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "clean fuel",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7807,10 +7807,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "burn coal",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7818,10 +7818,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "oil spill",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7829,10 +7829,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "landfill site",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7840,10 +7840,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "chemical waste",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7851,10 +7851,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "coastal erosion",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7862,10 +7862,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "tropical rainforest",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7873,10 +7873,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "waste disposal",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7884,10 +7884,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "fight for survival",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -7895,10 +7895,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "phrase": "sustainable development",
           "ipa": "/l/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -7906,10 +7906,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "wash ashore",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -7917,10 +7917,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "waves crash",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -7928,10 +7928,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "make a splash",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -7939,10 +7939,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "crush aluminum cans",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -7950,10 +7950,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "extinguish a forest fire",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 6,
@@ -7961,10 +7961,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "nourish the soil",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 7,
@@ -7972,10 +7972,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "help wildlife flourish",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 8,
@@ -7983,10 +7983,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "vanish without a trace",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 9,
@@ -7994,10 +7994,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "protect a coastal marsh",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 10,
@@ -8005,10 +8005,10 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "phrase": "clear dry brush",
           "ipa": "/ʃ/",
-          "meaning": "Environment",
+          "meaning": "Health",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         }
       ],
       "level3_sentences": [
@@ -8033,10 +8033,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/z/g1-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 1",
+          "meaning": "Health — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -8059,10 +8059,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/z/g2-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 2",
+          "meaning": "Health — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -8085,10 +8085,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/z/g3-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 3",
+          "meaning": "Health — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -8111,10 +8111,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/z/g4-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 4",
+          "meaning": "Health — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -8137,10 +8137,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/z/g5-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 5",
+          "meaning": "Health — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -8163,10 +8163,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/s/g1-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 1",
+          "meaning": "Health — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -8189,10 +8189,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/s/g2-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 2",
+          "meaning": "Health — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -8215,10 +8215,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/s/g3-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 3",
+          "meaning": "Health — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -8241,10 +8241,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/s/g4-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 4",
+          "meaning": "Health — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -8267,10 +8267,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/s/g5-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 5",
+          "meaning": "Health — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -8293,10 +8293,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g1-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 1",
+          "meaning": "Health — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -8319,10 +8319,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g2-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 2",
+          "meaning": "Health — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -8345,10 +8345,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g3-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 3",
+          "meaning": "Health — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -8371,10 +8371,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g4-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 4",
+          "meaning": "Health — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -8397,10 +8397,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g5-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 5",
+          "meaning": "Health — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -8423,10 +8423,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g1-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 1",
+          "meaning": "Health — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -8449,10 +8449,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g2-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 2",
+          "meaning": "Health — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -8475,10 +8475,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g3-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 3",
+          "meaning": "Health — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -8501,10 +8501,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g4-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 4",
+          "meaning": "Health — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -8527,10 +8527,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g5-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 5",
+          "meaning": "Health — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -8553,10 +8553,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g1-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 1",
+          "meaning": "Health — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -8579,10 +8579,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g2-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 2",
+          "meaning": "Health — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -8605,10 +8605,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g3-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 3",
+          "meaning": "Health — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -8631,10 +8631,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g4-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 4",
+          "meaning": "Health — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -8657,10 +8657,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g5-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 5",
+          "meaning": "Health — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -8683,10 +8683,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g1-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 1",
+          "meaning": "Health — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -8709,10 +8709,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g2-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 2",
+          "meaning": "Health — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -8735,10 +8735,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g3-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 3",
+          "meaning": "Health — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -8761,10 +8761,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g4-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 4",
+          "meaning": "Health — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -8787,10 +8787,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g5-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 5",
+          "meaning": "Health — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -8813,10 +8813,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g1-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 1",
+          "meaning": "Health — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -8839,10 +8839,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g2-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 2",
+          "meaning": "Health — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -8865,10 +8865,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g3-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 3",
+          "meaning": "Health — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -8891,10 +8891,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g4-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 4",
+          "meaning": "Health — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -8917,10 +8917,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g5-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 5",
+          "meaning": "Health — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -8943,10 +8943,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g1-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 1",
+          "meaning": "Health — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -8969,10 +8969,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g2-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 2",
+          "meaning": "Health — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -8995,10 +8995,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g3-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 3",
+          "meaning": "Health — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 4,
@@ -9021,10 +9021,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g4-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 4",
+          "meaning": "Health — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 5,
@@ -9047,10 +9047,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g5-hard.mp3"
             }
           },
-          "meaning": "Environment — Sentence 5",
+          "meaning": "Health — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         }
       ],
       "level4_paragraphs": [
@@ -9062,9 +9062,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Easy",
           "text": "Sarah has severe allergies to dust and pollen. In spring, she often starts to wheeze and feels terrible. She goes to the clinic, and the doctor gives her some pills. After taking them, her symptoms disappear.",
           "audio": "audio/topics/environment/practice-paragraphs/z/p-easy.mp3",
-          "meaning": "Environment — Easy Paragraph (/z/)",
+          "meaning": "Health — Easy Paragraph (/z/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -9074,9 +9074,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Medium",
           "text": "Whenever spring arrived, Sarah used to dread the outdoors because of her severe allergies. Dust and pollen would irritate her lungs, causing her to wheeze and feel exhausted. Last month, she visited a specialist to diagnose the exact triggers. Alongside standard pills, he suggested breathing exercises to strengthen her lungs and calm her nerves.",
           "audio": "audio/topics/environment/practice-paragraphs/z/p-medium.mp3",
-          "meaning": "Environment — Medium Paragraph (/z/)",
+          "meaning": "Health — Medium Paragraph (/z/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -9086,9 +9086,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Hard",
           "text": "For years, Sarah’s life was disrupted every spring by debilitating seasonal allergies that left her struggling to breathe. Exposure to pollen would instantly inflame her lungs, causing her to wheeze uncontrollably and draining her energy. Determined to find a long-term solution, she consulted an immunologist to thoroughly diagnose her condition. Instead of merely relying on high-dose pills to mask the symptoms, she adopted a holistic plan involving targeted breathing routines to fortify her lungs, herbal remedies to soothe her nerves, and a clean diet to boost her overall resilience.",
           "audio": "audio/topics/environment/practice-paragraphs/z/p-hard.mp3",
-          "meaning": "Environment — Hard Paragraph (/z/)",
+          "meaning": "Health — Hard Paragraph (/z/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -9098,9 +9098,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Easy",
           "text": "Anna fell down while jogging and hurt her knee. She put some ice on it right away. She also had a cold and some dry coughs. She drank warm tea to soothe her dry lips and rested at home.",
           "audio": "audio/topics/environment/practice-paragraphs/s/p-easy.mp3",
-          "meaning": "Environment — Easy Paragraph (/s/)",
+          "meaning": "Health — Easy Paragraph (/s/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -9110,9 +9110,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Medium",
           "text": "While training for a marathon to boost her fitness, Anna tripped on an uneven pavement and twisted her knee. To reduce the swelling around her joints, she immediately applied an ice pack. Unfortunately, the cold weather also left her with dry coughs and a general feeling of weakness, forcing her to take a break from running.",
           "audio": "audio/topics/environment/practice-paragraphs/s/p-medium.mp3",
-          "meaning": "Environment — Medium Paragraph (/s/)",
+          "meaning": "Health — Medium Paragraph (/s/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -9122,9 +9122,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Hard",
           "text": "Determined to reach peak physical fitness before the autumn marathon, Anna pushed herself through grueling daily workouts until an accidental fall left her with a severely bruised knee. Acting quickly, she wrapped some ice in a towel to reduce inflammation in her sensitive joints. Simultaneously, a sudden drop in temperature triggered irritating dry coughs and a lingering sense of weakness, reminding her that recovery from illness and injury is just as vital as intense training.",
           "audio": "audio/topics/environment/practice-paragraphs/s/p-hard.mp3",
-          "meaning": "Environment — Hard Paragraph (/s/)",
+          "meaning": "Health — Hard Paragraph (/s/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -9134,9 +9134,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Easy",
           "text": "Liam wants to save the planet. At home, he turns off lights to save every watt of power. He opens the curtains to use natural sunlight during the day. He knows that extreme heat and long drought are a big threat to animals.",
           "audio": "audio/topics/environment/practice-paragraphs/t/p-easy.mp3",
-          "meaning": "Environment — Easy Paragraph (/t/)",
+          "meaning": "Health — Easy Paragraph (/t/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -9146,9 +9146,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Medium",
           "text": "Liam is an environmental engineer who designs eco-friendly houses to help protect the planet. His latest project uses large windows to maximize natural sunlight and solar roofs to save every watt of grid electricity. He believes sustainable architecture is essential because rising global heat and severe drought pose a growing threat to human communities.",
           "audio": "audio/topics/environment/practice-paragraphs/t/p-medium.mp3",
-          "meaning": "Environment — Medium Paragraph (/t/)",
+          "meaning": "Health — Medium Paragraph (/t/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -9158,9 +9158,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Hard",
           "text": "Driven by a passion to protect our planet from ecological collapse, Liam specializes in designing zero-emission buildings for arid regions. By orienting structures to capture natural sunlight without trapping excessive heat, his designs reduce cooling costs and save every watt of energy. This innovation is critical as prolonged drought causes fertile land to turn into desert, creating an existential threat that could drive vulnerable wildlife species to become extinct.",
           "audio": "audio/topics/environment/practice-paragraphs/t/p-hard.mp3",
-          "meaning": "Environment — Hard Paragraph (/t/)",
+          "meaning": "Health — Hard Paragraph (/t/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -9170,9 +9170,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Easy",
           "text": "Elena works at a big nature reserve. Her job is to help wild animals thrive. Yesterday, she helped remove old fishing nets near a sea cave. She loves working to solve nature's problems.",
           "audio": "audio/topics/environment/practice-paragraphs/v/p-easy.mp3",
-          "meaning": "Environment — Easy Paragraph (/v/)",
+          "meaning": "Health — Easy Paragraph (/v/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -9182,9 +9182,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Medium",
           "text": "Elena is a dedicated conservationist at a coastal nature reserve. Her main goal is to improve the local habitat so that seals and seabirds can thrive without human interference. Yesterday, after a huge ocean wave washed debris into a rocky cave, she led a team to remove the tangled plastic nets before any animals got trapped.",
           "audio": "audio/topics/environment/practice-paragraphs/v/p-medium.mp3",
-          "meaning": "Environment — Medium Paragraph (/v/)",
+          "meaning": "Health — Medium Paragraph (/v/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -9194,9 +9194,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Hard",
           "text": "As the head ecologist at a marine nature reserve, Elena constantly searches for innovative ways to solve complex environmental challenges. Because toxic plastics do not dissolve in seawater, she organizes weekly patrols to remove hazardous debris from hidden coves and every coastal cave along the shoreline. Thanks to her tireless efforts to improve water cleanliness and protect food sources, native marine species no longer starve during harsh winters and have begun to thrive once again.",
           "audio": "audio/topics/environment/practice-paragraphs/v/p-hard.mp3",
-          "meaning": "Environment — Hard Paragraph (/v/)",
+          "meaning": "Health — Hard Paragraph (/v/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -9206,9 +9206,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Easy",
           "text": "David rides his electric bike near a quiet creek. Yesterday, he saw dark smoke coming from an old truck. He also noticed an oil leak near a big rock. He called the local rangers to help.",
           "audio": "audio/topics/environment/practice-paragraphs/k/p-easy.mp3",
-          "meaning": "Environment — Easy Paragraph (/k/)",
+          "meaning": "Health — Easy Paragraph (/k/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -9218,9 +9218,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Medium",
           "text": "David enjoys cycling on his electric bike along the trail beside Silver Creek. Yesterday afternoon, he spotted a broken-down delivery truck blowing black smoke into the trees. Worse still, an oil leak from the engine was dripping onto a mossy rock near the water, so David immediately reported the hazard.",
           "audio": "audio/topics/environment/practice-paragraphs/k/p-medium.mp3",
-          "meaning": "Environment — Medium Paragraph (/k/)",
+          "meaning": "Health — Medium Paragraph (/k/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -9230,9 +9230,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Hard",
           "text": "As a volunteer environmental monitor, David regularly patrols the valley below Eagle Peak on his electric bike. Yesterday, while inspecting the water clarity of the local creek, he discovered an abandoned diesel truck emitting thick smoke and suffering from a severe fuel leak. Realizing the toxic liquid was spreading across the river rock and threatening to sink into the gravel bed, he alerted emergency cleanup crews to prevent groundwater contamination.",
           "audio": "audio/topics/environment/practice-paragraphs/k/p-hard.mp3",
-          "meaning": "Environment — Hard Paragraph (/k/)",
+          "meaning": "Health — Hard Paragraph (/k/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -9242,9 +9242,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Easy",
           "text": "Leo lives in a small village near a forest. Every morning, he walks across an old bridge to look at the green foliage. He wants to encourage his neighbors to protect the edge of the woods.",
           "audio": "audio/topics/environment/practice-paragraphs/dz/p-easy.mp3",
-          "meaning": "Environment — Easy Paragraph (/dʒ/)",
+          "meaning": "Health — Easy Paragraph (/dʒ/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -9254,9 +9254,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Medium",
           "text": "Leo lives in a peaceful eco-village located right at the edge of a national forest. Last month, while walking across the wooden bridge over the stream, he noticed an illegal chemical discharge coming from an upstream workshop. Determined to manage the crisis, Leo gathered residents to sign a community pledge to clean up the water.",
           "audio": "audio/topics/environment/practice-paragraphs/dz/p-medium.mp3",
-          "meaning": "Environment — Medium Paragraph (/dʒ/)",
+          "meaning": "Health — Medium Paragraph (/dʒ/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -9266,9 +9266,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Hard",
           "text": "Growing up in an agricultural village nestled along the edge of a protected woodland, Leo developed a deep respect for environmental stewardship. When a factory upstream began releasing toxic discharge into the river near the historic stone bridge, threatening the dense riverside foliage, he organized a local coalition. Through persistent advocacy, they forced the company to install proper waste storage facilities and successfully encouraged regional leaders to enforce stricter ecological protections.",
           "audio": "audio/topics/environment/practice-paragraphs/dz/p-hard.mp3",
-          "meaning": "Environment — Hard Paragraph (/dʒ/)",
+          "meaning": "Health — Hard Paragraph (/dʒ/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -9278,9 +9278,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Easy",
           "text": "Sofia lives in a coastal town. She wants a sustainable future for her community. She helps clean up oil on the beach and teaches people about safe trash disposal. She knows that clean water is important for animal survival.",
           "audio": "audio/topics/environment/practice-paragraphs/l/p-easy.mp3",
-          "meaning": "Environment — Easy Paragraph (/l/)",
+          "meaning": "Health — Easy Paragraph (/l/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -9290,9 +9290,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Medium",
           "text": "Sofia works as an environmental educator in a busy coastal city. She visits local schools to explain how burning coal and fossil fuel harms the planet. She also organizes workshops on proper waste disposal so that fewer plastic bags and chemical containers end up in the town landfill.",
           "audio": "audio/topics/environment/practice-paragraphs/l/p-medium.mp3",
-          "meaning": "Environment — Medium Paragraph (/l/)",
+          "meaning": "Health — Medium Paragraph (/l/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -9302,9 +9302,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Hard",
           "text": "Dedicated to building a truly sustainable society, Sofia leads a non-profit organization in her coastal region. Her team campaigns against offshore oil drilling and advocates for replacing outdated coal plants with clean, renewable fuel sources. By educating residents on responsible waste disposal and preventing toxic chemical runoff from reaching the local landfill, she helps safeguard the long-term survival of both marine and tropical migratory species.",
           "audio": "audio/topics/environment/practice-paragraphs/l/p-hard.mp3",
-          "meaning": "Environment — Hard Paragraph (/l/)",
+          "meaning": "Health — Hard Paragraph (/l/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 1,
@@ -9314,9 +9314,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Easy",
           "text": "Ben walks near a quiet marsh every morning. He likes to hear the waves crash and see fish splash in the water. He helps clear dry brush so fires cannot start. He loves watching green plants flourish.",
           "audio": "audio/topics/environment/practice-paragraphs/sh/p-easy.mp3",
-          "meaning": "Environment — Easy Paragraph (/ʃ/)",
+          "meaning": "Health — Easy Paragraph (/ʃ/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 2,
@@ -9326,9 +9326,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Medium",
           "text": "Ben works as a conservation volunteer at a protected coastal marsh. Every morning, as ocean waves crash against the outer dunes, he walks the trails to remove dry brush that could fuel summer wildfires. He also collects plastic bottles that wash ashore, ensuring that native reeds and water birds continue to flourish.",
           "audio": "audio/topics/environment/practice-paragraphs/sh/p-medium.mp3",
-          "meaning": "Environment — Medium Paragraph (/ʃ/)",
+          "meaning": "Health — Medium Paragraph (/ʃ/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         },
         {
           "index": 3,
@@ -9338,9 +9338,9 @@ const SPEAKIE_TOPICS_CATALOG = {
           "level": "Hard",
           "text": "As a wetland biologist, Ben is dedicated to preventing fragile coastal ecosystems from beginning to vanish due to urban development. His daily routine involves monitoring how tidal waters nourish the salt marsh, listening to frogs splash in the reeds, and clearing flammable brush so firefighters can easily extinguish any accidental sparks. Through his team's efforts to remove debris that waves crash onto the shore, this vital habitat continues to flourish for future generations.",
           "audio": "audio/topics/environment/practice-paragraphs/sh/p-hard.mp3",
-          "meaning": "Environment — Hard Paragraph (/ʃ/)",
+          "meaning": "Health — Hard Paragraph (/ʃ/)",
           "topic": "environment",
-          "topicName": "Environment"
+          "topicName": "Health"
         }
       ]
     }
