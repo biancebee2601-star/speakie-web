@@ -1,0 +1,2223 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SpeaKie - Speak English Clearly without Dropping Final Sounds</title>
+  
+  <!-- Google Fonts: Nunito for cute rounded friendly typography & Noto Sans for IPA -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================
+       SPEAKIE OCEAN DESIGN SYSTEM
+       ========================================================== */
+    :root {
+      --bg-sky: #e9f4fd;
+      --bg-sky-light: #f4faff;
+      --bg-wave-1: #d2ebfd;
+      --bg-wave-2: #badffb;
+      
+      --text-dark: #1e293b;
+      --text-body: #475569;
+      --text-muted: #64748b;
+      
+      --brand-blue: #2563eb;
+      --brand-blue-dark: #1d4ed8;
+      --brand-blue-soft: #38bdf8;
+      --brand-accent-yellow: #f59e0b;
+      
+      --card-bg: #ffffff;
+      --card-border: #d0e7ff;
+      --card-shadow: 0 8px 24px -4px rgba(56, 189, 248, 0.16), 0 4px 10px -2px rgba(37, 99, 235, 0.08);
+      --card-shadow-hover: 0 16px 32px -6px rgba(56, 189, 248, 0.28), 0 8px 16px -4px rgba(37, 99, 235, 0.14);
+      
+      --radius-sm: 0.5rem;
+      --radius-md: 0.875rem;
+      --radius-lg: 1.25rem;
+      --radius-xl: 1.75rem;
+      --radius-full: 9999px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+    }
+    @media (min-width: 769px) {
+      html { font-size: 17.5px; }
+    }
+    @media (min-width: 1600px) {
+      html { font-size: 19px; }
+    }
+    @media (min-width: 1900px) {
+      html { font-size: 21px; }
+    }
+    @media (min-width: 2300px) {
+      html { font-size: 23.5px; }
+    }
+    @media (min-width: 2800px) {
+      html { font-size: 26px; }
+    }
+
+    html, body {
+      font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: var(--bg-sky);
+      color: var(--text-dark);
+      min-height: 100vh;
+      line-height: 1.6;
+      overflow-x: hidden;
+      width: 100%;
+      scroll-behavior: smooth;
+    }
+
+    .ipa {
+      font-family: 'Noto Sans', sans-serif;
+    }
+
+    /* Container - Auto-fit across all screen sizes */
+    .container {
+      max-width: min(1560px, 96vw);
+      margin: 0 auto;
+      padding: 0 clamp(1rem, 2.2vw, 2.25rem);
+      width: 100%;
+    }
+
+    /* ==========================================================
+       TOP NAVBAR
+       ========================================================== */
+    .landing-header {
+      padding: 1.25rem 0;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(233, 244, 253, 0.88);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      transition: all 0.3s ease;
+    }
+
+    .navbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+    }
+
+    /* Brand Logo */
+    .brand-logo-wrap {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+      color: var(--text-dark);
+      cursor: pointer;
+    }
+
+    .brand-logo-img {
+      width: 46px;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 4px 8px rgba(56, 189, 248, 0.3));
+      animation: float-gentle 4s ease-in-out infinite alternate;
+    }
+
+    .brand-logo-text {
+      font-size: 1.85rem;
+      font-weight: 900;
+      color: #1d4ed8;
+      letter-spacing: -0.02em;
+    }
+
+    /* Nav Links */
+    .nav-links-menu {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-link-item a {
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: 800;
+      color: var(--text-body);
+      transition: color 0.2s ease;
+      position: relative;
+    }
+
+    .nav-link-item a:hover {
+      color: #1d4ed8;
+    }
+
+    /* Nav Action Buttons */
+    .nav-actions-group {
+      display: flex;
+      align-items: center;
+      gap: 0.85rem;
+    }
+
+    .btn-login {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.55rem 1.6rem;
+      font-size: 0.95rem;
+      font-weight: 800;
+      border-radius: var(--radius-full);
+      background: #ffffff;
+      border: 1.5px solid #2563eb;
+      color: #2563eb;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08);
+      font-family: inherit;
+    }
+
+    .btn-login:hover {
+      background: #eff6ff;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 10px rgba(37, 99, 235, 0.16);
+    }
+
+    .btn-get-started {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0.55rem 1.6rem;
+      font-size: 0.95rem;
+      font-weight: 800;
+      border-radius: var(--radius-full);
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+      border: 1.5px solid #1d4ed8;
+      color: #ffffff;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.32);
+      font-family: inherit;
+    }
+
+    .btn-get-started:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.45);
+    }
+
+    /* Mobile Hamburger */
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: #1d4ed8;
+      padding: 0.5rem;
+    }
+
+    /* ==========================================================
+       HERO SECTION (FAITHFUL TO USER ATTACHED IMAGE)
+       ========================================================== */
+    .hero-landing-section {
+      position: relative;
+      padding: 2.5rem 0 7rem;
+      overflow: hidden;
+      min-height: calc(100vh - 80px);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-grid-2cols {
+      display: grid;
+      grid-template-columns: 1.08fr 0.92fr;
+      align-items: center;
+      gap: 2.5rem;
+      position: relative;
+      z-index: 10;
+      width: 100%;
+    }
+
+    /* Left Column: Headlines & Badges */
+    .hero-left-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      max-width: 620px;
+    }
+
+    .headline-wrap {
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-h1-row {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      flex-wrap: wrap;
+    }
+
+    .text-speak-english {
+      font-size: 3.5rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+    }
+
+    /* Spark rays next to English */
+    .spark-rays-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 32px;
+      height: 32px;
+      color: var(--brand-accent-yellow);
+      animation: pulse-spark 2.5s infinite ease-in-out;
+    }
+
+    .text-clearly {
+      font-size: 3.9rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      letter-spacing: -0.03em;
+      line-height: 1.05;
+      margin-top: 0.1rem;
+    }
+
+    .sub-headline-row {
+      margin-top: 0.45rem;
+      font-size: 2.2rem;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .text-without-dropping {
+      color: var(--text-dark);
+      font-weight: 800;
+    }
+
+    .text-final-sounds {
+      color: #2563eb;
+      position: relative;
+      display: inline-block;
+      white-space: nowrap;
+    }
+
+    /* Cute curved underline under Final Sounds */
+    .text-final-sounds svg.sound-underline {
+      position: absolute;
+      left: 0;
+      bottom: -10px;
+      width: 100%;
+      height: 12px;
+      overflow: visible;
+    }
+
+    .hero-desc-p {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-body);
+      line-height: 1.65;
+      margin-bottom: 2rem;
+      max-width: 530px;
+    }
+
+    /* 4 Feature Badges (2x2 Grid) */
+    .feature-pills-2x2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.85rem 1rem;
+      width: 100%;
+      max-width: 520px;
+      margin-bottom: 2.25rem;
+    }
+
+    .feature-pill-badge {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      padding: 0.75rem 1.25rem;
+      background: #ffffff;
+      border: 1.5px solid var(--card-border);
+      border-radius: var(--radius-full);
+      box-shadow: 0 4px 12px rgba(56, 189, 248, 0.12);
+      font-size: 0.925rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      transition: all 0.25s ease;
+      white-space: nowrap;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .feature-pill-badge:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 8px 22px rgba(37, 99, 235, 0.2);
+      border-color: #2563eb;
+      color: #2563eb;
+    }
+
+    .feature-pill-badge:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .feature-card-highlight {
+      border-color: #2563eb !important;
+      box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.25), 0 16px 36px -5px rgba(37, 99, 235, 0.28) !important;
+      transform: translateY(-6px) scale(1.02) !important;
+      transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) !important;
+    }
+
+    .badge-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    /* CTA Start Speaking Button */
+    .hero-cta-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 1rem 2.5rem;
+      background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+      color: #ffffff;
+      font-size: 1.15rem;
+      font-weight: 900;
+      border-radius: var(--radius-full);
+      text-decoration: none;
+      box-shadow: 0 12px 28px rgba(37, 99, 235, 0.38);
+      border: 2px solid rgba(255, 255, 255, 0.4);
+      cursor: pointer;
+      transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+      font-family: inherit;
+    }
+
+    .hero-cta-button:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 16px 36px rgba(37, 99, 235, 0.48);
+    }
+
+    /* Right Column: Mascot & Speech Bubble */
+    .hero-right-mascot-area {
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    /* Speech Bubble: "Let's speak!" */
+    .speech-bubble-speaKie {
+      position: absolute;
+      top: -15px;
+      left: 10px;
+      background: #ffffff;
+      border: 2px solid #bfe0ff;
+      border-radius: 1.75rem;
+      padding: 0.85rem 1.6rem;
+      box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 20;
+      animation: float-gentle 3.5s ease-in-out infinite alternate;
+    }
+
+    .speech-spark-marks {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--brand-accent-yellow);
+      margin-bottom: 2px;
+    }
+
+    .speech-text-main {
+      font-size: 1.35rem;
+      font-weight: 900;
+      color: #1e3a8a;
+      line-height: 1.1;
+      text-align: center;
+    }
+
+    /* Speech bubble tail pointer */
+    .speech-bubble-speaKie::after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      right: 32px;
+      border-width: 12px 10px 0 0;
+      border-style: solid;
+      border-color: #ffffff transparent transparent transparent;
+      filter: drop-shadow(0 2px 2px rgba(56, 189, 248, 0.15));
+    }
+    .speech-bubble-speaKie::before {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      right: 31px;
+      border-width: 14px 12px 0 0;
+      border-style: solid;
+      border-color: #bfe0ff transparent transparent transparent;
+    }
+
+    /* Speech Bubble: Chrome Recommendation (Matches "Let's speak!" bubble style, positioned at top-right) */
+    .speech-bubble-chrome {
+      position: absolute;
+      top: -15px;
+      right: -10px;
+      background: #ffffff;
+      border: 2px solid #bfe0ff;
+      border-radius: 1.75rem;
+      padding: 0.75rem 1.25rem;
+      box-shadow: 0 10px 25px rgba(56, 189, 248, 0.2);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 20;
+      max-width: 300px;
+      animation: float-gentle 4s ease-in-out infinite alternate;
+      animation-delay: -1.8s;
+    }
+    .speech-bubble-chrome::after {
+      content: '';
+      position: absolute;
+      bottom: -12px;
+      left: 32px;
+      border-width: 12px 10px 0 0;
+      border-style: solid;
+      border-color: #ffffff transparent transparent transparent;
+      filter: drop-shadow(0 2px 2px rgba(56, 189, 248, 0.15));
+    }
+    .speech-bubble-chrome::before {
+      content: '';
+      position: absolute;
+      bottom: -15px;
+      left: 31px;
+      border-width: 14px 12px 0 0;
+      border-style: solid;
+      border-color: #bfe0ff transparent transparent transparent;
+    }
+    .speech-chrome-body {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      text-align: left;
+    }
+    .speech-chrome-icon-badge {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .speech-chrome-text {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: #1e3a8a;
+      line-height: 1.35;
+    }
+    .speech-chrome-text strong {
+      color: #0284c7;
+      font-weight: 900;
+    }
+
+    /* Big Mascot Seal */
+    .hero-jellyfish-big {
+      width: 100%;
+      max-width: 440px;
+      height: auto;
+      object-fit: contain;
+      margin-top: 32px;
+      filter: drop-shadow(0 18px 36px rgba(37, 99, 235, 0.22));
+      animation: jellyfish-bob 4.5s ease-in-out infinite alternate;
+      position: relative;
+      z-index: 10;
+    }
+
+    /* Floating Bubbles */
+    .decor-bubble {
+      position: absolute;
+      background: radial-gradient(circle at 35% 35%, rgba(255, 255, 255, 0.95), rgba(186, 230, 253, 0.4) 60%, rgba(56, 189, 248, 0.6) 100%);
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow: inset 0 0 6px rgba(255, 255, 255, 0.9), 0 4px 10px rgba(56, 189, 248, 0.2);
+      pointer-events: none;
+      animation: bubble-sway 6s ease-in-out infinite;
+    }
+
+    /* Bottom Scenery: Waves & Seaweeds */
+    .bottom-scenery-wrap {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      width: 100%;
+      pointer-events: none;
+      z-index: 5;
+      overflow: visible;
+    }
+
+    .ocean-wave-svg {
+      width: 100%;
+      height: 120px;
+      display: block;
+    }
+
+    .seaweed-corner-left {
+      position: absolute;
+      bottom: -4px;
+      left: 15px;
+      height: 165px;
+      width: auto;
+      z-index: 10;
+      pointer-events: auto;
+      cursor: pointer;
+      user-select: none;
+      transform-origin: bottom center;
+      filter: drop-shadow(0 4px 10px rgba(15, 60, 110, 0.08));
+      animation: floraSwayCornerLeft 5.6s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+      will-change: transform;
+      transition: filter 0.3s ease;
+    }
+
+    .seaweed-corner-right {
+      position: absolute;
+      bottom: -4px;
+      right: 15px;
+      height: 165px;
+      width: auto;
+      z-index: 10;
+      pointer-events: auto;
+      cursor: pointer;
+      user-select: none;
+      transform-origin: bottom center;
+      filter: drop-shadow(0 4px 10px rgba(15, 60, 110, 0.08));
+      animation: floraSwayCornerRight 5.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate 0.6s;
+      will-change: transform;
+      transition: filter 0.3s ease;
+    }
+
+    .seaweed-corner-left:hover,
+    .seaweed-corner-right:hover {
+      filter: drop-shadow(0 8px 16px rgba(15, 60, 110, 0.16)) brightness(1.05);
+    }
+
+    @keyframes floraSwayCornerLeft {
+      0% {
+        transform: rotate(-6deg) skewX(-4deg) scaleY(1);
+      }
+      35% {
+        transform: rotate(-1deg) skewX(-1deg) scaleY(1.02);
+      }
+      70% {
+        transform: rotate(5deg) skewX(3deg) scaleY(0.99);
+      }
+      100% {
+        transform: rotate(8deg) skewX(5deg) scaleY(0.97);
+      }
+    }
+
+    @keyframes floraSwayCornerRight {
+      0% {
+        transform: rotate(7deg) skewX(5deg) scaleY(0.98);
+      }
+      35% {
+        transform: rotate(1deg) skewX(1deg) scaleY(1.02);
+      }
+      70% {
+        transform: rotate(-4deg) skewX(-3deg) scaleY(1.01);
+      }
+      100% {
+        transform: rotate(-8deg) skewX(-5deg) scaleY(0.97);
+      }
+    }
+
+    /* ==========================================================
+       SECTION 2: LIVE PREVIEW OF THE 8 FINAL SOUNDS
+       ========================================================== */
+    .section-preview {
+      background: #ffffff;
+      padding: 5rem 0;
+      position: relative;
+      z-index: 10;
+    }
+
+    .section-title-wrap {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 3rem;
+    }
+
+    .tag-pill-badge {
+      display: inline-block;
+      padding: 0.35rem 1rem;
+      border-radius: var(--radius-full);
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #2563eb;
+      font-size: 0.85rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .section-title {
+      font-size: 2.25rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.05rem;
+      color: var(--text-body);
+      font-weight: 600;
+    }
+
+    .sounds-grid-8 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1.25rem;
+      margin-bottom: 3rem;
+    }
+
+    .sound-preview-card {
+      background: var(--bg-sky-light);
+      border: 1.5px solid var(--card-border);
+      border-radius: var(--radius-xl);
+      padding: 1.5rem;
+      text-align: center;
+      transition: all 0.25s ease;
+      cursor: pointer;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .sound-preview-card:hover {
+      background: #ffffff;
+      border-color: #38bdf8;
+      transform: translateY(-4px);
+      box-shadow: var(--card-shadow-hover);
+    }
+
+    .sound-ipa-box {
+      font-size: 2.25rem;
+      font-weight: 900;
+      color: #1d4ed8;
+      margin-bottom: 0.5rem;
+    }
+
+    .sound-type-badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: var(--radius-sm);
+      font-size: 0.75rem;
+      font-weight: 800;
+      margin-bottom: 0.75rem;
+    }
+    .sound-type-badge.voiced {
+      background: #f3e8ff;
+      color: #7c3aed;
+    }
+    .sound-type-badge.voiceless {
+      background: #e0f2fe;
+      color: #0284c7;
+    }
+
+    .sound-sample-word {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      margin-bottom: 0.2rem;
+    }
+
+    .sound-sample-ipa {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+
+    .btn-play-preview {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.45rem 1rem;
+      border-radius: var(--radius-full);
+      background: #ffffff;
+      border: 1.5px solid #bfdbfe;
+      color: #2563eb;
+      font-size: 0.85rem;
+      font-weight: 800;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+    .sound-preview-card:hover .btn-play-preview {
+      background: #2563eb;
+      border-color: #2563eb;
+      color: #ffffff;
+    }
+
+    /* Minimal Pairs Comparison Banner */
+    .minimal-demo-banner {
+      background: linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%);
+      border: 2px solid #bfdbfe;
+      border-radius: var(--radius-xl);
+      padding: 2.25rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 2rem;
+      flex-wrap: wrap;
+    }
+
+    /* ==========================================================
+       SECTION 3: 4 KEY FEATURES BREAKDOWN
+       ========================================================== */
+    .section-features {
+      padding: 5rem 0;
+      background: var(--bg-sky);
+    }
+
+    .features-grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .feature-card-big {
+      background: #ffffff;
+      border: 1.5px solid var(--card-border);
+      border-radius: var(--radius-xl);
+      padding: 2rem 1.5rem;
+      box-shadow: var(--card-shadow);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      transition: all 0.25s ease;
+    }
+
+    .feature-card-big:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--card-shadow-hover);
+      border-color: #38bdf8;
+    }
+
+    .feature-icon-bubble {
+      width: 52px;
+      height: 52px;
+      border-radius: var(--radius-lg);
+      background: #eff6ff;
+      border: 1.5px solid #bfdbfe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #2563eb;
+      margin-bottom: 1.25rem;
+    }
+
+    .feature-card-title {
+      font-size: 1.25rem;
+      font-weight: 900;
+      color: var(--text-dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .feature-card-desc {
+      font-size: 0.95rem;
+      color: var(--text-body);
+      font-weight: 600;
+      line-height: 1.6;
+    }
+
+    /* ==========================================================
+       SECTION 4: FAQ ACCORDION
+       ========================================================== */
+    .section-faq {
+      background: #ffffff;
+      padding: 5rem 0;
+    }
+
+    .faq-accordion-wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .faq-item {
+      border: 1.5px solid var(--card-border);
+      border-radius: var(--radius-lg);
+      background: var(--bg-sky-light);
+      overflow: hidden;
+      transition: all 0.2s;
+    }
+
+    .faq-question-btn {
+      width: 100%;
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      background: none;
+      border: none;
+      font-size: 1.1rem;
+      font-weight: 800;
+      color: var(--text-dark);
+      cursor: pointer;
+      text-align: left;
+      font-family: inherit;
+    }
+
+    .faq-answer-content {
+      padding: 0 1.5rem 1.25rem;
+      font-size: 0.95rem;
+      color: var(--text-body);
+      line-height: 1.65;
+      font-weight: 600;
+      display: none;
+    }
+
+    .faq-item.active .faq-answer-content {
+      display: block;
+    }
+
+    .faq-item.active .faq-chevron {
+      transform: rotate(180deg);
+    }
+
+    .faq-chevron {
+      transition: transform 0.25s ease;
+      color: #2563eb;
+      flex-shrink: 0;
+    }
+
+    /* ==========================================================
+       FOOTER
+       ========================================================== */
+    .landing-footer {
+      background: #0f172a;
+      color: #94a3b8;
+      padding: 4rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 2.5rem;
+      margin-bottom: 3rem;
+    }
+
+    .footer-brand h3 {
+      color: #ffffff;
+      font-size: 1.75rem;
+      font-weight: 900;
+      margin-bottom: 0.75rem;
+    }
+
+    .footer-col-title {
+      color: #ffffff;
+      font-size: 1rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 0.65rem;
+    }
+
+    .footer-links a {
+      color: #94a3b8;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.9rem;
+      transition: color 0.2s;
+    }
+
+    .footer-links a:hover {
+      color: #38bdf8;
+    }
+
+    .footer-bottom-bar {
+      border-top: 1px solid #1e293b;
+      padding-top: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    /* ==========================================================
+       KEYFRAME ANIMATIONS
+       ========================================================== */
+    @keyframes jellyfish-bob {
+      0% { transform: translateY(0) rotate(0deg); }
+      50% { transform: translateY(-14px) rotate(1.5deg); }
+      100% { transform: translateY(0) rotate(0deg); }
+    }
+
+    @keyframes float-gentle {
+      0% { transform: translateY(0); }
+      100% { transform: translateY(-8px); }
+    }
+
+    @keyframes bubble-sway {
+      0% { transform: translateY(0) scale(1); opacity: 0.7; }
+      50% { transform: translateY(-20px) scale(1.08); opacity: 0.9; }
+      100% { transform: translateY(0) scale(1); opacity: 0.7; }
+    }
+
+    @keyframes pulse-spark {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.15) rotate(5deg); opacity: 0.85; }
+    }
+
+    /* ==========================================================
+       RESPONSIVE BREAKPOINTS
+       ========================================================== */
+    @media (max-width: 980px) {
+      .hero-grid-2cols {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+        text-align: center;
+      }
+      .hero-left-content {
+        align-items: center;
+        max-width: 100%;
+      }
+      .hero-h1-row {
+        justify-content: center;
+      }
+      .hero-desc-p {
+        text-align: center;
+      }
+      .feature-pills-2x2 {
+        justify-content: center;
+      }
+      .speech-bubble-speaKie {
+        left: 50%;
+        transform: translateX(-50%);
+        top: -25px;
+      }
+      .speech-bubble-chrome {
+        bottom: -22px;
+        right: 50%;
+        transform: translateX(50%);
+        max-width: 320px;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links-menu {
+        display: none;
+      }
+      .text-speak-english {
+        font-size: 2.75rem;
+      }
+      .text-clearly {
+        font-size: 3rem;
+      }
+      .sub-headline-row {
+        font-size: 1.65rem;
+      }
+      .feature-pills-2x2 {
+        grid-template-columns: 1fr;
+      }
+      .seaweed-corner-left {
+        height: 110px;
+        left: 5px;
+      }
+      .seaweed-corner-right {
+        height: 110px;
+        right: 5px;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+/* ==========================================================
+   AUTH & NICKNAME MODAL STYLES
+   ========================================================== */
+.auth-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+  padding: 1.5rem;
+  animation: authFadeIn 0.25s ease-out;
+}
+@keyframes authFadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.auth-modal-card {
+  background: #ffffff;
+  border-radius: 28px;
+  width: 100%;
+  max-width: 480px;
+  padding: 2.5rem 2rem;
+  box-shadow: 0 25px 60px -15px rgba(37, 99, 235, 0.25), 0 0 0 1px rgba(191, 219, 254, 0.6);
+  text-align: center;
+  position: relative;
+  animation: authCardPop 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+}
+@keyframes authCardPop {
+  from { opacity: 0; transform: scale(0.92) translateY(12px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+.auth-modal-seal {
+  width: 96px;
+  height: auto;
+  margin-bottom: 0.85rem;
+  filter: drop-shadow(0 8px 16px rgba(59, 130, 246, 0.2));
+}
+.auth-modal-header h3 {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: #0f172a;
+  margin: 0 0 0.45rem 0;
+}
+.auth-modal-header p {
+  font-size: 0.95rem;
+  color: #64748b;
+  margin: 0 0 1.5rem 0;
+  line-height: 1.5;
+}
+.auth-form-group {
+  text-align: left;
+  margin-bottom: 1.5rem;
+}
+.auth-form-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: #1e293b;
+  margin-bottom: 0.5rem;
+}
+.nickname-input-wrap {
+  display: flex;
+  align-items: center;
+  border: 2px solid #cbd5e1;
+  border-radius: 16px;
+  padding: 0.35rem 1rem;
+  background: #f8fafc;
+  transition: all 0.2s ease;
+}
+.nickname-input-wrap:focus-within {
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+.nickname-prefix {
+  font-size: 1.15rem;
+  font-weight: 900;
+  color: #94a3b8;
+  margin-right: 0.4rem;
+  user-select: none;
+}
+.nickname-input-wrap input {
+  border: none;
+  outline: none;
+  background: transparent;
+  width: 100%;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #0f172a;
+  font-family: inherit;
+  padding: 0.5rem 0;
+}
+.nickname-status-msg {
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-top: 0.6rem;
+  min-height: 1.4rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  transition: all 0.2s ease;
+  color: #64748b;
+}
+.nickname-status-msg.status-checking { color: #2563eb; }
+.nickname-status-msg.status-available { color: #10b981; }
+.nickname-status-msg.status-taken { color: #ef4444; }
+.nickname-status-msg.status-invalid { color: #d97706; }
+
+.btn-primary-confirm {
+  background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+  color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  padding: 0.95rem 1.5rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  width: 100%;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.btn-primary-confirm:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(37, 99, 235, 0.4);
+}
+.btn-primary-confirm:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* Auth Toast Notifications */
+.auth-toast {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #0f172a;
+  color: #ffffff;
+  padding: 0.85rem 1.5rem;
+  border-radius: var(--radius-full);
+  font-size: 0.92rem;
+  font-weight: 700;
+  z-index: 100000;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  animation: toastSlideUp 0.3s ease-out;
+}
+@keyframes toastSlideUp {
+  from { opacity: 0; transform: translate(-50%, 20px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+.auth-toast.error {
+  background: #b91c1c;
+}
+.auth-toast.success {
+  background: #047857;
+}
+
+  </style>
+  <script src="speakie-ui-notify.js"></script>
+</head>
+<body>
+
+  <!-- ==========================================================
+       TOP NAVBAR: LOGO "SpeaKie" + LINKS + LOGIN & GET STARTED
+       ========================================================== -->
+  <header class="landing-header">
+    <div class="container navbar-inner">
+      <!-- Logo Brand -->
+      <a href="landing.html" class="brand-logo-wrap">
+        <img src="logo.png?v=4" alt="SpeaKie Mascot" class="brand-logo-img">
+        <span class="brand-logo-text">SpeaKie</span>
+      </a>
+
+      <!-- Center Links -->
+      <nav>
+        <ul class="nav-links-menu">
+          <li class="nav-link-item"><a href="#preview">About</a></li>
+          <li class="nav-link-item"><a href="#features">Features</a></li>
+        </ul>
+      </nav>
+
+      <!-- Right Action Buttons -->
+      <div class="nav-actions-group">
+        <a href="javascript:void(0)" onclick="handleGetStartedClick(event)" class="btn-login">Login</a>
+        <a href="javascript:void(0)" onclick="handleGetStartedClick(event)" class="btn-get-started">Get Started</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==========================================================
+       HERO SECTION: SPEAK ENGLISH CLEARLY WITHOUT DROPPING FINAL SOUNDS
+       ========================================================== -->
+  <section class="hero-landing-section">
+    <div class="container">
+      <div class="hero-grid-2cols">
+        
+        <!-- Left Column: Big Headlines & Badges -->
+        <div class="hero-left-content">
+          <div class="headline-wrap">
+            <div class="hero-h1-row">
+              <span class="text-speak-english">Speak English</span>
+              <!-- Spark energy rays icon in yellow (two parallel slanted energy strokes as in reference) -->
+              <span class="spark-rays-icon">
+                <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#f59e0b" stroke-width="3.5" stroke-linecap="round">
+                  <line x1="6" y1="18" x2="14" y2="6"/>
+                  <line x1="13" y1="18" x2="21" y2="6"/>
+                </svg>
+              </span>
+            </div>
+            
+            <div class="text-clearly">Clearly</div>
+            
+            <div class="sub-headline-row">
+              <span class="text-without-dropping">without Dropping </span>
+              <span class="text-final-sounds">
+                Final Sounds
+                <!-- Hand-drawn curved underline -->
+                <svg class="sound-underline" viewBox="0 0 160 12" fill="none">
+                  <path d="M2 9 C40 2 120 2 158 9" stroke="#2563eb" stroke-width="3.5" stroke-linecap="round"/>
+                </svg>
+              </span>
+            </div>
+          </div>
+
+          <p class="hero-desc-p">
+            Built specifically for Vietnamese learners to overcome final consonant dropping, develop natural muscle memory across 8 essential ending sounds, and speak English with crisp, fluent confidence.
+          </p>
+
+          <!-- 4 Feature Badges (2x2 Grid) Clickable to Jump to Section Below -->
+          <div class="feature-pills-2x2">
+            <!-- Badge 1: Visual IPA and Audio -->
+            <a href="#feature-visual-ipa" class="feature-pill-badge" onclick="scrollToFeature('feature-visual-ipa', event)" title="Click to view Visual IPA & Audio">
+              <span class="badge-icon" style="color:#2563eb;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+                  <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+                </svg>
+              </span>
+              <span>Visual IPA and Audio</span>
+            </a>
+
+            <!-- Badge 2: Shadow and Record -->
+            <a href="#feature-shadow-record" class="feature-pill-badge" onclick="scrollToFeature('feature-shadow-record', event)" title="Click to view Shadow & Record">
+              <span class="badge-icon" style="color:#f59e0b;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="18" y1="20" x2="18" y2="10"/>
+                  <line x1="12" y1="20" x2="12" y2="4"/>
+                  <line x1="6" y1="20" x2="6" y2="14"/>
+                </svg>
+              </span>
+              <span>Shadow and Record</span>
+            </a>
+
+            <!-- Badge 3: Voice Comparison -->
+            <a href="#feature-voice-comparison" class="feature-pill-badge" onclick="scrollToFeature('feature-voice-comparison', event)" title="Click to view Voice Comparison">
+              <span class="badge-icon" style="color:#38bdf8;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 10v4"/><path d="M6 6v12"/><path d="M10 3v18"/><path d="M14 8v8"/><path d="M18 5v14"/><path d="M22 10v4"/>
+                </svg>
+              </span>
+              <span>Voice Comparison</span>
+            </a>
+
+            <!-- Badge 4: Personal Notebook -->
+            <a href="#feature-personal-notebook" class="feature-pill-badge" onclick="scrollToFeature('feature-personal-notebook', event)" title="Click to view Personal Notebook">
+              <span class="badge-icon" style="color:#fbbf24;">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#fbbf24" stroke="#d97706" stroke-width="1.5">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                </svg>
+              </span>
+              <span>Personal Notebook</span>
+            </a>
+          </div>
+
+          <!-- Big CTA Button -->
+          <a href="javascript:void(0)" onclick="handleGetStartedClick(event)" class="hero-cta-button">
+            <span>Start Speaking</span>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Right Column: Speech Bubble + Seal Mascot -->
+        <div class="hero-right-mascot-area">
+          <!-- Speech Bubble "Let's speak!" -->
+          <div class="speech-bubble-speaKie">
+            <div class="speech-spark-marks">
+              <svg width="18" height="14" viewBox="0 0 24 18" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round">
+                <line x1="6" y1="14" x2="3" y2="4"/>
+                <line x1="18" y1="14" x2="21" y2="4"/>
+              </svg>
+            </div>
+            <div class="speech-text-main">Let's<br>speak!</div>
+          </div>
+
+          <!-- The Clean Transparent Seal Mascot -->
+          <img src="logo.png?v=4" alt="SpeaKie Seal Mascot" class="hero-jellyfish-big">
+
+          <!-- Ambient Floating Bubbles -->
+          <div class="decor-bubble" style="width: 26px; height: 26px; top: 18%; right: 12%;"></div>
+          <div class="decor-bubble" style="width: 16px; height: 16px; top: 32%; right: 4%; animation-delay: -2s;"></div>
+          <div class="decor-bubble" style="width: 20px; height: 20px; bottom: 22%; left: 16%; animation-delay: -3.5s;"></div>
+          <div class="decor-bubble" style="width: 30px; height: 30px; bottom: 35%; right: 18%; animation-delay: -1.2s;"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Bottom Scenery (Layered Soft Waves & Seaweeds) -->
+    <div class="bottom-scenery-wrap">
+      <!-- Left Seaweed -->
+      <img src="assets/flora/landing-seaweed-left.png" alt="Left Seaweed" class="seaweed-corner-left" title="Coastal Seaweed">
+      <!-- Right Seaweed -->
+      <img src="assets/flora/landing-seaweed-right.png" alt="Right Seaweed" class="seaweed-corner-right" title="Coastal Seaweed">
+      <!-- Wave SVGs -->
+      <svg class="ocean-wave-svg" viewBox="0 0 1440 120" fill="none" preserveAspectRatio="none">
+        <path d="M0 45 C320 95 640 15 960 70 C1200 100 1360 40 1440 50 L1440 120 L0 120 Z" fill="#d2ebfd" opacity="0.6"/>
+        <path d="M0 65 C360 20 720 105 1080 40 C1260 15 1380 60 1440 70 L1440 120 L0 120 Z" fill="#ffffff"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       SECTION 2: LIVE PREVIEW OF THE 8 FINAL SOUNDS
+       ========================================================== -->
+  <section class="section-preview" id="preview">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="tag-pill-badge">Interactive Sound Lab</span>
+        <h2 class="section-title">Master the 8 Ending Sounds</h2>
+        <p class="section-subtitle">Specially curated for Vietnamese speakers to master the 8 final sounds most frequently dropped or confused. Click any sound to hear crisp native pronunciation and see exact mouth mechanics.</p>
+      </div>
+
+      <!-- 8 Sounds Grid -->
+      <div class="sounds-grid-8">
+        <!-- /z/ -->
+        <div class="sound-preview-card" onclick="speakSound('buzz', '/z/')">
+          <div class="sound-ipa-box ipa">/z/</div>
+          <span class="sound-type-badge voiced">Voiced</span>
+          <div class="sound-sample-word">buzz</div>
+          <div class="sound-sample-ipa ipa">/bʌz/</div>
+          <button class="btn-play-preview">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen
+          </button>
+        </div>
+
+        <!-- /s/ -->
+        <div class="sound-preview-card" onclick="speakSound('peace', '/s/')">
+          <div class="sound-ipa-box ipa">/s/</div>
+          <span class="sound-type-badge voiceless">Voiceless</span>
+          <div class="sound-sample-word">peace</div>
+          <div class="sound-sample-ipa ipa">/piːs/</div>
+          <button class="btn-play-preview">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen
+          </button>
+        </div>
+
+        <!-- /t/ -->
+        <div class="sound-preview-card" onclick="speakSound('light', '/t/')">
+          <div class="sound-ipa-box ipa">/t/</div>
+          <span class="sound-type-badge voiceless">Voiceless</span>
+          <div class="sound-sample-word">light</div>
+          <div class="sound-sample-ipa ipa">/laɪt/</div>
+          <button class="btn-play-preview">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen
+          </button>
+        </div>
+
+        <!-- /v/ -->
+        <div class="sound-preview-card" onclick="speakSound('leave', '/v/')">
+          <div class="sound-ipa-box ipa">/v/</div>
+          <span class="sound-type-badge voiced">Voiced</span>
+          <div class="sound-sample-word">leave</div>
+          <div class="sound-sample-ipa ipa">/liːv/</div>
+          <button class="btn-play-preview">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen
+          </button>
+        </div>
+
+        <!-- /k/ -->
+        <div class="sound-preview-card" onclick="speakSound('like', '/k/')">
+          <div class="sound-ipa-box ipa">/k/</div>
+          <span class="sound-type-badge voiceless">Voiceless</span>
+          <div class="sound-sample-word">like</div>
+          <div class="sound-sample-ipa ipa">/laɪk/</div>
+          <button class="btn-play-preview">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen
+          </button>
+        </div>
+
+        <!-- /dʒ/ -->
+        <div class="sound-preview-card" onclick="speakSound('change', '/dʒ/')">
+          <div class="sound-ipa-box ipa">/dʒ/</div>
+          <span class="sound-type-badge voiced">Voiced</span>
+          <div class="sound-sample-word">change</div>
+          <div class="sound-sample-ipa ipa">/tʃeɪndʒ/</div>
+          <button class="btn-play-preview">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen
+          </button>
+        </div>
+
+        <!-- /l/ -->
+        <div class="sound-preview-card" onclick="speakSound('feel', '/l/')">
+          <div class="sound-ipa-box ipa">/l/</div>
+          <span class="sound-type-badge voiced">Voiced (Dark L)</span>
+          <div class="sound-sample-word">feel</div>
+          <div class="sound-sample-ipa ipa">/fiːl/</div>
+          <button class="btn-play-preview">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen
+          </button>
+        </div>
+
+        <!-- /ʃ/ -->
+        <div class="sound-preview-card" onclick="speakSound('English', '/ʃ/')">
+          <div class="sound-ipa-box ipa">/ʃ/</div>
+          <span class="sound-type-badge voiceless">Voiceless</span>
+          <div class="sound-sample-word">English</div>
+          <div class="sound-sample-ipa ipa">/ˈɪŋ.ɡlɪʃ/</div>
+          <button class="btn-play-preview">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+            Listen
+          </button>
+        </div>
+      </div>
+
+      <!-- Minimal Pairs Comparison Banner -->
+      <div class="minimal-demo-banner">
+        <div>
+          <div style="font-size:1.4rem; font-weight:900; color:#1e3a8a; margin-bottom:0.35rem;">
+            🎯 Avoid Classic Confusion: Light vs Like vs Life!
+          </div>
+          <p style="color:var(--text-body); font-weight:600; font-size:0.95rem; max-width:620px;">
+            Dropping final sounds makes all these words sound like "lie", confusing IELTS examiners. Experience the full practice app now!
+          </p>
+        </div>
+        <a href="index.html" class="btn-get-started" style="padding:0.85rem 2rem; font-size:1.05rem; white-space:nowrap;">
+          Open Practice Lab ➔
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================================
+       SECTION 3: 4 KEY FEATURES
+       ========================================================== -->
+  <section class="section-features" id="features">
+    <div class="container">
+      <div class="section-title-wrap">
+        <span class="tag-pill-badge">Why SpeaKie Works</span>
+        <h2 class="section-title">Designed for IELTS Speaking Band 7.0+</h2>
+        <p class="section-subtitle">A scientifically structured habit-building workflow specifically tailored for Vietnamese learners.</p>
+      </div>
+
+      <div class="features-grid-4">
+        <!-- Feature 1 -->
+        <div class="feature-card-big" id="feature-visual-ipa">
+          <div class="feature-icon-bubble">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M3 18v-6a9 9 0 0 1 18 0v6"/>
+              <path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Visual IPA & Audio</h3>
+          <p class="feature-card-desc">
+            Instantly highlight target ending sounds when audio plays, paired with intuitive popover bubbles showing international IPA and Vietnamese translations.
+          </p>
+        </div>
+
+        <!-- Feature 2 -->
+        <div class="feature-card-big" id="feature-shadow-record">
+          <div class="feature-icon-bubble" style="color:#f59e0b; background:#fef3c7; border-color:#fde68a;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <line x1="18" y1="20" x2="18" y2="10"/>
+              <line x1="12" y1="20" x2="12" y2="4"/>
+              <line x1="6" y1="20" x2="6" y2="14"/>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Shadow & Record</h3>
+          <p class="feature-card-desc">
+            Practice shadowing across 3 difficulty tiers (Easy, Medium, Hard) across official IELTS Speaking topics including Daily Life, Technology, and Environment.
+          </p>
+        </div>
+
+        <!-- Feature 3 -->
+        <div class="feature-card-big" id="feature-voice-comparison">
+          <div class="feature-icon-bubble" style="color:#0284c7; background:#e0f2fe; border-color:#bae6fd;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M2 10v4"/><path d="M6 6v12"/><path d="M10 3v18"/><path d="M14 8v8"/><path d="M18 5v14"/><path d="M22 10v4"/>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Voice Comparison</h3>
+          <p class="feature-card-desc">
+            Use your browser microphone to record yourself, playback your voice, and directly compare your consonant endings against native-speaker models.
+          </p>
+        </div>
+
+        <!-- Feature 4 -->
+        <div class="feature-card-big" id="feature-personal-notebook">
+          <div class="feature-icon-bubble" style="color:#d97706; background:#fef3c7; border-color:#fde68a;">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="#fbbf24" stroke="#d97706" stroke-width="1.5">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+            </svg>
+          </div>
+          <h3 class="feature-card-title">Personal Notebook</h3>
+          <p class="feature-card-desc">
+            A personalized diary saving your frequent ending sound mistakes from self-assessment, peer feedback, and teacher reviews, generating smart review recommendations with SpeaKie.
+          </p>
+          <div style="margin-top:0.85rem;">
+            <a href="index.html#notebook" style="color:#2563eb; font-weight:800; font-size:0.9rem; text-decoration:none; display:inline-flex; align-items:center; gap:0.35rem;">
+              <span>Open Personal Notebook ➔</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ==========================================================
+       FOOTER
+       ========================================================== -->
+  <footer class="landing-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div style="display:flex; align-items:center; gap:0.6rem; margin-bottom:0.75rem;">
+            <img src="logo.png?v=4" alt="Logo" style="width:36px; height:auto;">
+            <h3>SpeaKie</h3>
+          </div>
+          <p style="line-height:1.6; font-size:0.925rem;">
+            Speak English clearly without dropping final sounds. The targeted IELTS pronunciation trainer with adorable oceanic encouragement.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Practice</div>
+          <ul class="footer-links">
+            <li><a href="index.html">8 Final Sounds</a></li>
+            <li><a href="index.html">Minimal Pairs</a></li>
+            <li><a href="index.html">Shadowing Lab</a></li>
+            <li><a href="index.html">Rules Tree</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Resources</div>
+          <ul class="footer-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#preview">Live Demo</a></li>
+            <li><a href="index.html">Quiz Arena</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Community</div>
+          <ul class="footer-links">
+            <li><a href="index.html">Zalo Group</a></li>
+            <li><a href="index.html">Facebook Page</a></li>
+            <li><a href="index.html">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-bar">
+        <div>© 2026 SpeaKie. Speak it till you make it ♡ All rights reserved.</div>
+        <div>Designed for Vietnamese IELTS Aspirants</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- SCRIPT FOR AUDIO & ACCORDION -->
+  <script>
+    // Smooth scroll from hero feature pills directly to corresponding detailed card below
+    function scrollToFeature(featureId, event) {
+      if (event) event.preventDefault();
+      const el = document.getElementById(featureId);
+      if (!el) return;
+      const nav = document.querySelector('.navbar');
+      const offset = nav ? nav.offsetHeight + 24 : 85;
+      const targetY = el.getBoundingClientRect().top + window.pageYOffset - offset;
+
+      window.scrollTo({
+        top: targetY,
+        behavior: 'smooth'
+      });
+
+      // Highlight target card with animated outline & elevation
+      document.querySelectorAll('.feature-card-big').forEach(c => c.classList.remove('feature-card-highlight'));
+      el.classList.add('feature-card-highlight');
+      setTimeout(() => {
+        el.classList.remove('feature-card-highlight');
+      }, 2200);
+    }
+
+    let activeLandingAudio = null;
+    let landingSpeakSeqId = 0;
+    let landingSynthVoices = [];
+    let landingSelectedVoice = null;
+
+    const LANDING_PHONEME_AUDIO = {
+      '/z/': 'videos/z.mp4',
+      '/s/': 'videos/s.mp4',
+      '/t/': 'videos/t.mp4',
+      '/v/': 'videos/v.mp4',
+      '/k/': 'videos/k.mp4',
+      '/dʒ/': 'videos/d3.mp4',
+      '/l/': 'videos/l.mp4',
+      '/ʃ/': 'videos/sh.mp4'
+    };
+
+    function initLandingVoices() {
+      if (!('speechSynthesis' in window)) return;
+      landingSynthVoices = window.speechSynthesis.getVoices();
+      if (!landingSynthVoices || landingSynthVoices.length === 0) return;
+
+      landingSelectedVoice = landingSynthVoices.find(v => v.lang.startsWith('en') && v.name.toLowerCase().includes('natural')) ||
+                             landingSynthVoices.find(v => v.lang === 'en-US' && v.name.includes('Google')) ||
+                             landingSynthVoices.find(v => v.lang.startsWith('en') && (v.name.includes('Ava') || v.name.includes('Samantha') || v.name.includes('Daniel'))) ||
+                             landingSynthVoices.find(v => v.lang === 'en-US') ||
+                             landingSynthVoices.find(v => v.lang.startsWith('en'));
+    }
+
+    if ('speechSynthesis' in window) {
+      initLandingVoices();
+      if (window.speechSynthesis.onvoiceschanged !== undefined) {
+        window.speechSynthesis.onvoiceschanged = initLandingVoices;
+      }
+    }
+
+    function playClearFinalSoundWord(word, seqId) {
+      if (seqId !== landingSpeakSeqId) return;
+      const cleanWord = word.trim().toLowerCase();
+      const oxfordUrl = `https://ssl.gstatic.com/dictionary/static/sounds/oxford/${cleanWord}--_us_1.mp3`;
+      const wordAudio = new Audio(oxfordUrl);
+      activeLandingAudio = wordAudio;
+      wordAudio.volume = 1.0;
+      // Phát chậm nhẹ (0.88x) để âm cuối (final sound) vang rõ và sắc nét
+      wordAudio.playbackRate = 0.88;
+
+      const playPromise = wordAudio.play();
+      if (playPromise !== undefined) {
+        playPromise.catch(() => {
+          if (seqId === landingSpeakSeqId) {
+            speakLandingSynth(word, 0.78);
+          }
+        });
+      }
+    }
+
+    /**
+     * PHÁT ÂM 2 BƯỚC CHUẨN DẠY FINAL SOUND TRÊN LANDING PAGE:
+     * Bước 1: Đọc rõ âm cuối đơn lẻ (/z/, /s/, /t/, /v/, /k/, /dʒ/, /l/, /ʃ/) từ bản thu người bản xứ
+     * Bước 2: Nghỉ 220ms rồi đọc rõ từ ví dụ (nhấn rõ final sound)
+     */
+    function speakSound(word, ipa) {
+      if (!word) return;
+      const mySeq = ++landingSpeakSeqId;
+
+      // Dừng toàn bộ âm thanh cũ để tuyệt đối không overlap
+      if (typeof window.stopAllSpeaKieAudio === 'function') {
+        window.stopAllSpeaKieAudio();
+      }
+      if (activeLandingAudio) {
+        try {
+          activeLandingAudio.pause();
+          activeLandingAudio.currentTime = 0;
+        } catch(e) {}
+        activeLandingAudio = null;
+      }
+
+      const phonemeSrc = LANDING_PHONEME_AUDIO[ipa];
+      if (!phonemeSrc) {
+        playClearFinalSoundWord(word, mySeq);
+        return;
+      }
+
+      const phonemeAudio = new Audio(phonemeSrc);
+      activeLandingAudio = phonemeAudio;
+      phonemeAudio.volume = 1.0;
+      phonemeAudio.playbackRate = 0.95;
+
+      let step2Triggered = false;
+      const triggerStep2 = () => {
+        if (step2Triggered || mySeq !== landingSpeakSeqId) return;
+        step2Triggered = true;
+        setTimeout(() => {
+          playClearFinalSoundWord(word, mySeq);
+        }, 220);
+      };
+
+      phonemeAudio.onended = triggerStep2;
+      phonemeAudio.onerror = triggerStep2;
+
+      const p = phonemeAudio.play();
+      if (p !== undefined) {
+        p.catch(() => triggerStep2());
+      }
+    }
+
+    function speakLandingSynth(word, rate = 0.80) {
+      if (!('speechSynthesis' in window)) return;
+      try {
+        if (window.speechSynthesis.paused) {
+          window.speechSynthesis.resume();
+        }
+      } catch (e) {}
+
+      if (!landingSelectedVoice || landingSynthVoices.length === 0) {
+        initLandingVoices();
+      }
+
+      const utt = new SpeechSynthesisUtterance(word);
+      if (landingSelectedVoice) {
+        utt.voice = landingSelectedVoice;
+      }
+      utt.lang = 'en-US';
+      utt.rate = rate;
+      utt.pitch = 1.0;
+      utt.volume = 1.0;
+
+      window._landingCurrentUtt = utt;
+      window.speechSynthesis.speak(utt);
+    }
+
+    function toggleFaq(btn) {
+      const item = btn.parentElement;
+      item.classList.toggle('active');
+    }
+  </script>
+<!-- ==========================================================
+     MODAL: LOGIN / SIGN IN SELECTION
+     ========================================================== -->
+<div id="loginModal" class="auth-modal-overlay" style="display:none;" onclick="if(event.target===this) closeLoginModal()">
+  <div class="auth-modal-card" style="max-width:440px;">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
+      <h3 style="margin:0; font-size:1.25rem; font-weight:900; color:#1e293b;">Sign in to SpeaKie</h3>
+      <button type="button" onclick="closeLoginModal()" style="background:transparent; border:none; font-size:1.4rem; cursor:pointer; color:#94a3b8; line-height:1; padding:0.25rem;">✕</button>
+    </div>
+    
+    <div class="auth-modal-header" style="margin-bottom:1.25rem;">
+      <img src="logo.png?v=4" alt="SpeaKie Mascot" class="auth-modal-seal" style="width:68px; height:68px; margin:0 auto 0.5rem;">
+      <p style="font-size:0.9rem; color:#64748b; margin:0;">Enter your nickname or choose an option to start practicing:</p>
+    </div>
+
+    <!-- 1. Primary: Nickname Login (Fast, private, no OAuth required) -->
+    <div style="text-align:left; margin-bottom:1rem; background:#f8fafc; padding:1rem; border-radius:14px; border:1.5px solid #e2e8f0;">
+      <label for="inputLoginNickname" style="display:block; font-size:0.9rem; font-weight:800; color:#1e293b; margin-bottom:0.4rem;">
+        👤 Log In with Nickname:
+      </label>
+      <div class="nickname-input-wrap">
+        <span class="nickname-prefix">@</span>
+        <input type="text" id="inputLoginNickname" placeholder="e.g. minhtri, lan_anh, your_name" maxlength="20" autocomplete="off" onkeydown="if(event.key==='Enter') executeNicknameLogin()">
+      </div>
+      <button type="button" onclick="executeNicknameLogin()" class="btn-primary-confirm" style="width:100%; margin-top:0.65rem; padding:0.8rem; font-size:0.95rem;">
+        <span>Log In / Start Learning ➔</span>
+      </button>
+      <div style="font-size:0.75rem; color:#64748b; margin-top:0.4rem; text-align:center;">
+        🔒 Private & independent profile. No third-party account required.
+      </div>
+    </div>
+
+    <!-- 2. Guest Mode -->
+    <div style="margin-bottom:1rem;">
+      <button type="button" onclick="executeGuestLogin()" style="width:100%; background:white; border:1.5px solid #cbd5e1; color:#334155; padding:0.75rem; border-radius:12px; font-weight:800; font-size:0.9rem; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:0.5rem; transition:all 0.2s; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
+        <span>🦭 Try as Guest (Trải nghiệm nhanh không cần tài khoản)</span>
+      </button>
+    </div>
+
+    <div style="display:flex; align-items:center; gap:0.75rem; margin:1rem 0; color:#94a3b8; font-size:0.8rem; font-weight:800;">
+      <div style="flex:1; height:1px; background:#e2e8f0;"></div>
+      <span>OR OPTIONAL GITHUB AUTH</span>
+      <div style="flex:1; height:1px; background:#e2e8f0;"></div>
+    </div>
+
+    <!-- 3. GitHub OAuth (Optional) -->
+    <button type="button" onclick="startGitHubLoginFromModal()" style="width:100%; display:flex; align-items:center; justify-content:center; gap:0.65rem; padding:0.75rem; background:#24292f; color:white; border-radius:12px; font-weight:700; border:none; cursor:pointer; font-size:0.9rem; box-shadow:0 2px 8px rgba(0,0,0,0.12); transition:all 0.2s;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+      <span>Connect Personal GitHub Account</span>
+    </button>
+  </div>
+</div>
+
+<!-- ==========================================================
+     MODAL: SET NICKNAME (REQUIRED FOR NEW USERS)
+     ========================================================== -->
+<div id="nicknameModal" class="auth-modal-overlay" style="display:none;">
+  <div class="auth-modal-card">
+    <div class="auth-modal-header">
+      <img src="logo.png?v=4" alt="SpeaKie Mascot" class="auth-modal-seal">
+      <h3>Welcome to SpeaKie! 🎉</h3>
+      <p>Please choose a unique nickname so friends can find you and collaborate on pronunciation practice.</p>
+    </div>
+
+    <div class="auth-form-group">
+      <label for="inputNickname">Your Unique Nickname:</label>
+      <div class="nickname-input-wrap">
+        <span class="nickname-prefix">@</span>
+        <input type="text" id="inputNickname" placeholder="e.g.: alex_99" maxlength="20" autocomplete="off" oninput="onNicknameInput(this.value)">
+      </div>
+      <!-- Real-time Status Message -->
+      <div id="nicknameStatusMessage" class="nickname-status-msg">
+        <span>ℹ️</span> <span>Enter 3-20 characters (letters, numbers, underscore, or hyphen). Nicknames must be unique.</span>
+      </div>
+    </div>
+
+    <div class="auth-modal-actions">
+      <button id="btnSubmitNickname" class="btn-primary-confirm" disabled onclick="onConfirmNicknameSubmit()">
+        <span>Confirm & Start Learning ➔</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Toast Notification -->
+<div id="authToast" class="auth-toast" style="display:none;"></div>
+
+<!-- ==========================================================
+     FIREBASE SDK & AUTH SCRIPTS
+     ========================================================== -->
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="auth.js"></script>
+  <!-- Supabase Realtime Integration -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="supabase-client.js"></script>
+  <script src="alive.js"></script>
+<script>
+  // ==========================================================
+  // LANDING PAGE AUTH & NICKNAME WORKFLOW
+  // ==========================================================
+  let activeAuthUser = null;
+  let nicknameDebounceTimer = null;
+  let isNicknameAvailable = false;
+
+  function showToast(message, type = 'info', duration = 4000) {
+    let toast = document.getElementById('authToast');
+    if (!toast) return;
+    toast.textContent = message;
+    toast.className = `auth-toast ${type}`;
+    toast.style.display = 'flex';
+    setTimeout(() => {
+      toast.style.display = 'none';
+    }, duration);
+  }
+
+  function openLoginModal() {
+    const modal = document.getElementById('loginModal');
+    if (modal) {
+      modal.style.display = 'flex';
+      const input = document.getElementById('inputLoginNickname');
+      if (input) {
+        input.value = '';
+        setTimeout(() => input.focus(), 100);
+      }
+    }
+  }
+
+  function closeLoginModal() {
+    const modal = document.getElementById('loginModal');
+    if (modal) modal.style.display = 'none';
+  }
+
+  async function startGitHubLoginFromModal() {
+    closeLoginModal();
+    showToast("Connecting GitHub Authentication...", "info", 2500);
+    const result = await signInWithGitHub();
+    if (!result.success) {
+      if (result.error !== 'CANCELLED') {
+        showToast(result.message, "error", 4500);
+      }
+      return;
+    }
+    activeAuthUser = result.user;
+    if (result.needsNickname) {
+      openNicknameModal();
+    } else {
+      showToast(`Welcome back, @${result.user.nickname}! Redirecting...`, "success", 2000);
+      setTimeout(() => {
+        window.location.href = getAppUrl();
+      }, 700);
+    }
+  }
+
+  async function executeNicknameLogin() {
+    const input = document.getElementById('inputLoginNickname');
+    if (!input) return;
+    const nick = input.value.trim();
+    if (!nick) {
+      showToast("Please enter a nickname.", "error", 3000);
+      return;
+    }
+    try {
+      showToast(`Logging in as @${nick}...`, "info", 1500);
+      const user = await signInWithNickname(nick);
+      closeLoginModal();
+      showToast(`Welcome @${user.nickname}! Opening SpeaKie...`, "success", 1800);
+      setTimeout(() => {
+        window.location.href = getAppUrl();
+      }, 600);
+    } catch (err) {
+      showToast(err.message || "Invalid nickname format.", "error", 3500);
+    }
+  }
+
+  function executeGuestLogin() {
+    closeLoginModal();
+    const guestUser = signInAsGuest();
+    showToast(`Entering as Guest (@${guestUser.nickname})...`, "success", 1800);
+    setTimeout(() => {
+      window.location.href = getAppUrl();
+    }, 600);
+  }
+
+  function getAppUrl() {
+    const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
+    return isLocal ? 'index.html' : '/';
+  }
+
+  function enterSpeaKieApp(e) {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+    window.location.href = getAppUrl();
+  }
+
+  async function handleGetStartedClick(e) {
+    if (e) {
+      e.preventDefault();
+      e.stopPropagation();
+    }
+
+    // Kiểm tra nếu người dùng đã có phiên hợp lệ (cả localStorage lẫn activeAuthUser) -> Vào học ngay không cần đăng nhập lại!
+    const existingUser = activeAuthUser || getCurrentUserSession();
+    if (existingUser && (existingUser.uid || existingUser.id)) {
+      if (existingUser.nickname && existingUser.nickname.trim() !== '') {
+        enterSpeaKieApp();
+        return;
+      }
+      activeAuthUser = existingUser;
+      openNicknameModal();
+      return;
+    }
+
+    // Mở modal đăng nhập để người dùng tự chọn phương thức
+    openLoginModal();
+  }
+
+  function openNicknameModal() {
+    const modal = document.getElementById('nicknameModal');
+    const input = document.getElementById('inputNickname');
+    if (modal) modal.style.display = 'flex';
+    if (input) {
+      input.value = '';
+      input.focus();
+    }
+    isNicknameAvailable = false;
+    updateNicknameStatusUI('default', 'Enter 3-20 characters (letters, numbers, underscore, or hyphen).');
+    const btn = document.getElementById('btnSubmitNickname');
+    if (btn) btn.disabled = true;
+  }
+
+  function updateNicknameStatusUI(status, message) {
+    const msgElem = document.getElementById('nicknameStatusMessage');
+    const btn = document.getElementById('btnSubmitNickname');
+    if (!msgElem) return;
+
+    msgElem.className = `nickname-status-msg status-${status}`;
+    let icon = 'ℹ️';
+    if (status === 'checking') icon = '⏳';
+    else if (status === 'available') icon = '✅';
+    else if (status === 'taken') icon = '❌';
+    else if (status === 'invalid') icon = '⚠️';
+
+    msgElem.innerHTML = `<span>${icon}</span> <span>${message}</span>`;
+    if (btn) btn.disabled = (status !== 'available');
+  }
+
+  function onNicknameInput(value) {
+    clearTimeout(nicknameDebounceTimer);
+    const trimmed = value.trim();
+
+    if (!trimmed) {
+      updateNicknameStatusUI('default', 'Please enter your nickname (3-20 characters).');
+      return;
+    }
+
+    // Kiểm tra sơ bộ client-side
+    const formatCheck = validateNicknameFormat(trimmed);
+    if (!formatCheck.valid) {
+      updateNicknameStatusUI('invalid', formatCheck.message);
+      return;
+    }
+
+    // Trạng thái đang kiểm tra
+    updateNicknameStatusUI('checking', 'Checking availability...');
+
+    // Debounce 350ms gọi kiểm tra trên database
+    nicknameDebounceTimer = setTimeout(async () => {
+      const uid = activeAuthUser ? activeAuthUser.uid : null;
+      const res = await checkNicknameAvailability(trimmed, uid);
+      if (res.available) {
+        isNicknameAvailable = true;
+        updateNicknameStatusUI('available', res.message);
+      } else {
+        isNicknameAvailable = false;
+        updateNicknameStatusUI(res.status === 'taken' ? 'taken' : 'invalid', res.message);
+      }
+    }, 350);
+  }
+
+// ==========================================================
+// XỬ LÝ AUTH TRÊN LANDING PAGE
+// Chỉ chuyển hướng khi người dùng chủ động bấm Đăng nhập hoặc Callback từ GitHub
+// ==========================================================
+function updateLandingNavUI(user) {
+  if (!user || (!user.id && !user.uid)) return;
+  activeAuthUser = user;
+  const displayNick = (user.nickname || user.displayName || 'Learner').replace(/^@/, '');
+
+  const navActions = document.querySelector('.nav-actions-group');
+  if (navActions) {
+    navActions.innerHTML = `
+      <a href="${getAppUrl()}" onclick="enterSpeaKieApp(event)" class="btn-get-started" style="background:#2563eb; color:white;">
+        <span>Go to App (@${displayNick}) ➔</span>
+      </a>
+      <button type="button" onclick="signOutLandingUser()" class="btn-login" style="padding:0.5rem 1rem; font-size:0.85rem; color:#64748b; border-color:#cbd5e1; cursor:pointer;">
+        Log out
+      </button>
+    `;
+  }
+
+  // Cập nhật luôn nút CTA chính trên Hero Banner để người dùng bấm vào học lại ngay lập tức
+  const heroCta = document.querySelector('.hero-cta-button');
+  if (heroCta) {
+    heroCta.innerHTML = `<span>Continue Learning (@${displayNick})</span> <span style="margin-left:0.35rem;">➔</span>`;
+  }
+}
+
+async function signOutLandingUser() {
+  if (typeof speaKieConfirm === 'function') {
+    const ok = await speaKieConfirm({
+      title: "Log Out of SpeaKie",
+      message: "Are you sure you want to log out of SpeaKie?",
+      confirmText: "Log Out",
+      cancelText: "Stay",
+      danger: true
+    });
+    if (!ok) return;
+  }
+  if (typeof initSupabase === 'function' && !supabaseClient) {
+    supabaseClient = initSupabase();
+  }
+  try {
+    if (supabaseClient) await supabaseClient.auth.signOut();
+  } catch (e) {}
+  localStorage.removeItem('speaKie_user');
+  localStorage.removeItem('speaKie_current_nickname');
+  Object.keys(localStorage).forEach(k => {
+    if (k.startsWith('sb-') || k.startsWith('speaKie_avatar_')) {
+      localStorage.removeItem(k);
+    }
+  });
+  sessionStorage.clear();
+  window.location.reload();
+}
+
+function handleOAuthCallback(user) {
+  if (!user) return;
+  activeAuthUser = user;
+
+  if (!user.nickname || user.nickname.trim() === '') {
+    openNicknameModal();
+    const input = document.getElementById('inputNickname');
+    const defaultName = user.user_metadata?.user_name || user.displayName;
+    if (input && defaultName && !input.value) {
+      input.value = defaultName;
+      onNicknameInput(defaultName);
+    }
+  } else {
+    showToast(`Welcome back, @${user.nickname}! Opening app...`, "success", 1800);
+    setTimeout(() => {
+      window.location.href = getAppUrl();
+    }, 600);
+  }
+}
+
+window.addEventListener('DOMContentLoaded', async () => {
+  const urlParams = new URLSearchParams(window.location.search);
+  const isOAuthCallback = urlParams.has('code');
+
+  // Cập nhật giao diện NGAY LẬP TỨC từ phiên cục bộ (không chờ mạng) để người dùng bấm vào học lại được ngay
+  const localUser = typeof getCurrentUserSession === 'function' ? getCurrentUserSession() : null;
+  if (!isOAuthCallback && localUser && (localUser.id || localUser.uid)) {
+    updateLandingNavUI(localUser);
+  }
+
+  // Đọc và đồng bộ phiên đăng nhập Supabase
+  const user = await syncSupabaseAuthSession();
+
+  if (isOAuthCallback) {
+    if (user && (user.id || user.uid)) {
+      handleOAuthCallback(user);
+    }
+  } else {
+    if (user && (user.id || user.uid)) {
+      updateLandingNavUI(user);
+    }
+  }
+});
+
+
+  async function onConfirmNicknameSubmit() {
+    const input = document.getElementById('inputNickname');
+    const btn = document.getElementById('btnSubmitNickname');
+    if (!input || !isNicknameAvailable || !activeAuthUser) return;
+
+    const nickname = input.value.trim();
+    btn.disabled = true;
+    btn.innerHTML = '<span>⏳ Processing...</span>';
+
+    try {
+      const updatedUser = await claimNickname(nickname, activeAuthUser);
+      showToast(`🎉 Congratulations @${updatedUser.nickname}! Setup complete.`, 'success', 2500);
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 800);
+    } catch (err) {
+      console.error("Error setting nickname:", err);
+      showToast(err.message || 'Unable to save nickname. Please try again.', 'error', 4000);
+      btn.disabled = false;
+      btn.innerHTML = '<span>Confirm & Start Learning ➔</span>';
+    }
+  }
+</script>
+
+</body>
+</html>
