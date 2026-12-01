@@ -5414,7 +5414,7 @@
   <!-- TRAVEL & TOURISM UNIFIED 8 SOUNDS CURRICULUM & PRACTICE LAB CONTROLLER -->
 <script src="travel-curriculum-data.js?v=20261201_health"></script>
 <script src="practice-lab.js"></script>
-  <script src="ocean-pool.js"></script>
+  <script src="ocean-pool.js?v=20261202_streakpets"></script>
   <script src="review-engine.js?v=20261201_rev5topics"></script>
 
   <!-- JAVASCRIPT APP LOGIC & STATE -->
@@ -11723,7 +11723,6 @@ function renderReviewPriorityBanner() {
         }
       }
 
-      if (window.speaKieOceanPool && typeof currentSoundKey !== 'undefined') window.speaKieOceanPool.recordSoundCompleted(currentSoundKey);
       addLearningHistoryEntry({
         lessonType: lessonType,
         lessonTitle: customTitle,
@@ -11811,6 +11810,11 @@ function renderReviewPriorityBanner() {
       const profileStreak = document.getElementById('profileStreakDisplay');
       if (profileStreak) {
         profileStreak.textContent = `${streak.count} Days 💧`;
+      }
+
+      // 6. Đồng bộ thời gian thực (real-time) sang Ocean Pool Habitat
+      if (window.speaKieOceanPool && typeof window.speaKieOceanPool.onStreakChanged === 'function') {
+        window.speaKieOceanPool.onStreakChanged(streak.count);
       }
     }
 
