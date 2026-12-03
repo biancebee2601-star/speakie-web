@@ -5005,7 +5005,7 @@
 
   <!-- History Modal (Dynamic learning history by date & time) -->
   <div class="cute-modal-backdrop" id="historyModal" onclick="closeModal('historyModal')">
-    <div class="cute-modal-window" onclick="event.stopPropagation()" style="max-width:580px; width:95%; max-height:85vh; display:flex; flex-direction:column;">
+    <div class="cute-modal-window" onclick="event.stopPropagation()" style="max-width:580px; width:95%; max-height:85dvh; display:flex; flex-direction:column; overscroll-behavior:contain;">
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.85rem; flex-shrink:0;">
         <div style="display:flex; align-items:center; gap:0.5rem;">
           <span style="font-size:1.6rem;">📜</span>
@@ -5051,7 +5051,7 @@
 
   <!-- Achievements Modal (Peer Feedback Milestones & Badges) -->
   <div class="cute-modal-backdrop" id="achievementsModal" onclick="closeModal('achievementsModal')">
-    <div class="cute-modal-window" onclick="event.stopPropagation()" style="max-width:640px; width:95%; max-height:86vh; display:flex; flex-direction:column; padding:1.5rem;">
+    <div class="cute-modal-window" onclick="event.stopPropagation()" style="max-width:640px; width:95%; max-height:85dvh; display:flex; flex-direction:column; padding:1.5rem; overscroll-behavior:contain;">
       <!-- Modal Header -->
       <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:1rem; flex-shrink:0;">
         <div style="display:flex; align-items:center; gap:0.65rem;">
@@ -5209,10 +5209,11 @@
   </div>
 
   <!-- TRAVEL & TOURISM UNIFIED 8 SOUNDS CURRICULUM & PRACTICE LAB CONTROLLER -->
+  <script src="scroll-lock.js?v=20261203_v1"></script>
   <script src="word-dict-vi.js?v=20261203_v1"></script>
   <script src="travel-curriculum-data.js?v=20261203_sync"></script>
   <script src="practice-lab.js?v=20261203_tooltip"></script>
-  <script src="ocean-pool.js?v=20261202_streakpets"></script>
+  <script src="ocean-pool.js?v=20261203_scrolllock"></script>
   <script src="review-engine.js?v=20261201_rev5topics"></script>
 
   <!-- JAVASCRIPT APP LOGIC & STATE -->
@@ -10339,6 +10340,7 @@ function resetAudioButtons(type) {
       const m = document.getElementById(id);
       if (m) {
         m.classList.add('show');
+        if (window.SpeaKieScrollLock) window.SpeaKieScrollLock.sync();
         if (id === 'historyModal' && typeof renderLearningHistoryModal === 'function') {
           renderLearningHistoryModal();
         } else if (id === 'achievementsModal' && typeof renderAchievementsModal === 'function') {
@@ -10351,6 +10353,7 @@ function resetAudioButtons(type) {
       const m = document.getElementById(id);
       if (m) {
         m.classList.remove('show');
+        if (window.SpeaKieScrollLock) window.SpeaKieScrollLock.sync();
         if (id === 'audioCompareModal') {
           if (currentCompareUserAudio) {
             currentCompareUserAudio.pause();
