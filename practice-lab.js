@@ -615,7 +615,7 @@ function formatEndingSoundInText(text, soundKey) {
     if (typeof window.matchWordEndingForSound === 'function') {
       const hit = window.matchWordEndingForSound(wordCore, soundKey);
       if (hit) {
-        return `${prefix}${hit.lead}<u style="text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2.5px; font-weight:900; color:#2563eb;"><b>${hit.ending}</b></u>${punctuation}`;
+        return `${prefix}<span style="color:#1e3a8a;">${hit.lead}</span><span style="color:#0284c7; font-weight:900;">${hit.ending}</span>${punctuation}`;
       }
       return rawWord;
     }
