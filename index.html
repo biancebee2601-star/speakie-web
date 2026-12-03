@@ -8755,7 +8755,7 @@ function setActiveAudioBtnPlaying(btnEl) {
   window._activeAudioTriggerBtn = btnEl;
 }
 
-function stopAllSpeaKieAudio() {
+function stopAllSpeaKieAudio(skipSpeechCancel = false) {
   if (typeof currentActiveAudioInstance !== 'undefined' && currentActiveAudioInstance) {
     try {
       currentActiveAudioInstance.pause();
@@ -8770,7 +8770,7 @@ function stopAllSpeaKieAudio() {
     } catch (e) {}
     activeNaturalAudio = null;
   }
-  if (window.speechSynthesis) {
+  if (!skipSpeechCancel && window.speechSynthesis && (window.speechSynthesis.speaking || window.speechSynthesis.pending)) {
     try { window.speechSynthesis.cancel(); } catch (e) {}
   }
   window._currentPlayingAudioKey = null;
@@ -8794,8 +8794,8 @@ function speakText(text, options = {}, onEndCallback = null) {
     return;
   }
 
-  // Dừng bất kỳ âm thanh nào đang phát trước đó và hủy queue SpeechSynthesis ngay lập tức
-  stopAllSpeaKieAudio();
+  // Dừng audio MP3 cũ (nếu có); việc cancel speechSynthesis được xử lý an toàn trong speakNativeSpeech
+  stopAllSpeaKieAudio(true);
   window._currentPlayingAudioKey = cleanText;
 
   let finished = false;
@@ -8813,85 +8813,148 @@ function speakText(text, options = {}, onEndCallback = null) {
     }
   };
 
-  // Dùng 100% Web Speech API (window.speechSynthesis) chạy đồng bộ ngay trong user gesture cho Word & Phrase
   speakNativeSpeech(cleanText, options, finish);
 }
+window.speakText = speakText;
 
 window._speakieUtterancePool = [];
+window._speakieTtsSeq = 0;
+
+function playAudioElementTtsFallback(spokenText, rate, onFinish) {
+  try {
+    const ttsUrl = `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(spokenText)}`;
+    const a = new Audio(ttsUrl);
+    activeNaturalAudio = a;
+    a.volume = 1.0;
+    a.playbackRate = Math.min(1.2, Math.max(0.75, rate || 0.9));
+    a.onended = () => { if (typeof onFinish === 'function') onFinish(); };
+    a.onerror = () => { if (typeof onFinish === 'function') onFinish(); };
+    const p = a.play();
+    if (p && typeof p.catch === 'function') {
+      p.catch(() => { if (typeof onFinish === 'function') onFinish(); });
+    }
+  } catch (e) {
+    if (typeof onFinish === 'function') onFinish();
+  }
+}
 
 function speakNativeSpeech(text, options = {}, onEndCallback = null) {
   const spokenText = sanitizeSpeechText(text);
-  if (!spokenText || !('speechSynthesis' in window)) {
+  if (!spokenText) {
     if (typeof onEndCallback === 'function') onEndCallback();
     return;
   }
 
-  try {
-    window.speechSynthesis.cancel();
-  } catch (e) {}
+  const rate = (typeof options.rate === 'number' && options.rate > 0) ? options.rate : 0.9;
+  const pitch = (typeof options.pitch === 'number' && options.pitch > 0) ? options.pitch : 1.0;
+
+  if (!('speechSynthesis' in window)) {
+    playAudioElementTtsFallback(spokenText, rate, onEndCallback);
+    return;
+  }
+
+  const mySeq = ++window._speakieTtsSeq;
+  const synth = window.speechSynthesis;
+  const wasActive = Boolean(synth.speaking || synth.pending || synth.paused);
+  if (wasActive) {
+    try { synth.cancel(); } catch (e) {}
+  }
 
   if (!selectedVoice || synthVoices.length === 0) {
     loadAvailableVoices();
   }
-
-  const u = new SpeechSynthesisUtterance(spokenText);
-  if (selectedVoice) {
-    u.voice = selectedVoice;
-  }
-  u.lang = 'en-US';
-  u.rate = (typeof options.rate === 'number' && options.rate > 0) ? options.rate : 0.9;
-  u.pitch = (typeof options.pitch === 'number' && options.pitch > 0) ? options.pitch : 1.0;
-  u.volume = 1.0;
 
   let finished = false;
   const finish = () => {
     if (finished) return;
     finished = true;
     activeUtterance = null;
-    window._speakieUtterancePool = window._speakieUtterancePool.filter(item => item !== u);
-    if (typeof onEndCallback === 'function') {
-      onEndCallback();
-    }
+    if (typeof onEndCallback === 'function') onEndCallback();
   };
 
-  u.onend = finish;
-  u.onerror = (e) => {
-    console.warn("Web Speech API error:", e);
-    if (u.voice && !finished) {
-      try {
-        window.speechSynthesis.cancel();
-        const fallback = new SpeechSynthesisUtterance(spokenText);
-        fallback.lang = 'en-US';
-        fallback.rate = 0.9;
-        fallback.pitch = 1.0;
-        fallback.volume = 1.0;
-        fallback.onend = finish;
-        fallback.onerror = finish;
-        activeUtterance = fallback;
-        window._speakieCurrentUtterance = fallback;
-        window._speakieUtterancePool.push(fallback);
-        window.speechSynthesis.speak(fallback);
-        window.speechSynthesis.resume();
-        return;
-      } catch (err) {}
+  const runAttempt = (voiceObj, attemptIndex) => {
+    if (finished || mySeq !== window._speakieTtsSeq) return;
+
+    const u = new SpeechSynthesisUtterance(spokenText);
+    if (voiceObj) u.voice = voiceObj;
+    u.lang = (voiceObj && voiceObj.lang) ? voiceObj.lang : 'en-US';
+    u.rate = rate;
+    u.pitch = pitch;
+    u.volume = 1.0;
+
+    let started = false;
+    let watchdog = null;
+    const clearWatchdog = () => {
+      if (watchdog) { clearTimeout(watchdog); watchdog = null; }
+    };
+
+    const tryNextFallback = () => {
+      clearWatchdog();
+      if (finished || mySeq !== window._speakieTtsSeq) return;
+      if (attemptIndex === 0) {
+        // Attempt 2: Local native English voice (không phụ thuộc remote Google TTS)
+        const voices = synth.getVoices() || synthVoices || [];
+        const localVoice =
+          voices.find(v => v.localService && v.lang === 'en-US' && v !== voiceObj) ||
+          voices.find(v => v.localService && v.lang && v.lang.toLowerCase().startsWith('en') && v !== voiceObj) ||
+          null;
+        try { if (synth.speaking || synth.pending) synth.cancel(); } catch (e) {}
+        setTimeout(() => runAttempt(localVoice, 1), 60);
+      } else {
+        // Attempt 3: Audio element TTS fallback (bảo đảm 100% luôn có tiếng)
+        try { if (synth.speaking || synth.pending) synth.cancel(); } catch (e) {}
+        playAudioElementTtsFallback(spokenText, rate, finish);
+      }
+    };
+
+    u.onstart = () => {
+      started = true;
+      clearWatchdog();
+    };
+    u.onend = () => {
+      clearWatchdog();
+      window._speakieUtterancePool = window._speakieUtterancePool.filter(item => item !== u);
+      finish();
+    };
+    u.onerror = () => {
+      window._speakieUtterancePool = window._speakieUtterancePool.filter(item => item !== u);
+      if (!started) {
+        tryNextFallback();
+      } else {
+        clearWatchdog();
+        finish();
+      }
+    };
+
+    // Lưu tham chiếu toàn cục chống Chrome GC dọn rác giữa chừng
+    activeUtterance = u;
+    window._speakieCurrentUtterance = u;
+    window._speakieUtterancePool.push(u);
+
+    try {
+      synth.speak(u);
+      synth.resume();
+    } catch (err) {
+      tryNextFallback();
+      return;
     }
-    finish();
+
+    // Watchdog 650ms: nếu Chrome/macOS speechSynthesis bị treo không gọi onstart -> tự chuyển fallback ngay!
+    watchdog = setTimeout(() => {
+      if (!started && !finished && mySeq === window._speakieTtsSeq) {
+        tryNextFallback();
+      }
+    }, 650);
   };
 
-  // Lưu tham chiếu toàn cục để Chrome không dọn rác SpeechSynthesisUtterance giữa chừng
-  activeUtterance = u;
-  window._speakieCurrentUtterance = u;
-  window._speakieUtterancePool.push(u);
-
-  try {
-    window.speechSynthesis.speak(u);
-    // Fix lỗi Google Chrome tự tạm dừng SpeechSynthesis
-    window.speechSynthesis.resume();
-  } catch (err) {
-    console.error("Error in speakNativeSpeech:", err);
-    finish();
+  // Trên Chrome macOS: chỉ delay 60ms nếu vừa cancel() để tránh cancel() nuốt mất lượt speak() mới
+  if (wasActive) {
+    setTimeout(() => runAttempt(selectedVoice, 0), 60);
+  } else {
+    runAttempt(selectedVoice, 0);
   }
 }
+window.speakNativeSpeech = speakNativeSpeech;
 
 // Đồng bộ chiều cao cột bên phải & sidebar tự động auto-fit vừa khít mọi kích thước màn hình
 function syncWorkspaceHeight() {
