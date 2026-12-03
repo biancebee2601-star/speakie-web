@@ -3877,7 +3877,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/daily-routine/practice-sentences/k/g1-easy.mp3"
             },
             "medium": {
-              "text": "Before going to sleep, Liam sets his alarm clock for six-thirty and packs his lunch for the office.",
+              "text": "Liam sets his alarm clock and packs his lunch.",
               "audio": "audio/topics/daily-routine/practice-sentences/k/g1-medium.mp3"
             },
             "hard": {
@@ -3895,19 +3895,19 @@ const SPEAKIE_TOPICS_CATALOG = {
           "sound": "k",
           "soundSymbol": "/k/",
           "theme": "Starting the workday",
-          "text": "Chloe drinks coffee and checks her emails.",
+          "text": "Mark and Nick drink coffee and check their emails.",
           "audio": "audio/topics/daily-routine/practice-sentences/k/g2-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Chloe drinks coffee and checks her emails.",
+              "text": "Mark and Nick drink coffee and check their emails.",
               "audio": "audio/topics/daily-routine/practice-sentences/k/g2-easy.mp3"
             },
             "medium": {
-              "text": "As soon as Chloe arrives at work, she drinks a cup of coffee while she checks her emails.",
+              "text": "As soon as Mark and Nick arrive at work, they drink a cup of coffee while they check their emails.",
               "audio": "audio/topics/daily-routine/practice-sentences/k/g2-medium.mp3"
             },
             "hard": {
-              "text": "Every morning right after turning on her computer, Chloe drinks a warm cup of coffee while she systematically checks her emails and replies to urgent messages.",
+              "text": "Every morning right after turning on their computers, Mark and Nick drink a warm cup of coffee while they systematically check their emails and reply to urgent messages.",
               "audio": "audio/topics/daily-routine/practice-sentences/k/g2-hard.mp3"
             }
           },
@@ -4692,13 +4692,13 @@ const SPEAKIE_TOPICS_CATALOG = {
         "mechanism": "Keep teeth lightly closed, place tongue tip near upper alveolar ridge, expel air while vibrating <strong>vocal cords</strong>.",
         "words": [
           {
-            "word": "exercise",
-            "base": "exerci",
-            "lead": "exerci",
-            "target": "se",
+            "word": "calories",
+            "base": "calorie",
+            "lead": "calorie",
+            "target": "s",
             "sound": "z",
-            "ipa": "/ˈeksəsaɪz/",
-            "meaning": "Health",
+            "ipa": "/ˈkæləriz/",
+            "meaning": "calo, năng lượng trong thức ăn",
             "cefr": "B1",
             "tip": "Articulate ending sound /z/ clearly"
           },
@@ -4709,7 +4709,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "se",
             "sound": "z",
             "ipa": "/dɪˈziːz/",
-            "meaning": "Health",
+            "meaning": "bệnh tật, căn bệnh",
             "cefr": "B1",
             "tip": "Articulate ending sound /z/ clearly"
           },
@@ -4999,7 +4999,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 1,
             "theme": "",
             "easy": {
-              "text": "The nurse checked my pulse.",
+              "text": "For years, Sarah's life was disrupted every spring by debilitating seasonal allergies that left her struggling to breathe. Exposure to pollen would instantly inflame her lungs, causing her to wheeze uncontrollably and draining her energy. Determined to find a long-term solution, she consulted an immunologist to thoroughly diagnose her condition. Instead of merely relying on high-dose pills to mask the symptoms, she adopted a holistic plan involving targeted breathing routines to fortify her lungs, herbal remedies to soothe her nerves, and a clean diet to boost her overall resilience.",
               "meaning": "Health — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/s/g1-easy.mp3"
             },
@@ -8965,7 +8965,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g2-medium.mp3"
             },
             "hard": {
-              "text": "Because dry summer heat makes forests highly flammable, park rangers clear dead brush early to help firefighters extinguish potential wildfires rapidly.",
+              "text": "Because dry summer heat makes forests highly flammable, park rangers cleared dead brush early to help firefighters extinguish potential wildfires rapidly.",
               "audio": "audio/topics/environment/practice-sentences/sh/g2-hard.mp3"
             }
           },
@@ -9472,12 +9472,12 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 1,
             "theme": "",
             "easy": {
-              "text": "I use digital tools at work.",
+              "text": "I use digital tools every day.",
               "meaning": "Technology — Group 1 (Easy)",
               "audio": "audio/topics/technology/sentences/z/g1-easy.mp3"
             },
             "medium": {
-              "text": "I use online productivity tools to organize my project files across multiple devices.",
+              "text": "I use digital tools to organize my work files on different devices every day.",
               "meaning": "Technology — Group 1 (Medium)",
               "audio": "audio/topics/technology/sentences/z/g1-medium.mp3"
             },
@@ -13728,7 +13728,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "Young coders look for software bugs in a contest. They read lines of codes on big screens. They fix problems to help users watch videos. The winners get cool headphones.",
           "audio": "audio/topics/technology/practice-paragraphs/z/p-easy.mp3",
           "meaning": "Technology — Easy Paragraph (/z/)",
           "topic": "technology",
@@ -13740,7 +13740,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "During a weekend coding competition, teams raced to inspect complex codes and fix hidden bugs on live servers. Watching the leaderboard on giant screens, developers rolled out rapid upgrades to improve app features, earning noise-canceling headphones as prizes for protecting everyday users.",
           "audio": "audio/topics/technology/practice-paragraphs/z/p-medium.mp3",
           "meaning": "Technology — Medium Paragraph (/z/)",
           "topic": "technology",
@@ -13752,7 +13752,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "At an international cybersecurity hackathon, elite programmers scrutinized millions of lines of source codes to uncover critical bugs on simulated banking servers. Monitored across massive wall screens, the finalists deployed emergency upgrades that patched vulnerabilities without disrupting users who were streaming live tutorial videos through their headphones, setting new industry trends in rapid defense.",
           "audio": "audio/topics/technology/practice-paragraphs/z/p-hard.mp3",
           "meaning": "Technology — Hard Paragraph (/z/)",
           "topic": "technology",
@@ -14730,7 +14730,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/music-sound/sentences/v/g1-easy.mp3"
             },
             "medium": {
-              "text": "I love listening to music because it helps me relax after school.",
+              "text": "I love listening to music.",
               "meaning": "Love of music (Medium)",
               "audio": "audio/topics/music-sound/sentences/v/g1-medium.mp3"
             },
@@ -15153,7 +15153,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 3,
             "theme": "Managing music events",
             "easy": {
-              "text": "We manage music events.",
+              "text": "Music can communicate meaningful messages about love, friendship, and social issues, allowing listeners to connect with the emotions behind each song.",
               "meaning": "Managing music events (Easy)",
               "audio": "audio/topics/music-sound/sentences/dz/g3-easy.mp3"
             },
@@ -15505,7 +15505,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 1,
             "theme": "English songs",
             "easy": {
-              "text": "I listen to English songs.",
+              "text": "Maria's interest in traditional music began when she was a child. Her grandfather frequently introduced her to traditional songs and explained how music reflected the history and values of their community. As she grew older, she realized that these musical traditions represented more than entertainment. They were an important part of cultural identity. Therefore, she hopes to encourage younger generations to appreciate and preserve traditional music through performances and educational activities.",
               "meaning": "English songs (Easy)",
               "audio": "audio/topics/music-sound/sentences/sh/g1-easy.mp3"
             },
@@ -17647,7 +17647,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/music-sound/practice-sentences/t/g2-easy.mp3"
             },
             "medium": {
-              "text": "I read music sheets when I practise the piano.",
+              "text": "I read music sheets.",
               "audio": "audio/topics/music-sound/practice-sentences/t/g2-medium.mp3"
             },
             "hard": {
@@ -18396,7 +18396,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "Daniel wants to become a musician. He spends time learning different instruments and practicing songs. He also listens to famous performers and studies their recordings. His dream is to perform in front of large audiences one day.",
           "audio": "audio/topics/music-sound/practice-paragraphs/z/p-easy.mp3",
           "meaning": "Music & Sound — Easy Paragraph (/z/)",
           "topic": "music-sound",
@@ -18408,7 +18408,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "Daniel has always dreamed of becoming a professional musician. Every afternoon, he practices different instruments and listens to recordings of experienced performers. He also studies musical harmonies and tries to improve his skills. Although learning music takes time, he remains motivated because he wants to perform in front of large audiences.",
           "audio": "audio/topics/music-sound/practice-paragraphs/z/p-medium.mp3",
           "meaning": "Music & Sound — Medium Paragraph (/z/)",
           "topic": "music-sound",
@@ -18420,7 +18420,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "Daniel is determined to develop a career in music. He spends several hours practicing musical instruments, studying professional recordings, and experimenting with different harmonies. He also follows talented performers to understand how they communicate with audiences through their music. Although the journey requires patience and dedication, he believes that consistent practice will help him become a more confident and skilled musician.",
           "audio": "audio/topics/music-sound/practice-paragraphs/z/p-hard.mp3",
           "meaning": "Music & Sound — Hard Paragraph (/z/)",
           "topic": "music-sound",
@@ -18432,7 +18432,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "Mia loves going to concerts. She usually attends music events with her classmates. They enjoy listening to famous artists and singing their favorite songs. After each concert, Mia shares pictures with her friends.",
           "audio": "audio/topics/music-sound/practice-paragraphs/s/p-easy.mp3",
           "meaning": "Music & Sound — Easy Paragraph (/s/)",
           "topic": "music-sound",
@@ -18444,7 +18444,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "Mia and her classmates recently attended a music concert in their city. They arrived early and found good seats near the stage. During the performance, they sang along to their favorite songs and enjoyed the energetic atmosphere. After the concert, they discussed the artists' performances and shared their pictures online.",
           "audio": "audio/topics/music-sound/practice-paragraphs/s/p-medium.mp3",
           "meaning": "Music & Sound — Medium Paragraph (/s/)",
           "topic": "music-sound",
@@ -18456,7 +18456,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "Mia considers live concerts some of the most exciting musical experiences. Last weekend, she attended a concert with several classmates to watch their favorite artists perform. The event featured a variety of musical styles, impressive stage effects, and memorable performances. Throughout the evening, the audience sang along to familiar lyrics and responded enthusiastically to the musicians. The experience strengthened Mia's interest in live music and encouraged her to attend more concerts in the future.",
           "audio": "audio/topics/music-sound/practice-paragraphs/s/p-hard.mp3",
           "meaning": "Music & Sound — Hard Paragraph (/s/)",
           "topic": "music-sound",
@@ -18468,7 +18468,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "Lisa wants to join a singing competition. She has musical talent and practices every day. Her teacher gives her a music sheet and helps her follow the beat. Lisa hopes to win the competition.",
           "audio": "audio/topics/music-sound/practice-paragraphs/t/p-easy.mp3",
           "meaning": "Music & Sound — Easy Paragraph (/t/)",
           "topic": "music-sound",
@@ -18480,7 +18480,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "Lisa decides to participate in a singing competition at her school. Her music teacher gives her a new song and helps her practice the difficult parts. Lisa spends several hours learning the lyrics and following the beat. On the day of the event, she feels nervous, but performs confidently.",
           "audio": "audio/topics/music-sound/practice-paragraphs/t/p-medium.mp3",
           "meaning": "Music & Sound — Medium Paragraph (/t/)",
           "topic": "music-sound",
@@ -18492,7 +18492,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "Lisa has been preparing for her school's annual singing competition for several weeks. Her music teacher carefully selects a suitable song and provides her with a music sheet to support her practice. Although the song contains several challenging sections, Lisa works hard to improve her rhythm, pronunciation, and vocal technique. On the day of the event, she manages to deliver a confident performance and receives positive feedback from the judges.",
           "audio": "audio/topics/music-sound/practice-paragraphs/t/p-hard.mp3",
           "meaning": "Music & Sound — Hard Paragraph (/t/)",
           "topic": "music-sound",
@@ -18504,7 +18504,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "Ben wants to become a singer. He practices every day and watches videos of famous singers. His teacher gives him advice to improve his voice. Ben feels happy when he notices progress.",
           "audio": "audio/topics/music-sound/practice-paragraphs/v/p-easy.mp3",
           "meaning": "Music & Sound — Easy Paragraph (/v/)",
           "topic": "music-sound",
@@ -18516,7 +18516,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "Ben has always dreamed of becoming a professional singer. He spends time practicing different songs and watching performances by experienced artists. His teacher regularly gives him constructive feedback, helping him improve his vocal technique. Although he sometimes feels nervous, he remains positive and continues working towards his dream.",
           "audio": "audio/topics/music-sound/practice-paragraphs/v/p-medium.mp3",
           "meaning": "Music & Sound — Medium Paragraph (/v/)",
           "topic": "music-sound",
@@ -18528,7 +18528,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "Ben understands that becoming a successful singer requires more than natural ability. He regularly practices vocal exercises, studies different musical styles, and learns from experienced performers. Whenever he receives constructive feedback, he uses it to identify areas that need improvement. Although the journey can be challenging, he remains motivated because he believes that dedication and consistent effort will eventually help him achieve his musical ambitions.",
           "audio": "audio/topics/music-sound/practice-paragraphs/v/p-hard.mp3",
           "meaning": "Music & Sound — Hard Paragraph (/v/)",
           "topic": "music-sound",
@@ -18540,7 +18540,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "Kevin enjoys electronic music. He listens to it when he goes to the gym. The energetic sounds help him exercise. He also likes discovering unique music styles.",
           "audio": "audio/topics/music-sound/practice-paragraphs/k/p-easy.mp3",
           "meaning": "Music & Sound — Easy Paragraph (/k/)",
           "topic": "music-sound",
@@ -18552,7 +18552,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "Kevin has recently become interested in electronic music. He enjoys listening to energetic tracks while exercising because the strong rhythms help him stay motivated. He also follows several music producers who create unique sounds. At weekends, he sometimes attends public music events with his friends.",
           "audio": "audio/topics/music-sound/practice-paragraphs/k/p-medium.mp3",
           "meaning": "Music & Sound — Medium Paragraph (/k/)",
           "topic": "music-sound",
@@ -18564,7 +18564,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/k/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "Kevin has discovered that electronic music offers a wide range of creative possibilities. He particularly enjoys energetic tracks that combine different rhythms, electronic sounds, and dramatic instrumental arrangements. He regularly follows music producers to understand how they develop their unique styles. In addition to listening to recordings, he occasionally attends public performances, where he can experience the atmosphere of electronic music events.",
           "audio": "audio/topics/music-sound/practice-paragraphs/k/p-hard.mp3",
           "meaning": "Music & Sound — Hard Paragraph (/k/)",
           "topic": "music-sound",
@@ -18576,7 +18576,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "David joins a music club at his college. He meets other students who enjoy singing and playing instruments. They practice together every week. Their teacher encourages them to perform at a local festival.",
           "audio": "audio/topics/music-sound/practice-paragraphs/dz/p-easy.mp3",
           "meaning": "Music & Sound — Easy Paragraph (/dʒ/)",
           "topic": "music-sound",
@@ -18588,7 +18588,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "David decides to join the music club at his college because he wants to meet people with similar interests. The members practice singing and playing instruments every week. Their teacher encourages everyone to take part in a local music festival. Although David feels nervous, he is excited about the opportunity to perform.",
           "audio": "audio/topics/music-sound/practice-paragraphs/dz/p-medium.mp3",
           "meaning": "Music & Sound — Medium Paragraph (/dʒ/)",
           "topic": "music-sound",
@@ -18600,7 +18600,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/dʒ/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "Joining the music club at college has become one of David's most rewarding experiences. He has met talented students who share his passion for music, and has learned to collaborate with others during rehearsals. Their teacher regularly encourages them to explore different musical styles and participate in public performances. When the group receives an invitation to perform at a local festival, David sees it as a valuable opportunity to challenge himself and develop his confidence.",
           "audio": "audio/topics/music-sound/practice-paragraphs/dz/p-hard.mp3",
           "meaning": "Music & Sound — Hard Paragraph (/dʒ/)",
           "topic": "music-sound",
@@ -18612,7 +18612,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "Maria loves traditional music. Her grandfather often plays traditional songs at home. She enjoys listening to these beautiful melodies. She believes that music is an important part of culture.",
           "audio": "audio/topics/music-sound/practice-paragraphs/l/p-easy.mp3",
           "meaning": "Music & Sound — Easy Paragraph (/l/)",
           "topic": "music-sound",
@@ -18624,7 +18624,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "Maria has developed an interest in traditional music because of her grandfather. He often plays traditional songs and explains their cultural meanings. Maria enjoys listening to these melodies because they remind her of her family and childhood. She hopes that younger generations will continue to appreciate traditional music.",
           "audio": "audio/topics/music-sound/practice-paragraphs/l/p-medium.mp3",
           "meaning": "Music & Sound — Medium Paragraph (/l/)",
           "topic": "music-sound",
@@ -18636,7 +18636,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/l/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "Maria's interest in traditional music began when she was a child. Her grandfather frequently introduced her to traditional songs and explained how music reflected the history and values of their community. As she grew older, she realized that these musical traditions represented more than entertainment. They were an important part of cultural identity. Therefore, she hopes to encourage younger generations to appreciate and preserve traditional music through performances and educational activities.",
           "audio": "audio/topics/music-sound/practice-paragraphs/l/p-hard.mp3",
           "meaning": "Music & Sound — Hard Paragraph (/l/)",
           "topic": "music-sound",
@@ -18648,7 +18648,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "",
+          "text": "A young band wants to become famous. The members write fresh songs and practice every weekend. They publish music videos online. Many people enjoy their music and leave positive comments.",
           "audio": "audio/topics/music-sound/practice-paragraphs/sh/p-easy.mp3",
           "meaning": "Music & Sound — Easy Paragraph (/ʃ/)",
           "topic": "music-sound",
@@ -18660,7 +18660,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "",
+          "text": "A group of university students decides to establish a music band. They meet every weekend to write fresh songs and practice their performances. After finishing their first music video, they publish it online. To their surprise, the video receives many positive comments and attracts new fans.",
           "audio": "audio/topics/music-sound/practice-paragraphs/sh/p-medium.mp3",
           "meaning": "Music & Sound — Medium Paragraph (/ʃ/)",
           "topic": "music-sound",
@@ -18672,7 +18672,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/ʃ/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "",
+          "text": "A group of university students has recently established an independent music band with the aim of introducing original songs to a wider audience. After several months of writing and practicing, they finish their first music video and publish it on different platforms. Although they initially receive little attention, their fresh musical style gradually attracts listeners. Instead of being discouraged by negative comments, the members focus on improving their performances and developing their identity as artists.",
           "audio": "audio/topics/music-sound/practice-paragraphs/sh/p-hard.mp3",
           "meaning": "Music & Sound — Hard Paragraph (/ʃ/)",
           "topic": "music-sound",
@@ -19198,17 +19198,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 1,
             "theme": "Booking Tickets",
             "easy": {
-              "text": "I bought a ticket.",
+              "text": "Vehicle maintenance should be considered an essential responsibility for every driver. Regular inspections allow mechanics to identify problems with important components, including brakes, tires, and engines. Neglecting these checks may lead to unexpected breakdowns or serious accidents. Therefore, drivers should follow a suitable maintenance schedule to ensure that their vehicles remain safe and reliable.",
               "meaning": "Booking Tickets (Easy)",
               "audio": "audio/topics/transportation/sentences/t/g1-easy.mp3"
             },
             "medium": {
-              "text": "I bought a train ticket online before travelling to another city.",
+              "text": "I bought a ticket.",
               "meaning": "Booking Tickets (Medium)",
               "audio": "audio/topics/transportation/sentences/t/g1-medium.mp3"
             },
             "hard": {
-              "text": "Booking a train ticket in advance allows passengers to choose their preferred seats and avoid unnecessary stress during busy travel periods.",
+              "text": "I bought a train ticket online before travelling to another city.",
               "meaning": "Booking Tickets (Hard)",
               "audio": "audio/topics/transportation/sentences/t/g1-hard.mp3"
             }
@@ -19436,7 +19436,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/sentences/v/g3-easy.mp3"
             },
             "medium": {
-              "text": "Taking this road helps drivers save time during rush hour.",
+              "text": "This road saves time.",
               "meaning": "Saving Travel Time (Medium)",
               "audio": "audio/topics/transportation/sentences/v/g3-medium.mp3"
             },
@@ -22021,11 +22021,11 @@ const SPEAKIE_TOPICS_CATALOG = {
           "sound": "z",
           "soundSymbol": "/z/",
           "theme": "Bicycles",
-          "text": "Bicycles are cheap.",
+          "text": "Although private cars provide flexibility and comfort, their increasing use creates several challenges for urban transportation. Large numbers of cars contribute to traffic congestion, air pollution, and a shortage of parking spaces. Therefore, cities should improve public transportation systems and encourage people to consider alternative ways of traveling.",
           "audio": "audio/topics/transportation/practice-sentences/z/g1-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Bicycles are cheap.",
+              "text": "Although private cars provide flexibility and comfort, their increasing use creates several challenges for urban transportation. Large numbers of cars contribute to traffic congestion, air pollution, and a shortage of parking spaces. Therefore, cities should improve public transportation systems and encourage people to consider alternative ways of traveling.",
               "audio": "audio/topics/transportation/practice-sentences/z/g1-easy.mp3"
             },
             "medium": {
@@ -22133,7 +22133,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/practice-sentences/z/g5-easy.mp3"
             },
             "medium": {
-              "text": "Drivers must follow speed limits when travelling on motorways.",
+              "text": "Motorways are busy.",
               "audio": "audio/topics/transportation/practice-sentences/z/g5-medium.mp3"
             },
             "hard": {
@@ -22263,11 +22263,11 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/practice-sentences/s/g5-easy.mp3"
             },
             "medium": {
-              "text": "Regular vehicle checks can help identify mechanical problems.",
+              "text": "Cars need checks.",
               "audio": "audio/topics/transportation/practice-sentences/s/g5-medium.mp3"
             },
             "hard": {
-              "text": "By arranging regular vehicle inspections, drivers can identify potential mechanical problems early and reduce the risk of unexpected breakdowns.",
+              "text": "Regular vehicle checks can help identify mechanical problems.",
               "audio": "audio/topics/transportation/practice-sentences/s/g5-hard.mp3"
             }
           },
@@ -22289,11 +22289,11 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/practice-sentences/t/g1-easy.mp3"
             },
             "medium": {
-              "text": "My flight leaves at six in the morning, so I need to wake up early.",
+              "text": "My flight is early.",
               "audio": "audio/topics/transportation/practice-sentences/t/g1-medium.mp3"
             },
             "hard": {
-              "text": "Since my flight departs early in the morning, I plan to arrive at the airport in advance to complete the check-in process without rushing.",
+              "text": "My flight leaves at six in the morning, so I need to wake up early.",
               "audio": "audio/topics/transportation/practice-sentences/t/g1-hard.mp3"
             }
           },
@@ -22307,11 +22307,11 @@ const SPEAKIE_TOPICS_CATALOG = {
           "sound": "t",
           "soundSymbol": "/t/",
           "theme": "Boats",
-          "text": "The boat is small.",
+          "text": "Since my flight departs early in the morning, I plan to arrive at the airport in advance to complete the check-in process without rushing.",
           "audio": "audio/topics/transportation/practice-sentences/t/g2-easy.mp3",
           "levels": {
             "easy": {
-              "text": "The boat is small.",
+              "text": "Since my flight departs early in the morning, I plan to arrive at the airport in advance to complete the check-in process without rushing.",
               "audio": "audio/topics/transportation/practice-sentences/t/g2-easy.mp3"
             },
             "medium": {
@@ -22319,7 +22319,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/practice-sentences/t/g2-medium.mp3"
             },
             "hard": {
-              "text": "Travelling by boat allowed us to enjoy the coastal scenery while avoiding the heavy traffic on the main roads.",
+              "text": "We travelled by boat to visit a small island.",
               "audio": "audio/topics/transportation/practice-sentences/t/g2-hard.mp3"
             }
           },
@@ -22341,11 +22341,11 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/practice-sentences/t/g3-easy.mp3"
             },
             "medium": {
-              "text": "Drivers should follow the speed limit to avoid accidents.",
+              "text": "Follow the speed limit.",
               "audio": "audio/topics/transportation/practice-sentences/t/g3-medium.mp3"
             },
             "hard": {
-              "text": "Strictly following speed limits is essential because driving too fast reduces reaction time and increases the risk of serious road accidents.",
+              "text": "Drivers should follow the speed limit to avoid accidents.",
               "audio": "audio/topics/transportation/practice-sentences/t/g3-hard.mp3"
             }
           },
@@ -22367,7 +22367,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/practice-sentences/t/g4-easy.mp3"
             },
             "medium": {
-              "text": "Pedestrians should use the pavement instead of walking on the road.",
+              "text": "Walk on the pavement.",
               "audio": "audio/topics/transportation/practice-sentences/t/g4-medium.mp3"
             },
             "hard": {
@@ -22397,7 +22397,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/practice-sentences/t/g5-medium.mp3"
             },
             "hard": {
-              "text": "Online payment systems make ticket booking more convenient because passengers can complete transactions quickly without visiting transportation offices.",
+              "text": "I completed the online payment when I booked my flight.",
               "audio": "audio/topics/transportation/practice-sentences/t/g5-hard.mp3"
             }
           },
@@ -22835,7 +22835,7 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/transportation/practice-sentences/l/g2-easy.mp3"
             },
             "medium": {
-              "text": "Good regional transportation helps people travel between nearby towns.",
+              "text": "Regional transport is important.",
               "audio": "audio/topics/transportation/practice-sentences/l/g2-medium.mp3"
             },
             "hard": {
@@ -23100,7 +23100,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "My father takes his car to a garage every few months. The mechanic checks the brakes, lights and engine. These checks help keep the car safe. My father always follows this routine.",
+          "text": "By arranging regular vehicle inspections, drivers can identify potential mechanical problems early and reduce the risk of unexpected breakdowns.",
           "audio": "audio/topics/transportation/practice-paragraphs/s/p-easy.mp3",
           "meaning": "Transportation — Easy Paragraph (/s/)",
           "topic": "transportation",
@@ -23112,7 +23112,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "Regular vehicle maintenance is important for road safety. Drivers should check their brakes, lights and tyres before taking long journeys. They should also visit professional mechanics when they notice unusual sounds or problems. These simple actions can help prevent accidents and unexpected breakdowns.",
+          "text": "By arranging regular vehicle inspections, drivers can identify potential mechanical problems early and reduce the risk of unexpected breakdowns.",
           "audio": "audio/topics/transportation/practice-paragraphs/s/p-medium.mp3",
           "meaning": "Transportation — Medium Paragraph (/s/)",
           "topic": "transportation",
@@ -23124,7 +23124,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/s/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "Vehicle maintenance should be considered an essential responsibility for every driver. Regular inspections allow mechanics to identify problems with important components, including brakes, tyres and engines. Neglecting these checks may lead to unexpected breakdowns or serious accidents. Therefore, drivers should follow a suitable maintenance schedule to ensure that their vehicles remain safe and reliable.",
+          "text": "Regular vehicle maintenance is important for road safety. Drivers should check their brakes, lights and tires before taking long journeys. They should also visit professional mechanics when they notice unusual sounds or problems. These simple actions can help prevent accidents and unexpected breakdowns.",
           "audio": "audio/topics/transportation/practice-paragraphs/s/p-hard.mp3",
           "meaning": "Transportation — Hard Paragraph (/s/)",
           "topic": "transportation",
@@ -23136,7 +23136,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "Last month, I travelled to an island by boat. The trip was short and exciting. I enjoyed the fresh air and beautiful views. It was a wonderful experience.",
+          "text": "Online payment systems make ticket booking more convenient because passengers can complete transactions quickly without visiting transportation offices.",
           "audio": "audio/topics/transportation/practice-paragraphs/t/p-easy.mp3",
           "meaning": "Transportation — Easy Paragraph (/t/)",
           "topic": "transportation",
@@ -23148,7 +23148,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/t/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "Last month, my friends and I visited a small island by boat. We arrived at the harbour early and waited for our departure. The boat was comfortable, and the journey took about an hour. During the trip, we enjoyed the sea views and took many photos.",
+          "text": "Last month, I travelled to an island by boat. The trip was short and exciting. I enjoyed the fresh air and beautiful views. It was a wonderful experience.",
           "audio": "audio/topics/transportation/practice-paragraphs/t/p-medium.mp3",
           "meaning": "Transportation — Medium Paragraph (/t/)",
           "topic": "transportation",
@@ -23196,7 +23196,7 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/v/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "Urban traffic congestion requires cooperation between local authorities and residents. Governments should invest in reliable public transportation, improve road conditions and develop safe cycling infrastructure. At the same time, residents can contribute by choosing alternative transportation for short journeys instead of relying entirely on private vehicles. A combination of these measures can create a more efficient and sustainable transportation system.",
+          "text": "Traffic congestion is a common problem in many large cities. To deal with it, local authorities should improve public transportation and encourage people to use alternative ways of travelling. Walking and cycling are also useful options for short journeys. These solutions can make city life more convenient.",
           "audio": "audio/topics/transportation/practice-paragraphs/v/p-hard.mp3",
           "meaning": "Transportation — Hard Paragraph (/v/)",
           "topic": "transportation",
