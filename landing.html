@@ -1515,7 +1515,7 @@
             Dropping final sounds makes all these words sound like "lie", confusing IELTS examiners. Experience the full practice app now!
           </p>
         </div>
-        <a href="index.html" class="btn-get-started" style="padding:0.85rem 2rem; font-size:1.05rem; white-space:nowrap;">
+        <a href="javascript:void(0)" onclick="handleGetStartedClick(event)" class="btn-get-started" style="padding:0.85rem 2rem; font-size:1.05rem; white-space:nowrap;">
           Open Practice Lab ➔
         </a>
       </div>
@@ -1811,55 +1811,100 @@
     }
   </script>
 <!-- ==========================================================
-     MODAL: LOGIN / SIGN IN SELECTION
+     MODAL: GITHUB-ONLY LOGIN & AUTHORIZATION CONFIRMATION
      ========================================================== -->
 <div id="loginModal" class="auth-modal-overlay" style="display:none;" onclick="if(event.target===this) closeLoginModal()">
-  <div class="auth-modal-card" style="max-width:440px;">
+  <div class="auth-modal-card" style="max-width:460px;">
     <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:0.75rem;">
       <h3 style="margin:0; font-size:1.25rem; font-weight:900; color:#1e293b;">Sign in to SpeaKie</h3>
       <button type="button" onclick="closeLoginModal()" style="background:transparent; border:none; font-size:1.4rem; cursor:pointer; color:#94a3b8; line-height:1; padding:0.25rem;">✕</button>
     </div>
-    
-    <div class="auth-modal-header" style="margin-bottom:1.25rem;">
+
+    <div class="auth-modal-header" style="margin-bottom:1.15rem;">
       <img src="logo.png?v=4" alt="SpeaKie Mascot" class="auth-modal-seal" style="width:68px; height:68px; margin:0 auto 0.5rem;">
-      <p style="font-size:0.9rem; color:#64748b; margin:0;">Enter your nickname or choose an option to start practicing:</p>
+      <p id="loginModalSubtitle" style="font-size:0.9rem; color:#64748b; margin:0;">
+        Sign in with your GitHub account to save your pronunciation progress, streak, and peer reviews.
+      </p>
     </div>
 
-    <!-- 1. Primary: Nickname Login (Fast, private, no OAuth required) -->
-    <div style="text-align:left; margin-bottom:1rem; background:#f8fafc; padding:1rem; border-radius:14px; border:1.5px solid #e2e8f0;">
-      <label for="inputLoginNickname" style="display:block; font-size:0.9rem; font-weight:800; color:#1e293b; margin-bottom:0.4rem;">
-        👤 Log In with Nickname:
-      </label>
-      <div class="nickname-input-wrap">
-        <span class="nickname-prefix">@</span>
-        <input type="text" id="inputLoginNickname" placeholder="e.g. minhtri, lan_anh, your_name" maxlength="20" autocomplete="off" onkeydown="if(event.key==='Enter') executeNicknameLogin()">
-      </div>
-      <button type="button" onclick="executeNicknameLogin()" class="btn-primary-confirm" style="width:100%; margin-top:0.65rem; padding:0.8rem; font-size:0.95rem;">
-        <span>Log In / Start Learning ➔</span>
+    <!-- STEP 1: GitHub Entry Button (NEVER auto-authorizes; opens Step 2 selection & confirmation) -->
+    <div id="ghLoginStep1">
+      <button type="button" onclick="showGitHubAuthChoices()" style="width:100%; display:flex; align-items:center; justify-content:center; gap:0.7rem; padding:0.9rem 1.1rem; background:#24292f; color:white; border-radius:14px; font-weight:800; border:none; cursor:pointer; font-size:0.98rem; box-shadow:0 4px 14px rgba(36,41,47,0.22); transition:all 0.2s;">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+        <span>Continue with GitHub</span>
       </button>
-      <div style="font-size:0.75rem; color:#64748b; margin-top:0.4rem; text-align:center;">
-        🔒 Private & independent profile. No third-party account required.
+      <p style="font-size:0.78rem; color:#64748b; margin:0.75rem 0 0; text-align:center;">
+        🔒 You will be asked to choose &amp; confirm your GitHub sign-in method before authorizing.
+      </p>
+    </div>
+
+    <!-- STEP 2: Explicit Choice & Confirmation Before GitHub Authorize -->
+    <div id="ghLoginStep2" style="display:none; text-align:left;">
+      <div style="font-size:0.86rem; font-weight:800; color:#1e293b; margin-bottom:0.65rem;">
+        Choose how you want to sign in / authorize GitHub:
+      </div>
+
+      <!-- Choice 1: Switch account / Choose Google, Apple, Passkey or Email on GitHub -->
+      <div id="ghChoiceSwitch" onclick="selectGitHubAuthMode('switch')" style="cursor:pointer; border:2px solid #e2e8f0; background:#f8fafc; border-radius:12px; padding:0.75rem 0.9rem; margin-bottom:0.6rem; transition:all 0.15s;">
+        <div style="display:flex; align-items:flex-start; gap:0.55rem;">
+          <input type="radio" name="ghAuthMode" id="radioGhSwitch" value="switch" style="margin-top:0.2rem; accent-color:#2563eb;">
+          <div>
+            <div style="font-weight:800; font-size:0.88rem; color:#0f172a;">🔄 Choose Login Method (Google, Apple, Email, or Another GitHub)</div>
+            <div style="font-size:0.76rem; color:#475569; margin-top:0.2rem; line-height:1.4;">
+              Sign out of any cached GitHub session first so you can choose to authorize GitHub via <strong>Google</strong>, <strong>Apple</strong>, or another account.
+            </div>
+          </div>
+        </div>
+        <div id="ghSwitchHelperBox" style="display:none; margin-top:0.65rem; padding-top:0.65rem; border-top:1px dashed #cbd5e1;">
+          <button type="button" onclick="event.stopPropagation(); openGitHubLogoutHelper()" style="width:100%; background:#ffffff; border:1.5px solid #93c5fd; color:#1d4ed8; font-weight:800; font-size:0.8rem; padding:0.5rem 0.75rem; border-radius:9px; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:0.4rem;">
+            <span>Step 1: Sign out current GitHub session first ↗</span>
+          </button>
+          <div style="font-size:0.72rem; color:#64748b; margin-top:0.35rem; line-height:1.35;">
+            After signing out on GitHub (or if you are not signed in), click <strong>Confirm &amp; Authorize GitHub</strong> below to pick Google / Apple / Email.
+          </div>
+        </div>
+      </div>
+
+      <!-- Choice 2: Authorize with a specific GitHub username / email -->
+      <div id="ghChoiceSpecific" onclick="selectGitHubAuthMode('specific')" style="cursor:pointer; border:2px solid #e2e8f0; background:#f8fafc; border-radius:12px; padding:0.75rem 0.9rem; margin-bottom:0.6rem; transition:all 0.15s;">
+        <div style="display:flex; align-items:flex-start; gap:0.55rem;">
+          <input type="radio" name="ghAuthMode" id="radioGhSpecific" value="specific" style="margin-top:0.2rem; accent-color:#2563eb;">
+          <div style="flex:1;">
+            <div style="font-weight:800; font-size:0.88rem; color:#0f172a;">✉️ Enter Specific GitHub Username or Email</div>
+            <div style="font-size:0.76rem; color:#475569; margin-top:0.2rem; line-height:1.4;">
+              Specify which GitHub account you want to authenticate with before authorizing.
+            </div>
+            <div id="ghSpecificInputWrap" style="display:none; margin-top:0.55rem;" onclick="event.stopPropagation();">
+              <input type="text" id="inputGitHubLoginHint" placeholder="GitHub username or email..." autocomplete="off" style="width:100%; box-sizing:border-box; padding:0.55rem 0.75rem; border:1.5px solid #cbd5e1; border-radius:9px; font-size:0.84rem; font-weight:600; outline:none;">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Choice 3: Continue & Re-confirm current browser GitHub account -->
+      <div id="ghChoiceCurrent" onclick="selectGitHubAuthMode('current')" style="cursor:pointer; border:2px solid #e2e8f0; background:#f8fafc; border-radius:12px; padding:0.75rem 0.9rem; margin-bottom:0.85rem; transition:all 0.15s;">
+        <div style="display:flex; align-items:flex-start; gap:0.55rem;">
+          <input type="radio" name="ghAuthMode" id="radioGhCurrent" value="current" style="margin-top:0.2rem; accent-color:#2563eb;">
+          <div>
+            <div style="font-weight:800; font-size:0.88rem; color:#0f172a;">🔑 Continue with Current Browser GitHub Account</div>
+            <div style="font-size:0.76rem; color:#475569; margin-top:0.2rem; line-height:1.4;">
+              Proceed to GitHub's account selection &amp; authorization confirmation screen.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Action Buttons -->
+      <div style="display:flex; gap:0.55rem; align-items:center;">
+        <button type="button" onclick="backToGitHubStep1()" style="padding:0.75rem 1rem; background:#f1f5f9; color:#475569; border:1px solid #cbd5e1; border-radius:12px; font-weight:800; font-size:0.85rem; cursor:pointer;">
+          ← Back
+        </button>
+        <button type="button" id="btnConfirmGitHubAuth" disabled onclick="confirmAndAuthorizeGitHub()" style="flex:1; display:flex; align-items:center; justify-content:center; gap:0.5rem; padding:0.78rem 1rem; background:#24292f; color:white; border-radius:12px; font-weight:800; border:none; cursor:pointer; font-size:0.88rem; opacity:0.45; transition:all 0.2s;">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span>Confirm &amp; Authorize GitHub ➔</span>
+        </button>
       </div>
     </div>
-
-    <!-- 2. Guest Mode -->
-    <div style="margin-bottom:1rem;">
-      <button type="button" onclick="executeGuestLogin()" style="width:100%; background:white; border:1.5px solid #cbd5e1; color:#334155; padding:0.75rem; border-radius:12px; font-weight:800; font-size:0.9rem; cursor:pointer; display:flex; align-items:center; justify-content:center; gap:0.5rem; transition:all 0.2s; box-shadow:0 1px 3px rgba(0,0,0,0.05);">
-        <span>🦭 Try as Guest (Trải nghiệm nhanh không cần tài khoản)</span>
-      </button>
-    </div>
-
-    <div style="display:flex; align-items:center; gap:0.75rem; margin:1rem 0; color:#94a3b8; font-size:0.8rem; font-weight:800;">
-      <div style="flex:1; height:1px; background:#e2e8f0;"></div>
-      <span>OR OPTIONAL GITHUB AUTH</span>
-      <div style="flex:1; height:1px; background:#e2e8f0;"></div>
-    </div>
-
-    <!-- 3. GitHub OAuth (Optional) -->
-    <button type="button" onclick="startGitHubLoginFromModal()" style="width:100%; display:flex; align-items:center; justify-content:center; gap:0.65rem; padding:0.75rem; background:#24292f; color:white; border-radius:12px; font-weight:700; border:none; cursor:pointer; font-size:0.9rem; box-shadow:0 2px 8px rgba(0,0,0,0.12); transition:all 0.2s;">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-      <span>Connect Personal GitHub Account</span>
-    </button>
   </div>
 </div>
 
@@ -1904,7 +1949,7 @@
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore-compat.js"></script>
 <script src="firebase-config.js"></script>
-<script src="auth.js"></script>
+<script src="auth.js?v=20261203_ghonly"></script>
   <!-- Supabase Realtime Integration -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="supabase-client.js"></script>
@@ -1928,15 +1973,13 @@
     }, duration);
   }
 
+  let selectedGitHubAuthMode = null;
+
   function openLoginModal() {
     const modal = document.getElementById('loginModal');
     if (modal) {
+      backToGitHubStep1();
       modal.style.display = 'flex';
-      const input = document.getElementById('inputLoginNickname');
-      if (input) {
-        input.value = '';
-        setTimeout(() => input.focus(), 100);
-      }
     }
   }
 
@@ -1945,55 +1988,118 @@
     if (modal) modal.style.display = 'none';
   }
 
-  async function startGitHubLoginFromModal() {
+  function backToGitHubStep1() {
+    selectedGitHubAuthMode = null;
+    const step1 = document.getElementById('ghLoginStep1');
+    const step2 = document.getElementById('ghLoginStep2');
+    const sub = document.getElementById('loginModalSubtitle');
+    if (step1) step1.style.display = 'block';
+    if (step2) step2.style.display = 'none';
+    if (sub) sub.textContent = 'Sign in with your GitHub account to save your pronunciation progress, streak, and peer reviews.';
+    ['radioGhSwitch', 'radioGhSpecific', 'radioGhCurrent'].forEach(id => {
+      const r = document.getElementById(id);
+      if (r) r.checked = false;
+    });
+    ['ghChoiceSwitch', 'ghChoiceSpecific', 'ghChoiceCurrent'].forEach(id => {
+      const el = document.getElementById(id);
+      if (el) { el.style.borderColor = '#e2e8f0'; el.style.background = '#f8fafc'; }
+    });
+    const sw = document.getElementById('ghSwitchHelperBox');
+    if (sw) sw.style.display = 'none';
+    const sp = document.getElementById('ghSpecificInputWrap');
+    if (sp) sp.style.display = 'none';
+    const inp = document.getElementById('inputGitHubLoginHint');
+    if (inp) inp.value = '';
+    const btn = document.getElementById('btnConfirmGitHubAuth');
+    if (btn) { btn.disabled = true; btn.style.opacity = '0.45'; }
+  }
+
+  function showGitHubAuthChoices() {
+    const step1 = document.getElementById('ghLoginStep1');
+    const step2 = document.getElementById('ghLoginStep2');
+    const sub = document.getElementById('loginModalSubtitle');
+    if (step1) step1.style.display = 'none';
+    if (step2) step2.style.display = 'block';
+    if (sub) sub.textContent = 'Please select & confirm how you want to authenticate with GitHub before authorizing:';
+  }
+
+  function selectGitHubAuthMode(mode) {
+    selectedGitHubAuthMode = mode;
+    const map = {
+      switch: { card: 'ghChoiceSwitch', radio: 'radioGhSwitch' },
+      specific: { card: 'ghChoiceSpecific', radio: 'radioGhSpecific' },
+      current: { card: 'ghChoiceCurrent', radio: 'radioGhCurrent' }
+    };
+    Object.keys(map).forEach(k => {
+      const isAct = (k === mode);
+      const card = document.getElementById(map[k].card);
+      const radio = document.getElementById(map[k].radio);
+      if (radio) radio.checked = isAct;
+      if (card) {
+        card.style.borderColor = isAct ? '#2563eb' : '#e2e8f0';
+        card.style.background = isAct ? '#eff6ff' : '#f8fafc';
+      }
+    });
+
+    const sw = document.getElementById('ghSwitchHelperBox');
+    if (sw) sw.style.display = (mode === 'switch') ? 'block' : 'none';
+
+    const sp = document.getElementById('ghSpecificInputWrap');
+    if (sp) sp.style.display = (mode === 'specific') ? 'block' : 'none';
+    if (mode === 'specific') {
+      const inp = document.getElementById('inputGitHubLoginHint');
+      if (inp) setTimeout(() => inp.focus(), 60);
+    }
+
+    const btn = document.getElementById('btnConfirmGitHubAuth');
+    if (btn) {
+      btn.disabled = false;
+      btn.style.opacity = '1';
+    }
+  }
+
+  function openGitHubLogoutHelper() {
+    window.open('https://github.com/logout', '_blank', 'noopener,noreferrer');
+    showToast('Opened GitHub Sign-Out page. Sign out there, then click "Confirm & Authorize GitHub" to choose Google, Apple, or Email.', 'info', 5500);
+  }
+
+  async function confirmAndAuthorizeGitHub() {
+    if (!selectedGitHubAuthMode) {
+      showToast('Please select how you want to sign in with GitHub first.', 'error', 3000);
+      return;
+    }
+
+    let loginHint = '';
+    if (selectedGitHubAuthMode === 'specific') {
+      const inp = document.getElementById('inputGitHubLoginHint');
+      loginHint = inp ? inp.value.trim() : '';
+      if (!loginHint) {
+        showToast('Please enter your GitHub username or email.', 'error', 3000);
+        if (inp) inp.focus();
+        return;
+      }
+    }
+
     closeLoginModal();
-    showToast("Connecting GitHub Authentication...", "info", 2500);
-    const result = await signInWithGitHub();
+    showToast('Redirecting to GitHub Authorization...', 'info', 2500);
+    const result = await signInWithGitHub({ login: loginHint });
     if (!result.success) {
       if (result.error !== 'CANCELLED') {
-        showToast(result.message, "error", 4500);
+        showToast(result.message, 'error', 4500);
       }
       return;
     }
+    if (result.redirecting) return;
+
     activeAuthUser = result.user;
     if (result.needsNickname) {
       openNicknameModal();
     } else {
-      showToast(`Welcome back, @${result.user.nickname}! Redirecting...`, "success", 2000);
+      showToast(`Welcome back, @${result.user.nickname}! Redirecting...`, 'success', 2000);
       setTimeout(() => {
         window.location.href = getAppUrl();
       }, 700);
     }
-  }
-
-  async function executeNicknameLogin() {
-    const input = document.getElementById('inputLoginNickname');
-    if (!input) return;
-    const nick = input.value.trim();
-    if (!nick) {
-      showToast("Please enter a nickname.", "error", 3000);
-      return;
-    }
-    try {
-      showToast(`Logging in as @${nick}...`, "info", 1500);
-      const user = await signInWithNickname(nick);
-      closeLoginModal();
-      showToast(`Welcome @${user.nickname}! Opening SpeaKie...`, "success", 1800);
-      setTimeout(() => {
-        window.location.href = getAppUrl();
-      }, 600);
-    } catch (err) {
-      showToast(err.message || "Invalid nickname format.", "error", 3500);
-    }
-  }
-
-  function executeGuestLogin() {
-    closeLoginModal();
-    const guestUser = signInAsGuest();
-    showToast(`Entering as Guest (@${guestUser.nickname})...`, "success", 1800);
-    setTimeout(() => {
-      window.location.href = getAppUrl();
-    }, 600);
   }
 
   function getAppUrl() {
