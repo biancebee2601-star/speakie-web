@@ -508,9 +508,9 @@ class SpeaKieOceanPool {
     modal.style.display = 'none';
 
     modal.innerHTML = `
-      <div class="cute-modal-card" style="max-width: 780px; width:95%; max-height:85dvh; overflow-y:auto; overscroll-behavior:contain;">
-        <!-- Header -->
-        <div class="modal-cute-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1.5px solid #e2e8f0; padding-bottom:1rem; margin-bottom:1.25rem;">
+      <div class="cute-modal-card modal-flex-shell" style="max-width: 780px; width:95%; max-height:85dvh; display:flex; flex-direction:column; overflow:hidden;">
+        <!-- Header (Fixed) -->
+        <div class="modal-cute-header modal-flex-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1.5px solid #e2e8f0; padding-bottom:1rem; margin-bottom:1rem; flex-shrink:0;">
           <div style="display:flex; align-items:center; gap:0.65rem;">
             <div style="font-size:2rem; width:48px; height:48px; display:flex; align-items:center; justify-content:center; background:#e0f2fe; border-radius:var(--radius-lg);">🏊</div>
             <div>
@@ -520,9 +520,11 @@ class SpeaKieOceanPool {
               </p>
             </div>
           </div>
-          <button class="modal-close-btn" onclick="window.speaKieOceanPool.closeAdoptionModal()" style="background:#f1f5f9; border:none; width:34px; height:34px; border-radius:50%; font-size:1.1rem; cursor:pointer;">✕</button>
+          <button class="modal-close-btn" onclick="window.speaKieOceanPool.closeAdoptionModal()" style="background:#f1f5f9; border:none; width:34px; height:34px; border-radius:50%; font-size:1.1rem; cursor:pointer; flex-shrink:0;">✕</button>
         </div>
 
+        <!-- Scrollable Modal Body -->
+        <div class="modal-flex-body" style="flex:1 1 0%; min-height:0; overflow-y:auto; overscroll-behavior:contain; padding-right:0.25rem;">
         <!-- Active Pet Streak Growth Tracker Banner -->
         <div id="poolModalGrowthBanner" style="background:linear-gradient(135deg, #eff6ff 0%, #e0f2fe 100%); border:1.5px solid #bfdbfe; border-radius:var(--radius-xl); padding:1rem 1.25rem; margin-bottom:1.25rem; display:flex; flex-direction:column; gap:0.65rem;">
           <!-- Dynamically populated by renderAdoptionModalList -->
@@ -554,6 +556,7 @@ class SpeaKieOceanPool {
             <button class="btn-action-secondary" style="font-size:0.775rem; padding:0.35rem 0.65rem; color:#7c3aed; border-color:#c4b5fd;" onclick="window.speaKieOceanPool.testSetStreak(60)">Streak 60 (Pet #4 Lv.1)</button>
             <button id="poolResetRealStreakBtn" class="btn-action-secondary" style="font-size:0.775rem; padding:0.35rem 0.7rem; color:#475569; border-color:#cbd5e1; display:none;" onclick="window.speaKieOceanPool.testResetToRealStreak()">↺ Back to Real Streak</button>
           </div>
+        </div>
         </div>
       </div>
     `;
