@@ -250,9 +250,9 @@ async function claimNickname(nickname, user) {
 }
 
 /**
- * 4. ĐĂNG NHẬP BẰNG GITHUB (Supabase Auth OAuth)
+ * 4. ĐĂNG NHẬP BẰNG GITHUB (Supabase Auth OAuth — luôn hỏi chọn/xác nhận lại tài khoản)
  */
-async function signInWithGitHub() {
+async function signInWithGitHub(opts = {}) {
   if (typeof initSupabase === 'function' && !supabaseClient) {
     supabaseClient = initSupabase();
   }
@@ -262,14 +262,29 @@ async function signInWithGitHub() {
   }
 
   try {
+    // Xóa phiên cục bộ cũ (nếu có) để tránh tự động bỏ qua bước xác thực lại
+    try {
+      await supabaseClient.auth.signOut({ scope: 'local' });
+    } catch (e) {}
+
     const isLocal = window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1';
     const returnUrl = isLocal
       ? (window.location.origin + '/index.html')
       : (window.location.origin + '/');
+
+    const queryParams = {
+      prompt: 'select_account',
+      allow_signup: 'true'
+    };
+    if (opts && typeof opts.login === 'string' && opts.login.trim() !== '') {
+      queryParams.login = opts.login.trim();
+    }
+
     const { data, error } = await supabaseClient.auth.signInWithOAuth({
       provider: 'github',
       options: {
-        redirectTo: returnUrl
+        redirectTo: returnUrl,
+        queryParams: queryParams
       }
     });
 
