@@ -508,7 +508,7 @@ class SpeaKieOceanPool {
     modal.style.display = 'none';
 
     modal.innerHTML = `
-      <div class="cute-modal-card" style="max-width: 780px; width:95%; max-height:90vh; overflow-y:auto;">
+      <div class="cute-modal-card" style="max-width: 780px; width:95%; max-height:85dvh; overflow-y:auto; overscroll-behavior:contain;">
         <!-- Header -->
         <div class="modal-cute-header" style="display:flex; justify-content:space-between; align-items:center; border-bottom:1.5px solid #e2e8f0; padding-bottom:1rem; margin-bottom:1.25rem;">
           <div style="display:flex; align-items:center; gap:0.65rem;">
