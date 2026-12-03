@@ -99,6 +99,8 @@
         align-items: center;
         justify-content: center;
         padding: 1rem;
+        overscroll-behavior: none;
+        touch-action: none;
       }
       #speaKieDialogOverlay.open {
         display: flex;
@@ -106,6 +108,11 @@
       .sk-dialog-card {
         width: 100%;
         max-width: 420px;
+        max-height: 85dvh;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        -webkit-overflow-scrolling: touch;
+        touch-action: pan-y;
         background: #ffffff;
         border: 1.5px solid #bfdbfe;
         border-radius: 22px;
@@ -114,11 +121,6 @@
         font-family: 'Nunito', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
         color: #1e293b;
         animation: skToastIn 0.24s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-      }
-      html.dark .sk-dialog-card {
-        background: #0f172a;
-        border-color: #1e40af;
-        color: #e0f2fe;
       }
       .sk-dialog-header {
         display: flex;
