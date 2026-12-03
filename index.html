@@ -8691,18 +8691,18 @@ let activeUtterance = null;
 
 function loadAvailableVoices() {
   if (!('speechSynthesis' in window)) return;
-  synthVoices = window.speechSynthesis.getVoices();
-  if (!synthVoices || synthVoices.length === 0) return;
+  synthVoices = window.speechSynthesis.getVoices() || [];
+  if (synthVoices.length === 0) return;
 
-  // Lựa chọn giọng đọc Natural Reader mô phỏng phong cách Roger (Laid-Back, Casual, Resonant):
-  // 1. Giọng nam trầm ấm tự nhiên: Daniel, Alex, Guy Natural, Christopher
-  // 2. Giọng Natural khác hoặc Google US English
-  selectedVoice = synthVoices.find(v => v.lang.startsWith('en') && (v.name.includes('Daniel') || v.name.includes('Alex') || v.name.toLowerCase().includes('guy natural') || v.name.toLowerCase().includes('christopher'))) ||
-                  synthVoices.find(v => v.lang.startsWith('en') && v.name.toLowerCase().includes('natural')) ||
-                  synthVoices.find(v => v.lang === 'en-US' && v.name.includes('Google')) ||
-                  synthVoices.find(v => v.lang.startsWith('en') && (v.name.includes('Ava') || v.name.includes('Samantha') || v.name.includes('Zoe'))) ||
-                  synthVoices.find(v => v.lang === 'en-US') ||
-                  synthVoices.find(v => v.lang.startsWith('en'));
+  // Ưu tiên chọn giọng tiếng Anh bản xứ chuẩn trên Google Chrome:
+  // 1. Google US English -> 2. Google UK English Female -> 3. Google en-US/en-GB -> 4. en-US / en-GB -> 5. en*
+  selectedVoice =
+    synthVoices.find(v => v.name === 'Google US English') ||
+    synthVoices.find(v => v.name === 'Google UK English Female') ||
+    synthVoices.find(v => v.name && v.name.includes('Google') && (v.lang === 'en-US' || v.lang === 'en-GB')) ||
+    synthVoices.find(v => v.lang === 'en-US') ||
+    synthVoices.find(v => v.lang === 'en-GB') ||
+    synthVoices.find(v => v.lang && v.lang.toLowerCase().startsWith('en'));
 }
 
 function initSpeechEngine() {
@@ -8712,6 +8712,14 @@ function initSpeechEngine() {
       window.speechSynthesis.onvoiceschanged = loadAvailableVoices;
     }
   }
+}
+
+function sanitizeSpeechText(rawText) {
+  return String(rawText || '')
+    .replace(/<[^>]*>/g, ' ')
+    .replace(/[_*`~[\]]/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
 
 /**
@@ -8772,7 +8780,7 @@ window.stopAllSpeaKieAudio = stopAllSpeaKieAudio;
 
 function speakText(text, options = {}, onEndCallback = null) {
   if (!text || typeof text !== 'string') return;
-  const cleanText = text.trim();
+  const cleanText = sanitizeSpeechText(text);
   if (!cleanText) return;
 
   // Nếu đang phát chính nội dung này và người dùng bấm lại nút Audio -> NGỪNG AUDIO ngay!
@@ -8805,80 +8813,34 @@ function speakText(text, options = {}, onEndCallback = null) {
     }
   };
 
-  // Kiểm tra nếu là từ đơn tiếng Anh (chỉ gồm chữ cái)
-  const isSingleWord = /^[a-zA-Z]+$/.test(cleanText);
-
-  if (isSingleWord) {
-    let fallbackTriggered = false;
-    const triggerFallback = () => {
-      if (fallbackTriggered || finished) return;
-      fallbackTriggered = true;
-      if (activeNaturalAudio) {
-        try {
-          activeNaturalAudio.pause();
-          activeNaturalAudio.currentTime = 0;
-        } catch (e) {}
-        activeNaturalAudio = null;
-      }
-      speakNativeSpeech(cleanText, options, finish);
-    };
-
-    // 1. Ưu tiên phát file MP3 người thật từ Google Oxford Dictionary CDN (tự nhiên 100%, rõ âm cuối)
-    const audioUrl = `https://ssl.gstatic.com/dictionary/static/sounds/oxford/${cleanText.toLowerCase()}--_us_1.mp3`;
-    const realAudio = new Audio();
-    activeNaturalAudio = realAudio;
-    realAudio.volume = 1.0;
-    if (options.rate) {
-      realAudio.playbackRate = options.rate;
-    }
-
-    realAudio.onended = () => {
-      if (!fallbackTriggered) {
-        finish();
-      }
-    };
-    realAudio.onerror = () => {
-      triggerFallback();
-    };
-
-    realAudio.src = audioUrl;
-    const playPromise = realAudio.play();
-    if (playPromise !== undefined) {
-      playPromise.catch(() => {
-        triggerFallback();
-      });
-    }
-    return;
-  }
-
-  // 2. Với cụm từ, câu, đoạn văn: Phát bằng Natural Speech Engine
+  // Dùng 100% Web Speech API (window.speechSynthesis) chạy đồng bộ ngay trong user gesture cho Word & Phrase
   speakNativeSpeech(cleanText, options, finish);
 }
 
+window._speakieUtterancePool = [];
+
 function speakNativeSpeech(text, options = {}, onEndCallback = null) {
-  if (!('speechSynthesis' in window)) {
-    if (onEndCallback) onEndCallback();
+  const spokenText = sanitizeSpeechText(text);
+  if (!spokenText || !('speechSynthesis' in window)) {
+    if (typeof onEndCallback === 'function') onEndCallback();
     return;
   }
 
   try {
     window.speechSynthesis.cancel();
-    if (window.speechSynthesis.paused) {
-      window.speechSynthesis.resume();
-    }
   } catch (e) {}
 
   if (!selectedVoice || synthVoices.length === 0) {
     loadAvailableVoices();
   }
 
-  const u = new SpeechSynthesisUtterance(text);
+  const u = new SpeechSynthesisUtterance(spokenText);
   if (selectedVoice) {
     u.voice = selectedVoice;
   }
   u.lang = 'en-US';
-  u.rate = options.rate || 0.85;
-  u.pitch = options.pitch || 0.90;
+  u.rate = (typeof options.rate === 'number' && options.rate > 0) ? options.rate : 0.9;
+  u.pitch = (typeof options.pitch === 'number' && options.pitch > 0) ? options.pitch : 1.0;
   u.volume = 1.0;
 
   let finished = false;
@@ -8886,6 +8848,7 @@ function speakNativeSpeech(text, options = {}, onEndCallback = null) {
     if (finished) return;
     finished = true;
     activeUtterance = null;
+    window._speakieUtterancePool = window._speakieUtterancePool.filter(item => item !== u);
     if (typeof onEndCallback === 'function') {
       onEndCallback();
     }
@@ -8893,28 +8856,37 @@ function speakNativeSpeech(text, options = {}, onEndCallback = null) {
 
   u.onend = finish;
   u.onerror = (e) => {
-    console.warn("Natural Speech Engine error:", e);
-    // Nếu voice được gán bị lỗi trên OS, thử phát 1 lần nữa bằng voice mặc định
+    console.warn("Web Speech API error:", e);
     if (u.voice && !finished) {
       try {
-        const fallback = new SpeechSynthesisUtterance(text);
+        window.speechSynthesis.cancel();
+        const fallback = new SpeechSynthesisUtterance(spokenText);
         fallback.lang = 'en-US';
-        fallback.rate = options.rate || 0.88;
+        fallback.rate = 0.9;
+        fallback.pitch = 1.0;
         fallback.volume = 1.0;
         fallback.onend = finish;
         fallback.onerror = finish;
+        activeUtterance = fallback;
+        window._speakieCurrentUtterance = fallback;
+        window._speakieUtterancePool.push(fallback);
         window.speechSynthesis.speak(fallback);
+        window.speechSynthesis.resume();
         return;
       } catch (err) {}
     }
     finish();
   };
 
+  // Lưu tham chiếu toàn cục để Chrome không dọn rác SpeechSynthesisUtterance giữa chừng
   activeUtterance = u;
   window._speakieCurrentUtterance = u;
+  window._speakieUtterancePool.push(u);
 
   try {
     window.speechSynthesis.speak(u);
+    // Fix lỗi Google Chrome tự tạm dừng SpeechSynthesis
+    window.speechSynthesis.resume();
   } catch (err) {
     console.error("Error in speakNativeSpeech:", err);
     finish();
@@ -9258,7 +9230,7 @@ function playWordWithHighlight() {
   if (targetSpan) targetSpan.classList.add('sparkle-active');
   if (bubble) bubble.classList.add('show');
 
-  speakText(wordObj.word, { rate: 0.85, pitch: 1.05 }, () => {
+  speakText(wordObj.word, { rate: 0.9, pitch: 1.0 }, () => {
     setTimeout(() => {
       if (targetSpan) targetSpan.classList.remove('sparkle-active');
       if (bubble) bubble.classList.remove('show');
@@ -9368,7 +9340,7 @@ function playPhraseWithHighlight() {
   const targets = document.querySelectorAll('#bigPhraseDisplay .interactive-word.is-target');
   targets.forEach(t => t.classList.add('sparkle-active'));
 
-  speakText(pObj.phrase, { rate: 0.85, pitch: 1.05 }, () => {
+  speakText(pObj.phrase, { rate: 0.9, pitch: 1.0 }, () => {
     setTimeout(() => {
       targets.forEach(t => t.classList.remove('sparkle-active'));
     }, 900);
