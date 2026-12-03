@@ -52,36 +52,6 @@
       --radius-full: 9999px;
     }
 
-    html.dark {
-      --bg-page: #0b1528;
-      --bg-ocean-top: #081120;
-      --bg-ocean-bottom: #0f1f3d;
-      
-      --card-bg: #13233f;
-      --card-bg-subtle: #0d1a30;
-      --card-border: #1e3860;
-      --card-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.5);
-      --card-shadow-hover: 0 16px 30px -5px rgba(56, 189, 248, 0.2);
-      
-      --text-main: #e0f2fe;
-      --text-body: #bae6fd;
-      --text-muted: #7dd3fc;
-      
-      --brand-blue: #38bdf8;
-      --brand-blue-soft: #60a5fa;
-      --brand-blue-light: #1e293b;
-      --brand-accent: #fbbf24;
-      
-      --success: #34d399;
-      --success-light: #064e3b;
-      --danger: #f87171;
-      --danger-light: #7f1d1d;
-
-      --voiced-color: #c084fc;
-      --voiced-bg: #3b0764;
-      --voiceless-color: #38bdf8;
-      --voiceless-bg: #075985;
-    }
 
     * {
       box-sizing: border-box;
@@ -170,10 +140,6 @@
       line-height: 1.05;
       text-shadow: 0 2px 4px rgba(37, 99, 235, 0.12);
     }
-    html.dark .brand-title {
-      color: #60a5fa;
-      text-shadow: 0 0 15px rgba(96, 165, 250, 0.4);
-    }
 
     .brand-slogan {
       font-size: 0.95rem;
@@ -183,9 +149,6 @@
       display: flex;
       align-items: center;
       gap: 0.3rem;
-    }
-    html.dark .brand-slogan {
-      color: #93c5fd;
     }
 
     .brand-mascot-img {
@@ -237,18 +200,11 @@
       transition: all 0.2s ease;
       flex-shrink: 0;
     }
-    html.dark .nav-action-icon-circle {
-      color: #38bdf8;
-      border-color: #2563eb;
-    }
 
     .nav-action-btn:hover .nav-action-icon-circle {
       background: #e0f2fe;
       border-color: #38bdf8;
       box-shadow: 0 6px 14px rgba(56, 189, 248, 0.25);
-    }
-    html.dark .nav-action-btn:hover .nav-action-icon-circle {
-      background: #1e3a8a;
     }
 
     .nav-action-label {
@@ -288,11 +244,6 @@
       box-sizing: border-box;
       width: 100%;
     }
-    html.dark .hero-banner-ocean {
-      background: linear-gradient(135deg, #0f274a 0%, #173868 45%, #0d2242 100%);
-      border-color: #2563eb;
-      box-shadow: 0 16px 36px -8px rgba(0, 0, 0, 0.6);
-    }
 
     /* Ocean Background Elements: Sand mound, seaweeds, bubbles */
     .ocean-decorations {
@@ -313,10 +264,6 @@
       border-radius: 50% 50% 0 0;
       opacity: 0.85;
       filter: blur(0.5px);
-    }
-    html.dark .sand-mound {
-      background: linear-gradient(180deg, #854d0e 0%, #713f12 100%);
-      opacity: 0.45;
     }
 
     .starfish-decor {
@@ -375,9 +322,6 @@
       line-height: 1.15;
       margin-bottom: 0.35rem;
     }
-    html.dark .hero-title {
-      color: #e0f2fe;
-    }
 
     .hero-subtitle {
       font-size: 1.05rem;
@@ -385,9 +329,6 @@
       color: #2563eb;
       margin-bottom: 0.85rem;
       margin-left: 2.75rem;
-    }
-    html.dark .hero-subtitle {
-      color: #93c5fd;
     }
 
     .hero-cta-btn {
@@ -410,10 +351,6 @@
       transform: translateY(-3px) scale(1.03);
       box-shadow: 0 12px 26px rgba(37, 99, 235, 0.28);
       color: #1e40af;
-    }
-    html.dark .hero-cta-btn {
-      background: #ffffff;
-      color: #1e3a8a;
     }
 
     .hero-mascot-scene {
@@ -495,10 +432,6 @@
       color: #1d4ed8;
       box-shadow: 0 4px 12px rgba(56, 189, 248, 0.2);
     }
-    html.dark .sidebar-item-btn.active {
-      background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 100%);
-      color: #ffffff;
-    }
 
     .sidebar-icon-wrap {
       width: 32px;
@@ -515,12 +448,6 @@
     }
     .sidebar-item-btn:not(.active) .sidebar-icon-wrap {
       color: #2563eb;
-    }
-    html.dark .sidebar-item-btn:not(.active) .sidebar-icon-wrap {
-      color: #60a5fa;
-    }
-    html.dark .sidebar-item-btn:not(.active) .sidebar-icon-wrap {
-      color: #60a5fa;
     }
 
     /* ==========================================================
@@ -605,14 +532,6 @@
       transform: translateY(-2px);
       box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
     }
-    html.dark .peer-check-top {
-      background: rgba(22, 101, 52, 0.22) !important;
-      border-color: #166534 !important;
-    }
-    html.dark .peer-check-bottom {
-      background: rgba(30, 64, 175, 0.22) !important;
-      border-color: #1e40af !important;
-    }
 
     /* Card 2: Study Streak */
     .streak-body-row {
@@ -628,9 +547,6 @@
       color: #1d4ed8;
       line-height: 1;
       letter-spacing: -0.03em;
-    }
-    html.dark .streak-number-huge {
-      color: #60a5fa;
     }
 
     .streak-drop-badge {
@@ -670,9 +586,6 @@
       color: #2563eb !important;
       font-weight: 900 !important;
     }
-    html.dark .day-label.today {
-      color: #60a5fa !important;
-    }
 
     .day-bubble-bead {
       width: 14px;
@@ -682,10 +595,6 @@
       border: 1.5px solid #cbd5e1;
       box-shadow: inset 0 1px 2px rgba(255, 255, 255, 0.8);
       transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
-    }
-    html.dark .day-bubble-bead {
-      background: #1e293b;
-      border-color: #334155;
     }
     .day-bubble-bead.active {
       background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
@@ -706,9 +615,6 @@
       color: #2563eb;
       margin-bottom: 0.5rem;
       display: inline-block;
-    }
-    html.dark .join-together-tag {
-      color: #60a5fa;
     }
 
     /* Facebook-style Search Bar & Dropdown */
@@ -732,15 +638,6 @@
       background: #ffffff;
       border-color: #2563eb;
       box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
-    }
-    html.dark .fb-search-input-pill {
-      background: #1e293b;
-      border-color: #334155;
-    }
-    html.dark .fb-search-input-pill:focus-within {
-      background: #0f172a;
-      border-color: #3b82f6;
-      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.25);
     }
 
     .fb-search-icon-svg {
@@ -800,11 +697,6 @@
       overflow: hidden;
       animation: fbDropdownSlideDown 0.18s ease-out;
     }
-    html.dark .fb-search-dropdown-menu {
-      background: #0f172a;
-      border-color: #334155;
-      box-shadow: 0 16px 36px rgba(0, 0, 0, 0.6);
-    }
 
     @keyframes fbDropdownSlideDown {
       from { opacity: 0; transform: translateY(-6px) scale(0.98); }
@@ -821,11 +713,6 @@
       font-size: 0.75rem;
       font-weight: 800;
       color: #475569;
-    }
-    html.dark .fb-dropdown-top-bar {
-      background: #1e293b;
-      border-color: #334155;
-      color: #94a3b8;
     }
 
     .fb-dropdown-results-container {
@@ -844,9 +731,6 @@
     }
     .fb-user-item-row:hover {
       background: #f1f5f9;
-    }
-    html.dark .fb-user-item-row:hover {
-      background: #1e293b;
     }
 
     .fb-user-left-info {
@@ -880,9 +764,6 @@
       font-size: 0.725rem;
       font-weight: 700;
       color: #2563eb;
-    }
-    html.dark .fb-user-nickname-tag {
-      color: #60a5fa;
     }
 
     .fb-btn-add-friend {
@@ -943,11 +824,6 @@
     .fb-dropdown-bottom-link:hover {
       background: #dbeafe;
     }
-    html.dark .fb-dropdown-bottom-link {
-      background: #1e293b;
-      border-color: #334155;
-      color: #93c5fd;
-    }
 
     .fb-quick-tags-container {
       display: flex;
@@ -973,11 +849,6 @@
       background: #dbeafe;
       border-color: #93c5fd;
       transform: translateY(-1px);
-    }
-    html.dark .fb-quick-tag-chip {
-      background: #1e293b;
-      border-color: #334155;
-      color: #60a5fa;
     }
 
     .mini-speaKie-peeking {
@@ -1361,11 +1232,6 @@
       border-radius: var(--radius-xl);
       color: #1d4ed8;
       box-shadow: 0 4px 12px rgba(56, 189, 248, 0.2);
-    }
-    html.dark .ipa-bubble-big {
-      background: #1e3a8a;
-      border-color: #38bdf8;
-      color: #ffffff;
     }
 
     .btn-action-primary {
@@ -1870,9 +1736,6 @@
       flex-wrap: wrap;
       gap: 1.25rem;
     }
-    html.dark .notebook-hero-card {
-      background: linear-gradient(135deg, #13233f 0%, #0f1f3d 100%);
-    }
 
     .notebook-hero-info h2 {
       font-size: 1.5rem;
@@ -1933,10 +1796,6 @@
       position: relative;
       overflow: hidden;
     }
-    html.dark .smart-rec-card {
-      background: #13233f;
-      border-color: #0369a1;
-    }
     .smart-rec-card::before {
       content: '';
       position: absolute;
@@ -1974,10 +1833,6 @@
       letter-spacing: 0.04em;
       margin-bottom: 0.35rem;
     }
-    html.dark .smart-rec-badge {
-      background: #0c4a6e;
-      color: #38bdf8;
-    }
 
     .smart-rec-text {
       font-size: 0.95rem;
@@ -2012,11 +1867,6 @@
     .btn-weak-sound-pill:hover {
       background: #dcfce7;
       transform: translateY(-1px);
-    }
-    html.dark .btn-weak-sound-pill {
-      background: #052e16;
-      border-color: #166534;
-      color: #4ade80;
     }
 
     /* Stats 3 columns */
@@ -2175,21 +2025,6 @@
       color: #b45309;
       border: 1px solid #fde68a;
     }
-    html.dark .source-badge.self {
-      background: #172554;
-      color: #93c5fd;
-      border-color: #1e40af;
-    }
-    html.dark .source-badge.pair {
-      background: #042f2e;
-      color: #5eead4;
-      border-color: #115e59;
-    }
-    html.dark .source-badge.teacher {
-      background: #451a03;
-      color: #fcd34d;
-      border-color: #78350f;
-    }
 
     .status-badge {
       font-size: 0.725rem;
@@ -2261,10 +2096,6 @@
       border-radius: var(--radius-md);
       padding: 0.5rem 0.75rem;
       font-weight: 600;
-    }
-    html.dark .nb-tip-box {
-      background: #082f49;
-      color: #7dd3fc;
     }
 
     .nb-card-actions {
@@ -2343,16 +2174,6 @@
       background: #fefce8 !important;
       color: #854d0e !important;
     }
-    html.dark .btn-quick-bookmark {
-      background: #1e293b;
-      border-color: #334155;
-      color: #60a5fa;
-    }
-    html.dark .btn-quick-bookmark.bookmarked {
-      background: #422006 !important;
-      border-color: #a16207 !important;
-      color: #fef08a !important;
-    }
 
     /* Toast Notification */
     .cute-toast {
@@ -2379,11 +2200,6 @@
     .cute-toast.show {
       transform: translateY(0);
       opacity: 1;
-    }
-    html.dark .cute-toast {
-      background: #0f172a;
-      color: #f8fafc;
-      border-color: #0284c7;
     }
 
     /* Form in modal */
@@ -3029,6 +2845,7 @@
       color: #1d4ed8 !important;
       transform: translateY(-2px);
       box-shadow: 0 4px 10px rgba(37, 99, 235, 0.18);
+      z-index: 9999;
     }
     .interactive-word.is-target {
       color: #1d4ed8;
@@ -3039,7 +2856,7 @@
       opacity: 1 !important;
       visibility: visible !important;
       transform: translateX(-50%) translateY(0) scale(1) !important;
-      pointer-events: auto !important;
+      pointer-events: none !important;
     }
     .word-popover-bubble {
       position: absolute;
@@ -3599,16 +3416,6 @@
           <span class="nav-action-label">Learning<br>History</span>
         </button>
 
-        <!-- Night Mode Button -->
-        <button class="nav-action-btn" onclick="toggleNightMode()">
-          <div class="nav-action-icon-circle">
-            <!-- Moon Icon -->
-            <svg id="nightModeIcon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
-            </svg>
-          </div>
-          <span class="nav-action-label">Night Mode</span>
-        </button>
 
         <!-- Logout Button -->
         <button class="nav-action-btn" onclick="confirmSignOut()" title="Log out of SpeaKie" style="color:#ef4444;">
@@ -4490,23 +4297,13 @@
                 <span id="phraseCardCounter">Phrase 1 / 8</span>
               </div>
 
-              <div class="stage-word-center hover-bubble-trigger" id="phraseStageWrap" style="position:relative;">
-                <!-- Cute Popover Bubble on Hover -->
-                <div class="speaKie-bubble-popover" id="phraseInfoBubble">
-                  <div class="bubble-header-row">
-                    <span class="cefr-badge cefr-b1" id="phraseCefrBadge">B1</span>
-                    <span class="bubble-ipa-badge ipa" id="phraseBubbleIpa">/ʃɔːrt raɪdz/</span>
-                  </div>
-                  <div class="bubble-meaning-text" id="phraseBubbleMeaning">short trips by road</div>
-                  <div class="bubble-tip-text" id="phraseBubbleTip">Vibrate ending /z/ in rides</div>
+              <div class="stage-word-center" id="phraseStageWrap" style="position:relative; overflow:visible;">
+                <!-- Phrase Display: Word-level hover tooltips & synced ending sound pill/underline -->
+                <div class="display-word-huge" id="bigPhraseDisplay" style="overflow:visible; font-size:2.35rem; line-height:1.75;" onclick="playPhraseWithHighlight()" title="Click to hear full phrase, or hover each word for CEFR, IPA & Vietnamese meaning">
+                  <span id="phraseLead"></span><span class="final-sound-spark" id="finalSoundPhraseTarget"></span>
                 </div>
 
-                <!-- Phrase Display: Only English phrase is visible by default -->
-                <div class="display-word-huge" id="bigPhraseDisplay" onclick="playPhraseWithHighlight()" title="Hover to view IPA & Meaning">
-                  <span id="phraseLead">short</span><span class="final-sound-spark" id="finalSoundPhraseTarget"> rides</span>
-                </div>
-
-                <div class="word-hover-hint">💡 Hover to view IPA, Meaning & CEFR Level</div>
+                <div class="word-hover-hint">💡 Hover over individual words to view CEFR Level, IPA &amp; Vietnamese meaning</div>
               </div>
 
               <!-- Media Toolbar (Identical to Words) -->
@@ -5412,8 +5209,9 @@
   </div>
 
   <!-- TRAVEL & TOURISM UNIFIED 8 SOUNDS CURRICULUM & PRACTICE LAB CONTROLLER -->
-<script src="travel-curriculum-data.js?v=20261201_health"></script>
-<script src="practice-lab.js"></script>
+  <script src="word-dict-vi.js?v=20261203_v1"></script>
+  <script src="travel-curriculum-data.js?v=20261203_sync"></script>
+  <script src="practice-lab.js?v=20261203_tooltip"></script>
   <script src="ocean-pool.js?v=20261202_streakpets"></script>
   <script src="review-engine.js?v=20261201_rev5topics"></script>
 
@@ -8755,6 +8553,44 @@ function matchWordEndingForSound(token, targetSound) {
 }
 window.matchWordEndingForSound = matchWordEndingForSound;
 
+function lookupWordInfo(rawWord, fallbackObj = null) {
+  const clean = String(rawWord || '').toLowerCase().replace(/^[^a-z0-9']+|[^a-z0-9']+$/g, '');
+  const viDict = (typeof window !== 'undefined' && window.SPEAKIE_WORD_DICT_VI) ? window.SPEAKIE_WORD_DICT_VI : null;
+
+  let entry = viDict ? viDict[clean] : null;
+  if (!entry && viDict && clean.length > 3) {
+    // Smart morphological fallback so inflected forms still resolve cleanly to Vietnamese
+    const candidates = [];
+    if (clean.endsWith("'s")) candidates.push(clean.slice(0, -2));
+    if (clean.endsWith("ies")) candidates.push(clean.slice(0, -3) + "y");
+    if (clean.endsWith("es")) candidates.push(clean.slice(0, -2), clean.slice(0, -1));
+    if (clean.endsWith("s")) candidates.push(clean.slice(0, -1));
+    if (clean.endsWith("ied")) candidates.push(clean.slice(0, -3) + "y");
+    if (clean.endsWith("ed")) candidates.push(clean.slice(0, -2), clean.slice(0, -1));
+    if (clean.endsWith("ing")) candidates.push(clean.slice(0, -3), clean.slice(0, -3) + "e");
+    for (const c of candidates) {
+      if (viDict[c]) { entry = viDict[c]; break; }
+    }
+  }
+
+  if (entry) {
+    return {
+      cefr: entry.cefr || fallbackObj?.cefr || 'B1',
+      ipa: entry.ipa || fallbackObj?.ipa || `/${clean}/`,
+      meaning: entry.meaning || clean
+    };
+  }
+
+  const legacy = (typeof VOCAB_DICT !== 'undefined' && VOCAB_DICT[clean]) ? VOCAB_DICT[clean] : null;
+  const legacyMeaning = legacy && legacy.meaning && !/english travel vocabulary/i.test(legacy.meaning) ? legacy.meaning : null;
+  return {
+    cefr: fallbackObj?.cefr || legacy?.cefr || 'B1',
+    ipa: fallbackObj?.ipa || legacy?.ipa || `/${clean}/`,
+    meaning: legacyMeaning || (fallbackObj?.meaning && !/^(Daily Routine|Health|Environment|Technology|Music & Sound|Transportation)$/i.test(fallbackObj.meaning) ? fallbackObj.meaning : clean)
+  };
+}
+window.lookupWordInfo = lookupWordInfo;
+
 function renderInteractiveText(text, targetSound = currentSoundKey) {
   if (!text) return '';
   // Match words (letters, apostrophes) or punctuation/whitespace
@@ -8765,22 +8601,16 @@ function renderInteractiveText(text, targetSound = currentSoundKey) {
       return token;
     }
 
-    const clean = token.toLowerCase();
-    const info = VOCAB_DICT[clean] || {
-      ipa: `/${clean}/`,
-      meaning: clean,
-      cefr: 'B1'
-    };
-
-    const cefr = info.cefr || 'B1';
+    const info = lookupWordInfo(token);
+    const cefr = (info.cefr || 'B1').toUpperCase();
     const matchInfo = matchWordEndingForSound(token, targetSound);
     const isTarget = Boolean(matchInfo);
-    const tipHtml = info.tip ? `<div class="bubble-pop-tip">💡 ${info.tip}</div>` : '';
     const displayWordHtml = matchInfo
       ? `${matchInfo.lead}<u style="text-decoration:underline; text-underline-offset:3px; text-decoration-thickness:2.5px; font-weight:900; color:#2563eb;"><b>${matchInfo.ending}</b></u>`
       : token;
+    const escapedToken = token.replace(/\\/g, '\\\\').replace(/'/g, "\\'");
 
-    return `<span class="interactive-word ${isTarget ? 'is-target' : ''}" onclick="event.stopPropagation(); speakText('${token.replace(/'/g, "\'")}', {rate: 0.85})" title="Click to listen: ${token}">` +
+    return `<span class="interactive-word ${isTarget ? 'is-target' : ''}" onclick="event.stopPropagation(); speakText('${escapedToken}', {rate: 0.85})" title="Click to listen: ${token}">` +
       `<span class="word-text">${displayWordHtml}</span>` +
       `<div class="word-popover-bubble">` +
         `<div class="bubble-pop-header">` +
@@ -8788,11 +8618,11 @@ function renderInteractiveText(text, targetSound = currentSoundKey) {
           `<span class="bubble-pop-ipa ipa">${info.ipa}</span>` +
         `</div>` +
         `<div class="bubble-pop-meaning">${info.meaning}</div>` +
-        tipHtml +
       `</div>` +
     `</span>`;
   }).join('');
 }
+window.renderInteractiveText = renderInteractiveText;
 
 // State Variables
 let activeSection = 'words';
@@ -8808,7 +8638,6 @@ let activeReviewSubTab = 'quiz';
 let quizMode = 'minimal';
 let currentQuizIndex = 0;
 let quizScore = 0;
-let isNightMode = false;
 
 // Recording State
 let mediaRecorder = null;
@@ -9365,16 +9194,17 @@ function renderCurrentWordCard() {
   if (stemElem) stemElem.textContent = wordObj.lead || wordObj.base;
   if (targetElem) targetElem.textContent = wordObj.target;
 
-  // Popover Bubble Info
+  // Popover Bubble Info (Word-level CEFR + IPA + Vietnamese meaning)
+  const dictInfo = (typeof lookupWordInfo === 'function') ? lookupWordInfo(wordObj.word, wordObj) : wordObj;
   const bubbleIpa = document.getElementById('bubbleIpa');
   const bubbleMeaning = document.getElementById('bubbleMeaning');
   const bubbleTip = document.getElementById('bubbleTip');
   const cefrBadge = document.getElementById('wordCefrBadge');
-  if (bubbleIpa) bubbleIpa.textContent = wordObj.ipa;
-  if (bubbleMeaning) bubbleMeaning.textContent = wordObj.meaning;
-  if (bubbleTip) bubbleTip.textContent = wordObj.tip || `Vibrate ending /${wordObj.sound}/`;
+  if (bubbleIpa) bubbleIpa.textContent = dictInfo.ipa || wordObj.ipa;
+  if (bubbleMeaning) bubbleMeaning.textContent = dictInfo.meaning || wordObj.meaning;
+  if (bubbleTip) bubbleTip.style.display = 'none';
   if (cefrBadge) {
-    const cefr = wordObj.cefr || 'B1';
+    const cefr = (dictInfo.cefr || wordObj.cefr || 'B1').toUpperCase();
     cefrBadge.textContent = cefr;
     cefrBadge.className = `cefr-badge cefr-${cefr.toLowerCase()}`;
   }
@@ -9471,23 +9301,10 @@ function renderCurrentPhraseCard() {
   const counter = document.getElementById('phraseCardCounter');
   if (counter) counter.textContent = `Phrase ${currentPhraseIndex + 1} / ${soundData.phrases.length}`;
 
-  const leadSpan = document.getElementById('phraseLead');
-  const targetSpan = document.getElementById('finalSoundPhraseTarget');
-  if (leadSpan) leadSpan.textContent = pObj.lead;
-  if (targetSpan) targetSpan.textContent = pObj.target;
-
-  // Popover Bubble Info
-  const bIpa = document.getElementById('phraseBubbleIpa');
-  const bMean = document.getElementById('phraseBubbleMeaning');
-  const bTip = document.getElementById('phraseBubbleTip');
-  const cefrBadge = document.getElementById('phraseCefrBadge');
-  if (bIpa) bIpa.textContent = pObj.ipa;
-  if (bMean) bMean.textContent = pObj.meaning;
-  if (bTip) bTip.textContent = pObj.tip || `Link smoothly and vibrate ending /${pObj.sound}/`;
-  if (cefrBadge) {
-    const cefr = pObj.cefr || 'B1';
-    cefrBadge.textContent = cefr;
-    cefrBadge.className = `cefr-badge cefr-${cefr.toLowerCase()}`;
+  // Render phrase with identical ending-sound pill/underline & per-word Vietnamese hover tooltips as Sentences/Paragraphs
+  const phraseDisplay = document.getElementById('bigPhraseDisplay');
+  if (phraseDisplay) {
+    phraseDisplay.innerHTML = renderInteractiveText(pObj.phrase, currentSoundKey);
   }
 
   resetAudioButtons('phrase');
@@ -9500,17 +9317,13 @@ function playPhraseWithHighlight() {
   const soundData = SOUNDS_DATA[currentSoundKey];
   if (!soundData || !soundData.phrases) return;
   const pObj = soundData.phrases[currentPhraseIndex];
-  const targetSpan = document.getElementById('finalSoundPhraseTarget');
-  const bubble = document.getElementById('phraseInfoBubble');
-
-  if (targetSpan) targetSpan.classList.add('sparkle-active');
-  if (bubble) bubble.classList.add('show');
+  const targets = document.querySelectorAll('#bigPhraseDisplay .interactive-word.is-target');
+  targets.forEach(t => t.classList.add('sparkle-active'));
 
   speakText(pObj.phrase, { rate: 0.85, pitch: 1.05 }, () => {
     setTimeout(() => {
-      if (targetSpan) targetSpan.classList.remove('sparkle-active');
-      if (bubble) bubble.classList.remove('show');
-    }, 1200);
+      targets.forEach(t => t.classList.remove('sparkle-active'));
+    }, 900);
   });
 }
 
@@ -10519,25 +10332,8 @@ function resetAudioButtons(type) {
     }
 
     // --------------------------------------------------------
-    // NIGHT MODE & MODALS
+    // MODALS
     // --------------------------------------------------------
-    function toggleNightMode() {
-      enableNightMode(!isNightMode);
-    }
-
-    function enableNightMode(night) {
-      isNightMode = night;
-      const html = document.documentElement;
-      if (night) {
-        html.classList.add('dark');
-        html.classList.remove('light');
-        localStorage.setItem('speakie_theme', 'dark');
-      } else {
-        html.classList.remove('dark');
-        html.classList.add('light');
-        localStorage.setItem('speakie_theme', 'light');
-      }
-    }
 
     function openModal(id) {
       const m = document.getElementById(id);
@@ -13370,39 +13166,39 @@ function renderReviewPriorityBanner() {
       bg: 'linear-gradient(135deg, #fef9c3, #fde047)', border: '#eab308', ring: 'rgba(234,179,8,0.18)'
     },
     {
-      id: 'champion', threshold: 320, icon: '💎',
+      id: 'champion', threshold: 203, icon: '💎',
       iconHtml: renderColoredDiamondSvg('#0284c7', '#38bdf8', '#bae6fd'),
-      name: 'Fluency Champion', desc: 'Guided peers across 320 speech recordings',
+      name: 'Fluency Champion', desc: 'Guided peers across 203 speech recordings',
       bg: 'linear-gradient(135deg, #e0f2fe, #bae6fd)', border: '#0ea5e9', ring: 'rgba(14,165,233,0.18)'
     },
     {
-      id: 'emerald_diamond', threshold: 540, icon: '💚',
+      id: 'emerald_diamond', threshold: 306, icon: '💚',
       iconHtml: renderColoredDiamondSvg('#059669', '#34d399', '#a7f3d0'),
-      name: 'Emerald Virtuoso', desc: 'Evaluated 540 recordings with crisp clarity',
+      name: 'Emerald Virtuoso', desc: 'Evaluated 306 recordings with crisp clarity',
       bg: 'linear-gradient(135deg, #d1fae5, #a7f3d0)', border: '#10b981', ring: 'rgba(16,185,129,0.18)'
     },
     {
-      id: 'ruby_diamond', threshold: 760, icon: '❤️',
+      id: 'ruby_diamond', threshold: 410, icon: '❤️',
       iconHtml: renderColoredDiamondSvg('#be123c', '#fb7185', '#fecdd3'),
-      name: 'Ruby Grandmaster', desc: '760 peer reviews — elite phonetic ear',
+      name: 'Ruby Grandmaster', desc: '410 peer reviews — elite phonetic ear',
       bg: 'linear-gradient(135deg, #ffe4e6, #fecdd3)', border: '#e11d48', ring: 'rgba(225,29,72,0.18)'
     },
     {
-      id: 'legend', threshold: 980, icon: '👑',
+      id: 'legend', threshold: 513, icon: '👑',
       iconHtml: renderColoredCrownSvg('#fbbf24', '#d97706', '#fef08a'),
-      name: 'Feedback Legend', desc: '980 peer reviews — pronunciation master',
+      name: 'Feedback Legend', desc: '513 peer reviews — pronunciation master',
       bg: 'linear-gradient(135deg, #fef3c7, #fde68a)', border: '#f59e0b', ring: 'rgba(245,158,11,0.2)'
     },
     {
-      id: 'royal_crown', threshold: 1210, icon: '👑',
+      id: 'royal_crown', threshold: 616, icon: '👑',
       iconHtml: renderColoredCrownSvg('#8b5cf6', '#6d28d9', '#f472b6'),
-      name: 'Amethyst Sovereign', desc: '1,210 peer reviews — royal community leader',
+      name: 'Amethyst Sovereign', desc: '616 peer reviews — royal community leader',
       bg: 'linear-gradient(135deg, #ede9fe, #ddd6fe)', border: '#7c3aed', ring: 'rgba(124,58,237,0.2)'
     },
     {
-      id: 'imperial_crown', threshold: 1440, icon: '👑',
+      id: 'imperial_crown', threshold: 720, icon: '👑',
       iconHtml: renderColoredCrownSvg('#06b6d4', '#0e7490', '#fde047'),
-      name: 'Imperial Monarch', desc: '1,440+ peer reviews — ultimate SpeaKie master',
+      name: 'Imperial Monarch', desc: '720 peer reviews — ultimate SpeaKie master',
       bg: 'linear-gradient(135deg, #cffafe, #a5f3fc)', border: '#0891b2', ring: 'rgba(8,145,178,0.22)'
     }
   ];
