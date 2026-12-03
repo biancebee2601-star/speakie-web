@@ -86,9 +86,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " chores",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Daily Routine",
+            "meaning": "làm việc nhà",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "làm việc nhà"
           },
           {
             "phrase": "fold clean clothes",
@@ -96,9 +97,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " clothes",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Daily Routine",
+            "meaning": "gấp quần áo sạch",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "gấp quần áo sạch"
           },
           {
             "phrase": "get some exercise",
@@ -106,9 +108,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " exercise",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Daily Routine",
+            "meaning": "tập thể dục",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "tập thể dục"
           },
           {
             "phrase": "organize my drawers",
@@ -116,9 +119,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " drawers",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Daily Routine",
+            "meaning": "sắp xếp ngăn kéo",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "sắp xếp ngăn kéo"
           },
           {
             "phrase": "sweep the stairs",
@@ -126,9 +130,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " stairs",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Daily Routine",
+            "meaning": "quét cầu thang",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "quét cầu thang"
           }
         ],
         "sentences": [
@@ -281,9 +286,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " breakfast",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Daily Routine",
+            "meaning": "ăn sáng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "ăn sáng"
           },
           {
             "phrase": "wash my face",
@@ -291,9 +297,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " face",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Daily Routine",
+            "meaning": "rửa mặt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "rửa mặt"
           },
           {
             "phrase": "put on a dress",
@@ -301,9 +308,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " dress",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Daily Routine",
+            "meaning": "mặc váy",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "mặc váy"
           },
           {
             "phrase": "catch the bus",
@@ -311,9 +319,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " bus",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Daily Routine",
+            "meaning": "bắt xe buýt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "bắt xe buýt"
           },
           {
             "phrase": "arrive at the office",
@@ -321,9 +330,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " office",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Daily Routine",
+            "meaning": "đến văn phòng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "đến văn phòng"
           }
         ],
         "sentences": [
@@ -476,9 +486,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " meal",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Daily Routine",
+            "meaning": "ăn bữa nhẹ",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "ăn bữa nhẹ"
           },
           {
             "phrase": "stay up late",
@@ -486,9 +497,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " late",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Daily Routine",
+            "meaning": "thức khuya",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "thức khuya"
           },
           {
             "phrase": "turn off the light",
@@ -496,9 +508,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " light",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Daily Routine",
+            "meaning": "tắt đèn",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "tắt đèn"
           },
           {
             "phrase": "put on a jacket",
@@ -506,9 +519,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " jacket",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Daily Routine",
+            "meaning": "mặc áo khoác",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "mặc áo khoác"
           },
           {
             "phrase": "work the night shift",
@@ -516,9 +530,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " shift",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Daily Routine",
+            "meaning": "làm ca đêm",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "làm ca đêm"
           }
         ],
         "sentences": [
@@ -671,9 +686,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " house",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Daily Routine",
+            "meaning": "ra khỏi nhà",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "ra khỏi nhà"
           },
           {
             "phrase": "drive to work",
@@ -681,9 +697,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " work",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Daily Routine",
+            "meaning": "lái xe đi làm",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "lái xe đi làm"
           },
           {
             "phrase": "shave my beard",
@@ -691,9 +708,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " beard",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Daily Routine",
+            "meaning": "cạo râu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "cạo râu"
           },
           {
             "phrase": "live alone",
@@ -701,9 +719,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " alone",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Daily Routine",
+            "meaning": "sống một mình",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "sống một mình"
           },
           {
             "phrase": "clean the stove",
@@ -711,9 +730,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " stove",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Daily Routine",
+            "meaning": "lau bếp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "lau bếp"
           }
         ],
         "sentences": [
@@ -866,9 +886,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " early",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Daily Routine",
+            "meaning": "dậy sớm",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "dậy sớm"
           },
           {
             "phrase": "cook dinner",
@@ -876,9 +897,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " dinner",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Daily Routine",
+            "meaning": "nấu bữa tối",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "nấu bữa tối"
           },
           {
             "phrase": "go to work",
@@ -886,9 +908,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " work",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Daily Routine",
+            "meaning": "đi làm",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "đi làm"
           },
           {
             "phrase": "walk the dog",
@@ -896,9 +919,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " dog",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Daily Routine",
+            "meaning": "dắt chó đi dạo",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "dắt chó đi dạo"
           },
           {
             "phrase": "read a book",
@@ -906,9 +930,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " book",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Daily Routine",
+            "meaning": "đọc sách",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "đọc sách"
           }
         ],
         "sentences": [
@@ -1061,9 +1086,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " clothes",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Daily Routine",
+            "meaning": "thay quần áo",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "thay quần áo"
           },
           {
             "phrase": "open the fridge",
@@ -1071,9 +1097,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " fridge",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Daily Routine",
+            "meaning": "mở tủ lạnh",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "mở tủ lạnh"
           },
           {
             "phrase": "drink a large cup of coffee",
@@ -1081,9 +1108,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " coffee",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Daily Routine",
+            "meaning": "uống ly cà phê lớn",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "uống ly cà phê lớn"
           },
           {
             "phrase": "charge my phone",
@@ -1091,9 +1119,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " phone",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Daily Routine",
+            "meaning": "sạc điện thoại",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "sạc điện thoại"
           },
           {
             "phrase": "manage my time",
@@ -1101,9 +1130,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " time",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Daily Routine",
+            "meaning": "quản lý thời gian",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "quản lý thời gian"
           }
         ],
         "sentences": [
@@ -1256,9 +1286,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " meal",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Daily Routine",
+            "meaning": "nấu bữa ăn lành mạnh",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "nấu bữa ăn lành mạnh"
           },
           {
             "phrase": "hang up a wet towel",
@@ -1266,9 +1297,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " towel",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Daily Routine",
+            "meaning": "phơi khăn ướt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "phơi khăn ướt"
           },
           {
             "phrase": "make a phone call",
@@ -1276,9 +1308,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " call",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Daily Routine",
+            "meaning": "gọi điện thoại",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "gọi điện thoại"
           },
           {
             "phrase": "check the mail",
@@ -1286,9 +1319,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " mail",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Daily Routine",
+            "meaning": "kiểm tra thư",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "kiểm tra thư"
           },
           {
             "phrase": "feel refreshed",
@@ -1296,9 +1330,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " refreshed",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Daily Routine",
+            "meaning": "cảm thấy sảng khoái",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "cảm thấy sảng khoái"
           }
         ],
         "sentences": [
@@ -1451,9 +1486,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " hands",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Daily Routine",
+            "meaning": "rửa tay",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "rửa tay"
           },
           {
             "phrase": "brush my teeth",
@@ -1461,9 +1497,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " teeth",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Daily Routine",
+            "meaning": "đánh răng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "đánh răng"
           },
           {
             "phrase": "breathe in fresh air",
@@ -1471,9 +1508,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " air",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Daily Routine",
+            "meaning": "hít thở không khí trong lành",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "hít thở không khí trong lành"
           },
           {
             "phrase": "cook a healthy dish",
@@ -1481,9 +1519,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " dish",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Daily Routine",
+            "meaning": "nấu món ăn lành mạnh",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "nấu món ăn lành mạnh"
           },
           {
             "phrase": "finish work on time",
@@ -1491,9 +1530,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " time",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Daily Routine",
+            "meaning": "xong việc đúng giờ",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "xong việc đúng giờ"
           }
         ],
         "sentences": [
@@ -4680,8 +4720,8 @@ const SPEAKIE_TOPICS_CATALOG = {
   "environment": {
     "id": "environment",
     "index": 2,
-    "name": "Health",
-    "icon": "❤️",
+    "name": "Environment",
+    "icon": "🌱",
     "soundsData": {
       "z": {
         "symbol": "/z/",
@@ -4692,110 +4732,115 @@ const SPEAKIE_TOPICS_CATALOG = {
         "mechanism": "Keep teeth lightly closed, place tongue tip near upper alveolar ridge, expel air while vibrating <strong>vocal cords</strong>.",
         "words": [
           {
-            "word": "calories",
-            "base": "calorie",
-            "lead": "calorie",
+            "word": "trees",
+            "base": "tre",
+            "lead": "tre",
+            "target": "es",
+            "sound": "z",
+            "ipa": "/triːz/",
+            "meaning": "Environment",
+            "cefr": "A1",
+            "tip": "Articulate ending sound /z/ clearly"
+          },
+          {
+            "word": "rivers",
+            "base": "river",
+            "lead": "river",
             "target": "s",
             "sound": "z",
-            "ipa": "/ˈkæləriz/",
-            "meaning": "calo, năng lượng trong thức ăn",
-            "cefr": "B1",
+            "ipa": "/ˈrɪv.əz/",
+            "meaning": "Environment",
+            "cefr": "A1",
             "tip": "Articulate ending sound /z/ clearly"
           },
           {
-            "word": "disease",
-            "base": "disea",
-            "lead": "disea",
-            "target": "se",
-            "sound": "z",
-            "ipa": "/dɪˈziːz/",
-            "meaning": "bệnh tật, căn bệnh",
-            "cefr": "B1",
-            "tip": "Articulate ending sound /z/ clearly"
-          },
-          {
-            "word": "bruise",
-            "base": "brui",
-            "lead": "brui",
-            "target": "se",
-            "sound": "z",
-            "ipa": "/bruːz/",
-            "meaning": "Health",
-            "cefr": "B1",
-            "tip": "Articulate ending sound /z/ clearly"
-          },
-          {
-            "word": "sneeze",
-            "base": "snee",
-            "lead": "snee",
-            "target": "ze",
-            "sound": "z",
-            "ipa": "/sniːz/",
-            "meaning": "Health",
-            "cefr": "B1",
-            "tip": "Articulate ending sound /z/ clearly"
-          },
-          {
-            "word": "vitamins",
-            "base": "vitamin",
-            "lead": "vitamin",
+            "word": "animals",
+            "base": "animal",
+            "lead": "animal",
             "target": "s",
             "sound": "z",
-            "ipa": "/ˈvɪtəmɪnz/",
-            "meaning": "Health",
-            "cefr": "B1",
+            "ipa": "/ˈæn.ɪ.məlz/",
+            "meaning": "Environment",
+            "cefr": "A1",
+            "tip": "Articulate ending sound /z/ clearly"
+          },
+          {
+            "word": "oceans",
+            "base": "ocean",
+            "lead": "ocean",
+            "target": "s",
+            "sound": "z",
+            "ipa": "/ˈəʊ.ʃənz/",
+            "meaning": "Environment",
+            "cefr": "A2",
+            "tip": "Articulate ending sound /z/ clearly"
+          },
+          {
+            "word": "leaves",
+            "base": "leav",
+            "lead": "leav",
+            "target": "es",
+            "sound": "z",
+            "ipa": "/liːvz/",
+            "meaning": "Environment",
+            "cefr": "A2",
             "tip": "Articulate ending sound /z/ clearly"
           }
         ],
         "phrases": [
           {
-            "phrase": "take regular exercise",
-            "lead": "take regular",
-            "target": " exercise",
+            "phrase": "plant more trees",
+            "lead": "plant more",
+            "target": " trees",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Health",
+            "meaning": "trồng thêm cây",
+            "viMeaning": "trồng thêm cây",
+            "cefr": "A2",
+            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+          },
+          {
+            "phrase": "clean polluted rivers",
+            "lead": "clean polluted",
+            "target": " rivers",
+            "sound": "z",
+            "ipa": "/z/",
+            "meaning": "làm sạch sông ô nhiễm",
+            "viMeaning": "làm sạch sông ô nhiễm",
             "cefr": "B1",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           },
           {
-            "phrase": "prevent heart disease",
-            "lead": "prevent heart",
-            "target": " disease",
+            "phrase": "protect endangered animals",
+            "lead": "protect endangered",
+            "target": " animals",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Health",
+            "meaning": "bảo vệ động vật nguy cấp",
+            "viMeaning": "bảo vệ động vật nguy cấp",
             "cefr": "B1",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           },
           {
-            "phrase": "get a nasty bruise",
-            "lead": "get a nasty",
-            "target": " bruise",
+            "phrase": "save our oceans",
+            "lead": "save our",
+            "target": " oceans",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Health",
-            "cefr": "B1",
+            "meaning": "cứu lấy đại dương",
+            "viMeaning": "cứu lấy đại dương",
+            "cefr": "A2",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           },
           {
-            "phrase": "sneeze loudly",
-            "lead": "sneeze",
-            "target": " loudly",
+            "phrase": "sweep fallen leaves",
+            "lead": "sweep fallen",
+            "target": " leaves",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Health",
-            "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
-          },
-          {
-            "phrase": "take daily vitamins",
-            "lead": "take daily",
-            "target": " vitamins",
-            "sound": "z",
-            "ipa": "/z/",
-            "meaning": "Health",
-            "cefr": "B1",
+            "meaning": "quét lá rụng",
+            "viMeaning": "quét lá rụng",
+            "cefr": "A2",
             "tip": "Pronounce ending sound /z/ clearly in connected speech"
           }
         ],
@@ -4804,18 +4849,18 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 1,
             "theme": "",
             "easy": {
-              "text": "Regular exercise helps prevent heart disease.",
-              "meaning": "Health — Group 1 (Easy)",
+              "text": "Many animals live in these trees.",
+              "meaning": "Environment — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/z/g1-easy.mp3"
             },
             "medium": {
-              "text": "Doing regular exercise at the gym helps people prevent heart disease and stay in shape.",
-              "meaning": "Health — Group 1 (Medium)",
+              "text": "Many wild animals live in these tall trees near the local rivers.",
+              "meaning": "Environment — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/z/g1-medium.mp3"
             },
             "hard": {
-              "text": "Doctors strongly advise that doing regular exercise, combined with taking daily vitamins, can significantly reduce the risk of developing chronic heart disease later in life.",
-              "meaning": "Health — Group 1 (Hard)",
+              "text": "Because humans are destroying forests, many endangered animals that live in these ancient trees near clean rivers are losing their natural habitats.",
+              "meaning": "Environment — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/z/g1-hard.mp3"
             }
           },
@@ -4823,18 +4868,18 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 2,
             "theme": "",
             "easy": {
-              "text": "Dust makes me sneeze.",
-              "meaning": "Health — Group 2 (Easy)",
+              "text": "Plastic trash pollutes our oceans.",
+              "meaning": "Environment — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/z/g2-easy.mp3"
             },
             "medium": {
-              "text": "Breathing in dust often makes me sneeze and affects my eyes.",
-              "meaning": "Health — Group 2 (Medium)",
+              "text": "Tons of plastic waste pollute our oceans and harm sea animals every year.",
+              "meaning": "Environment — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/z/g2-medium.mp3"
             },
             "hard": {
-              "text": "Whenever I clean an old, dusty room without wearing a mask, the fine particles immediately irritate my nose and make me sneeze uncontrollably.",
-              "meaning": "Health — Group 2 (Hard)",
+              "text": "Unless countries strictly reduce single-use plastic production, millions of tons of toxic debris will continue to pollute our oceans and destroy marine ecosystems.",
+              "meaning": "Environment — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/z/g2-hard.mp3"
             }
           },
@@ -4842,39 +4887,40 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 3,
             "theme": "",
             "easy": {
-              "text": "He got a small bruise on his arm.",
-              "meaning": "Health — Group 3 (Easy)",
+              "text": "Volunteers clean the dirty rivers.",
+              "meaning": "Environment — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/z/g3-easy.mp3"
             },
             "medium": {
-              "text": "He fell off his bike yesterday and got a nasty bruise on his arm.",
-              "meaning": "Health — Group 3 (Medium)",
+              "text": "Local volunteers clean the polluted rivers and collect fallen leaves along the banks every Sunday.",
+              "meaning": "Environment — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/z/g3-medium.mp3"
             },
             "hard": {
-              "text": "Although he fell heavily off his bicycle on the wet road yesterday, he was fortunate to escape with only a minor bruise on his left arm.",
-              "meaning": "Health — Group 3 (Hard)",
+              "text": "Every Sunday morning, dedicated community volunteers work together to clean polluted rivers and clear decaying leaves so that aquatic wildlife can thrive safely.",
+              "meaning": "Environment — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/z/g3-hard.mp3"
             }
           }
         ],
         "paragraphs": [
           {
-            "easy": {
-              "text": "Tom wants to stay healthy. Every morning, he does some exercise in the park. He also eats fresh fruit to get enough vitamins. Because of this, he rarely catches a disease.",
-              "translation": "Health — Sound /z/ (Easy Level)",
-              "audio": "audio/topics/environment/paragraphs/z/p-easy.mp3"
-            },
-            "medium": {
-              "text": "Last spring, Tom realized he needed to improve his lifestyle because he used to sneeze every time the weather changed. He decided to take regular exercise and eat meals rich in natural vitamins. Even when he got a small bruise while jogging, he recovered quickly.",
-              "translation": "Health — Sound /z/ (Medium Level)",
-              "audio": "audio/topics/environment/paragraphs/z/p-medium.mp3"
-            },
-            "hard": {
-              "text": "Having suffered from low energy and frequent allergies that made him sneeze constantly, Tom finally committed to a complete lifestyle overhaul. He began doing vigorous exercise five times a week and adjusted his diet to include essential vitamins and minerals. Consequently, his immune system grew much stronger, drastically lowering his vulnerability to seasonal diseases and helping minor injuries like a bruise heal in half the time.",
-              "translation": "Health — Sound /z/ (Hard Level)",
-              "audio": "audio/topics/environment/paragraphs/z/p-hard.mp3"
-            }
+            "level": "easy",
+            "text": "Last weekend, my friends and I visited a big park. We saw many tall trees and clear rivers. There were colorful birds in the leaves. We picked up plastic bottles to keep the area clean for the animals.",
+            "translation": "Environment — Sound /z/ (Easy Level)",
+            "audio": "audio/topics/environment/paragraphs/z/p-easy.mp3"
+          },
+          {
+            "level": "medium",
+            "text": "Tom and his classmates decide to create a beautiful garden behind their school. They plant small trees, colorful flowers, and vegetables. Every afternoon, they water the plants and remove fallen leaves. After a few weeks, many birds and butterflies visit their garden.",
+            "translation": "Environment — Sound /z/ (Medium Level)",
+            "audio": "audio/topics/environment/paragraphs/z/p-medium.mp3"
+          },
+          {
+            "level": "hard",
+            "text": "A group of young environmental activists launches a campaign to protect marine life. During their first activity, they discover plastic waste along the beaches and notice that several sea animals are affected by pollution. They organize cleanup events, encourage local businesses to reduce plastic products, and share useful information about protecting the oceans. Their efforts inspire more communities to take responsibility for the environment.",
+            "translation": "Environment — Sound /z/ (Hard Level)",
+            "audio": "audio/topics/environment/paragraphs/z/p-hard.mp3"
           }
         ]
       },
@@ -4887,109 +4933,114 @@ const SPEAKIE_TOPICS_CATALOG = {
         "mechanism": "Bring teeth close together, keep tongue tip behind upper teeth, push a sharp hiss of air with <strong>no vocal cord vibration</strong>.",
         "words": [
           {
-            "word": "stress",
-            "base": "stre",
-            "lead": "stre",
-            "target": "ss",
+            "word": "waste",
+            "base": "wast",
+            "lead": "wast",
+            "target": "e",
             "sound": "s",
-            "ipa": "/stres/",
-            "meaning": "Health",
+            "ipa": "/weɪst/",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /s/ clearly"
           },
           {
-            "word": "nurse",
-            "base": "nur",
-            "lead": "nur",
-            "target": "se",
+            "word": "gas",
+            "base": "ga",
+            "lead": "ga",
+            "target": "s",
             "sound": "s",
-            "ipa": "/nɜːs/",
-            "meaning": "Health",
-            "cefr": "B1",
+            "ipa": "/ɡæs/",
+            "meaning": "Environment",
+            "cefr": "A2",
             "tip": "Articulate ending sound /s/ clearly"
           },
           {
-            "word": "pulse",
-            "base": "pul",
-            "lead": "pul",
-            "target": "se",
+            "word": "plants",
+            "base": "plant",
+            "lead": "plant",
+            "target": "s",
             "sound": "s",
-            "ipa": "/pʌls/",
-            "meaning": "Health",
-            "cefr": "B1",
+            "ipa": "/plɑːnts/",
+            "meaning": "Environment",
+            "cefr": "A1",
             "tip": "Articulate ending sound /s/ clearly"
           },
           {
-            "word": "dose",
-            "base": "do",
-            "lead": "do",
-            "target": "se",
+            "word": "forests",
+            "base": "forest",
+            "lead": "forest",
+            "target": "s",
             "sound": "s",
-            "ipa": "/dəʊs/",
-            "meaning": "Health",
-            "cefr": "B1",
+            "ipa": "/ˈfɒr.ɪsts/",
+            "meaning": "Environment",
+            "cefr": "A2",
             "tip": "Articulate ending sound /s/ clearly"
           },
           {
-            "word": "obese",
-            "base": "obe",
-            "lead": "obe",
-            "target": "se",
+            "word": "ice",
+            "base": "i",
+            "lead": "i",
+            "target": "ce",
             "sound": "s",
-            "ipa": "/əʊˈbiːs/",
-            "meaning": "Health",
-            "cefr": "B1",
+            "ipa": "/aɪs/",
+            "meaning": "Environment",
+            "cefr": "A1",
             "tip": "Articulate ending sound /s/ clearly"
           }
         ],
         "phrases": [
           {
-            "phrase": "relieve mental stress",
-            "lead": "relieve mental",
-            "target": " stress",
+            "phrase": "reduce plastic waste",
+            "lead": "reduce plastic",
+            "target": " waste",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Health",
+            "meaning": "giảm rác thải nhựa",
+            "viMeaning": "giảm rác thải nhựa",
             "cefr": "B1",
             "tip": "Pronounce ending sound /s/ clearly in connected speech"
           },
           {
-            "phrase": "call the duty nurse",
-            "lead": "call the duty",
-            "target": " nurse",
+            "phrase": "greenhouse gas emissions",
+            "lead": "greenhouse gas",
+            "target": " emissions",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Health",
+            "meaning": "khí thải nhà kính",
+            "viMeaning": "khí thải nhà kính",
+            "cefr": "B2",
+            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+          },
+          {
+            "phrase": "water indoor plants",
+            "lead": "water indoor",
+            "target": " plants",
+            "sound": "s",
+            "ipa": "/s/",
+            "meaning": "tưới cây trong nhà",
+            "viMeaning": "tưới cây trong nhà",
+            "cefr": "A2",
+            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+          },
+          {
+            "phrase": "protect tropical forests",
+            "lead": "protect tropical",
+            "target": " forests",
+            "sound": "s",
+            "ipa": "/s/",
+            "meaning": "bảo vệ rừng nhiệt đới",
+            "viMeaning": "bảo vệ rừng nhiệt đới",
             "cefr": "B1",
             "tip": "Pronounce ending sound /s/ clearly in connected speech"
           },
           {
-            "phrase": "check a patient's pulse",
-            "lead": "check a patient's",
-            "target": " pulse",
+            "phrase": "melting sea ice",
+            "lead": "melting sea",
+            "target": " ice",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Health",
-            "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
-          },
-          {
-            "phrase": "take the right dose",
-            "lead": "take the right",
-            "target": " dose",
-            "sound": "s",
-            "ipa": "/s/",
-            "meaning": "Health",
-            "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
-          },
-          {
-            "phrase": "become severely obese",
-            "lead": "become severely",
-            "target": " obese",
-            "sound": "s",
-            "ipa": "/s/",
-            "meaning": "Health",
+            "meaning": "băng biển tan chảy",
+            "viMeaning": "băng biển tan chảy",
             "cefr": "B1",
             "tip": "Pronounce ending sound /s/ clearly in connected speech"
           }
@@ -4999,18 +5050,18 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 1,
             "theme": "",
             "easy": {
-              "text": "For years, Sarah's life was disrupted every spring by debilitating seasonal allergies that left her struggling to breathe. Exposure to pollen would instantly inflame her lungs, causing her to wheeze uncontrollably and draining her energy. Determined to find a long-term solution, she consulted an immunologist to thoroughly diagnose her condition. Instead of merely relying on high-dose pills to mask the symptoms, she adopted a holistic plan involving targeted breathing routines to fortify her lungs, herbal remedies to soothe her nerves, and a clean diet to boost her overall resilience.",
-              "meaning": "Health — Group 1 (Easy)",
+              "text": "We must reduce plastic waste.",
+              "meaning": "Environment — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/s/g1-easy.mp3"
             },
             "medium": {
-              "text": "The friendly nurse quickly checked my pulse before giving me a dose of medicine.",
-              "meaning": "Health — Group 1 (Medium)",
+              "text": "Every household should reduce plastic waste to keep the ocean clean.",
+              "meaning": "Environment — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/s/g1-medium.mp3"
             },
             "hard": {
-              "text": "As soon as I arrived at the emergency room, the experienced nurse calmly checked my pulse and blood pressure before administering a precise dose of painkillers.",
-              "meaning": "Health — Group 1 (Hard)",
+              "text": "If governments and citizens work together to reduce plastic waste, we can prevent millions of tons of debris from polluting marine ecosystems.",
+              "meaning": "Environment — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/s/g1-hard.mp3"
             }
           },
@@ -5018,18 +5069,18 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 2,
             "theme": "",
             "easy": {
-              "text": "Too much stress is unhealthy.",
-              "meaning": "Health — Group 2 (Easy)",
+              "text": "Cars produce harmful gas.",
+              "meaning": "Environment — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/s/g2-easy.mp3"
             },
             "medium": {
-              "text": "Suffering from too much work stress can cause headaches and poor sleep.",
-              "meaning": "Health — Group 2 (Medium)",
+              "text": "Old cars and factories release greenhouse gas into the air every day.",
+              "meaning": "Environment — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/s/g2-medium.mp3"
             },
             "hard": {
-              "text": "Psychologists warn that carrying high levels of mental stress over a long period can weaken your immune system and lead to serious heart problems.",
-              "meaning": "Health — Group 2 (Hard)",
+              "text": "Because excessive greenhouse gas emissions trap heat in the atmosphere, polar sea ice is melting faster than ever before.",
+              "meaning": "Environment — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/s/g2-hard.mp3"
             }
           },
@@ -5037,39 +5088,40 @@ const SPEAKIE_TOPICS_CATALOG = {
             "group": 3,
             "theme": "",
             "easy": {
-              "text": "Junk food can make people obese.",
-              "meaning": "Health — Group 3 (Easy)",
+              "text": "Green plants clean the air.",
+              "meaning": "Environment — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/s/g3-easy.mp3"
             },
             "medium": {
-              "text": "Eating too much fast food and never exercising can make people become obese.",
-              "meaning": "Health — Group 3 (Medium)",
+              "text": "Healthy indoor plants and dense forests absorb carbon dioxide and clean the air.",
+              "meaning": "Environment — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/s/g3-medium.mp3"
             },
             "hard": {
-              "text": "Doctors emphasize that consuming high-calorie junk food daily while living a sedentary lifestyle dramatically increases the risk of becoming clinically obese.",
-              "meaning": "Health — Group 3 (Hard)",
+              "text": "Protecting ancient tropical forests and growing more urban plants are effective ways to absorb carbon emissions and slow down global warming.",
+              "meaning": "Environment — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/s/g3-hard.mp3"
             }
           }
         ],
         "paragraphs": [
           {
-            "easy": {
-              "text": "David works too hard and has a lot of stress. He eats fast food and is becoming obese. Yesterday, he felt sick and went to the hospital. A kind nurse checked his pulse and told him to rest.",
-              "translation": "Health — Sound /s/ (Easy Level)",
-              "audio": "audio/topics/environment/paragraphs/s/p-easy.mp3"
-            },
-            "medium": {
-              "text": "Because of his demanding job, David suffered from constant stress and rarely had time to cook healthy meals. Over two years, he gained weight and became nearly obese. During a routine check-up, a nurse noticed his rapid pulse and warned him about his lifestyle.",
-              "translation": "Health — Sound /s/ (Medium Level)",
-              "audio": "audio/topics/environment/paragraphs/s/p-medium.mp3"
-            },
-            "hard": {
-              "text": "Working sixty hours a week under immense pressure, David experienced chronic stress that severely disrupted his eating and sleeping habits. Relying entirely on processed takeaway food, he gradually became obese and lethargic. When he finally visited a clinic for persistent chest tightness, the attending nurse immediately measured his elevated pulse and advised an urgent reduction in workload alongside a balanced nutritional plan.",
-              "translation": "Health — Sound /s/ (Hard Level)",
-              "audio": "audio/topics/environment/paragraphs/s/p-hard.mp3"
-            }
+            "level": "easy",
+            "text": "Uncle Sam built a tiny shed out of old green glass bottles. When the sun shines through the walls, the grass outside glows like emeralds, and everyone in the village wants to reduce their rubbish to build one too.",
+            "translation": "Environment — Sound /s/ (Easy Level)",
+            "audio": "audio/topics/environment/paragraphs/s/p-easy.mp3"
+          },
+          {
+            "level": "medium",
+            "text": "While filming polar bears on Arctic ice, a camera crew spotted a shiny metal capsule frozen deep inside a glacier. When they melted the ice, they found a letter from 1920 warning future generations to reduce factory gas before the frozen sea disappeared.",
+            "translation": "Environment — Sound /s/ (Medium Level)",
+            "audio": "audio/topics/environment/paragraphs/s/p-medium.mp3"
+          },
+          {
+            "level": "hard",
+            "text": "Tired of noisy petrol lawnmowers burning gas every Sunday morning, a neighborhood held a funny competition to see who could reduce yard pollution best. The winner was Mrs. Gable, who borrowed two hungry goats to trim her tall grass while she sipped lemonade from a recycled glass jar.",
+            "translation": "Environment — Sound /s/ (Hard Level)",
+            "audio": "audio/topics/environment/paragraphs/s/p-hard.mp3"
           }
         ]
       },
@@ -5088,7 +5140,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "t",
             "sound": "t",
             "ipa": "/plɑːnt/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           },
@@ -5099,7 +5151,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "t",
             "sound": "t",
             "ipa": "/ˈfɒr.ɪst/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           },
@@ -5110,7 +5162,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "t",
             "sound": "t",
             "ipa": "/prəˈtekt/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           },
@@ -5121,7 +5173,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "te",
             "sound": "t",
             "ipa": "/ˈklaɪ.mət/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           },
@@ -5132,7 +5184,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "te",
             "sound": "t",
             "ipa": "/pəˈluːt/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /t/ clearly"
           }
@@ -5144,9 +5196,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " tree",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Health",
+            "meaning": "trồng một cái cây",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "trồng một cái cây"
           },
           {
             "phrase": "save the rainforest",
@@ -5154,9 +5207,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " rainforest",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Health",
+            "meaning": "cứu rừng mưa nhiệt đới",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "cứu rừng mưa nhiệt đới"
           },
           {
             "phrase": "protect the environment",
@@ -5164,9 +5218,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " environment",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Health",
+            "meaning": "bảo vệ môi trường",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "bảo vệ môi trường"
           },
           {
             "phrase": "global climate change",
@@ -5174,9 +5229,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " change",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Health",
+            "meaning": "biến đổi khí hậu toàn cầu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "biến đổi khí hậu toàn cầu"
           },
           {
             "phrase": "pollute the air",
@@ -5184,9 +5240,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " air",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Health",
+            "meaning": "làm ô nhiễm không khí",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "làm ô nhiễm không khí"
           }
         ],
         "sentences": [
@@ -5195,17 +5252,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Factories must not pollute the river.",
-              "meaning": "Health — Group 1 (Easy)",
+              "meaning": "Environment — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/t/g1-easy.mp3"
             },
             "medium": {
               "text": "Local factories must not pollute the river with dangerous chemical waste.",
-              "meaning": "Health — Group 1 (Medium)",
+              "meaning": "Environment — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/t/g1-medium.mp3"
             },
             "hard": {
               "text": "Strict environmental laws state that industrial factories must not pollute the river, or they will face heavy fines and immediate closure.",
-              "meaning": "Health — Group 1 (Hard)",
+              "meaning": "Environment — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/t/g1-hard.mp3"
             }
           },
@@ -5214,17 +5271,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Students plant trees in the forest.",
-              "meaning": "Health — Group 2 (Easy)",
+              "meaning": "Environment — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/t/g2-easy.mp3"
             },
             "medium": {
               "text": "High school students plant young trees in the damaged forest every spring.",
-              "meaning": "Health — Group 2 (Medium)",
+              "meaning": "Environment — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/t/g2-medium.mp3"
             },
             "hard": {
               "text": "Every spring, hundreds of students volunteer to plant native saplings in the deforested valley to restore soil health and prevent erosion.",
-              "meaning": "Health — Group 2 (Hard)",
+              "meaning": "Environment — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/t/g2-hard.mp3"
             }
           },
@@ -5233,17 +5290,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "We must protect our climate.",
-              "meaning": "Health — Group 3 (Easy)",
+              "meaning": "Environment — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/t/g3-easy.mp3"
             },
             "medium": {
               "text": "Governments must work together to protect the global climate from rapid warming.",
-              "meaning": "Health — Group 3 (Medium)",
+              "meaning": "Environment — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/t/g3-medium.mp3"
             },
             "hard": {
               "text": "Unless international leaders take immediate action to cut carbon emissions and protect our climate, extreme weather events will become unstoppable.",
-              "meaning": "Health — Group 3 (Hard)",
+              "meaning": "Environment — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/t/g3-hard.mp3"
             }
           }
@@ -5283,7 +5340,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/seɪv/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           },
@@ -5294,7 +5351,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/kənˈsɜːv/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           },
@@ -5305,7 +5362,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/səˈvaɪv/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           },
@@ -5316,7 +5373,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/prɪˈzɜːv/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           },
@@ -5327,7 +5384,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ve",
             "sound": "v",
             "ipa": "/lɪv/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /v/ clearly"
           }
@@ -5339,9 +5396,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " species",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Health",
+            "meaning": "cứu các loài nguy cấp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "cứu các loài nguy cấp"
           },
           {
             "phrase": "conserve natural energy",
@@ -5349,9 +5407,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " energy",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Health",
+            "meaning": "tiết kiệm năng lượng tự nhiên",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "tiết kiệm năng lượng tự nhiên"
           },
           {
             "phrase": "struggle to survive",
@@ -5359,9 +5418,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " survive",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Health",
+            "meaning": "chật vật sinh tồn",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "chật vật sinh tồn"
           },
           {
             "phrase": "preserve the wilderness",
@@ -5369,9 +5429,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " wilderness",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Health",
+            "meaning": "bảo tồn thiên nhiên hoang dã",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "bảo tồn thiên nhiên hoang dã"
           },
           {
             "phrase": "live sustainably",
@@ -5379,9 +5440,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " sustainably",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Health",
+            "meaning": "sống bền vững",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "sống bền vững"
           }
         ],
         "sentences": [
@@ -5390,17 +5452,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "We must save clean water.",
-              "meaning": "Health — Group 1 (Easy)",
+              "meaning": "Environment — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/v/g1-easy.mp3"
             },
             "medium": {
               "text": "Everyone needs to conserve water at home so that future generations can survive.",
-              "meaning": "Health — Group 1 (Medium)",
+              "meaning": "Environment — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/v/g1-medium.mp3"
             },
             "hard": {
               "text": "Unless communities learn to conserve fresh water and live more sustainably, many regions will struggle to survive severe water shortages.",
-              "meaning": "Health — Group 1 (Hard)",
+              "meaning": "Environment — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/v/g1-hard.mp3"
             }
           },
@@ -5409,17 +5471,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Wild tigers live in this jungle.",
-              "meaning": "Health — Group 2 (Easy)",
+              "meaning": "Environment — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/v/g2-easy.mp3"
             },
             "medium": {
               "text": "Rare Bengal tigers live in this national park, and rangers work hard to save them.",
-              "meaning": "Health — Group 2 (Medium)",
+              "meaning": "Environment — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/v/g2-medium.mp3"
             },
             "hard": {
               "text": "Because poachers threaten the few Bengal tigers that still live in the wild, conservationists patrol the jungle day and night to save the species.",
-              "meaning": "Health — Group 2 (Hard)",
+              "meaning": "Environment — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/v/g2-hard.mp3"
             }
           },
@@ -5428,17 +5490,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Parks preserve natural beauty.",
-              "meaning": "Health — Group 3 (Easy)",
+              "meaning": "Environment — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/v/g3-easy.mp3"
             },
             "medium": {
               "text": "National parks help preserve the wilderness and protect animals that live there.",
-              "meaning": "Health — Group 3 (Medium)",
+              "meaning": "Environment — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/v/g3-medium.mp3"
             },
             "hard": {
               "text": "Establishing strict marine sanctuaries is essential to preserve fragile coral reefs and ensure that vulnerable sea creatures continue to survive.",
-              "meaning": "Health — Group 3 (Hard)",
+              "meaning": "Environment — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/v/g3-hard.mp3"
             }
           }
@@ -5478,7 +5540,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "c",
             "sound": "k",
             "ipa": "/ˈplæs.tɪk/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           },
@@ -5489,7 +5551,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "c",
             "sound": "k",
             "ipa": "/ˈtɒk.sɪk/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           },
@@ -5500,7 +5562,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "c",
             "sound": "k",
             "ipa": "/ɔːˈɡæn.ɪk/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           },
@@ -5511,7 +5573,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ke",
             "sound": "k",
             "ipa": "/leɪk/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           },
@@ -5522,7 +5584,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "k",
             "sound": "k",
             "ipa": "/pɑːk/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /k/ clearly"
           }
@@ -5534,9 +5596,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " plastic",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Health",
+            "meaning": "cấm nhựa dùng một lần",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "cấm nhựa dùng một lần"
           },
           {
             "phrase": "dump toxic chemicals",
@@ -5544,9 +5607,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " chemicals",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Health",
+            "meaning": "xả hóa chất độc hại",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "xả hóa chất độc hại"
           },
           {
             "phrase": "buy organic food",
@@ -5554,9 +5618,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " food",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Health",
+            "meaning": "mua thực phẩm hữu cơ",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "mua thực phẩm hữu cơ"
           },
           {
             "phrase": "clean the polluted lake",
@@ -5564,9 +5629,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " lake",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Health",
+            "meaning": "làm sạch hồ ô nhiễm",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "làm sạch hồ ô nhiễm"
           },
           {
             "phrase": "protect the national park",
@@ -5574,9 +5640,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " park",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Health",
+            "meaning": "bảo vệ vườn quốc gia",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "bảo vệ vườn quốc gia"
           }
         ],
         "sentences": [
@@ -5585,17 +5652,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Do not throw plastic in the lake.",
-              "meaning": "Health — Group 1 (Easy)",
+              "meaning": "Environment — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/k/g1-easy.mp3"
             },
             "medium": {
               "text": "Visitors must not throw plastic bottles into the clean mountain lake.",
-              "meaning": "Health — Group 1 (Medium)",
+              "meaning": "Environment — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/k/g1-medium.mp3"
             },
             "hard": {
               "text": "Because microplastics harm aquatic wildlife, park rangers strictly forbid visitors from throwing any plastic waste into the crystal-clear lake.",
-              "meaning": "Health — Group 1 (Hard)",
+              "meaning": "Environment — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/k/g1-hard.mp3"
             }
           },
@@ -5604,17 +5671,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Farmers grow healthy organic food.",
-              "meaning": "Health — Group 2 (Easy)",
+              "meaning": "Environment — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/k/g2-easy.mp3"
             },
             "medium": {
               "text": "Local farmers grow organic vegetables without using any toxic chemical sprays.",
-              "meaning": "Health — Group 2 (Medium)",
+              "meaning": "Environment — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/k/g2-medium.mp3"
             },
             "hard": {
               "text": "Choosing to buy locally grown organic produce supports sustainable agriculture and prevents toxic pesticides from contaminating nearby rivers and soil.",
-              "meaning": "Health — Group 2 (Hard)",
+              "meaning": "Environment — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/k/g2-hard.mp3"
             }
           },
@@ -5623,17 +5690,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "We cleaned the city park today.",
-              "meaning": "Health — Group 3 (Easy)",
+              "meaning": "Environment — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/k/g3-easy.mp3"
             },
             "medium": {
               "text": "Volunteers picked up plastic bags and bottles in the central park this morning.",
-              "meaning": "Health — Group 3 (Medium)",
+              "meaning": "Environment — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/k/g3-medium.mp3"
             },
             "hard": {
               "text": "To preserve biodiversity in our national park, authorities banned disposable plastic containers and installed new recycling stations along every trail.",
-              "meaning": "Health — Group 3 (Hard)",
+              "meaning": "Environment — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/k/g3-hard.mp3"
             }
           }
@@ -5673,7 +5740,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/ˈdæm.ɪdʒ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           },
@@ -5684,7 +5751,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/ˈɡɑː.bɪdʒ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           },
@@ -5695,7 +5762,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/ˈsuː.ɪdʒ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           },
@@ -5706,7 +5773,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/tʃeɪndʒ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           },
@@ -5717,7 +5784,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "ge",
             "sound": "dʒ",
             "ipa": "/ˈʃɔː.tɪdʒ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /dʒ/ clearly"
           }
@@ -5729,9 +5796,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " damage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Health",
+            "meaning": "gây hại cho môi trường",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "gây hại cho môi trường"
           },
           {
             "phrase": "collect household garbage",
@@ -5739,9 +5807,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " garbage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Health",
+            "meaning": "thu gom rác sinh hoạt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "thu gom rác sinh hoạt"
           },
           {
             "phrase": "treat raw sewage",
@@ -5749,9 +5818,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " sewage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Health",
+            "meaning": "xử lý nước thải thô",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "xử lý nước thải thô"
           },
           {
             "phrase": "fight climate change",
@@ -5759,9 +5829,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " change",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Health",
+            "meaning": "chống biến đổi khí hậu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "chống biến đổi khí hậu"
           },
           {
             "phrase": "severe water shortage",
@@ -5769,9 +5840,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " shortage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Health",
+            "meaning": "thiếu nước nghiêm trọng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "thiếu nước nghiêm trọng"
           }
         ],
         "sentences": [
@@ -5780,17 +5852,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Storms cause heavy damage.",
-              "meaning": "Health — Group 1 (Easy)",
+              "meaning": "Environment — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/dz/g1-easy.mp3"
             },
             "medium": {
               "text": "Strong tropical storms cause severe damage to coastal forests and towns.",
-              "meaning": "Health — Group 1 (Medium)",
+              "meaning": "Environment — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/dz/g1-medium.mp3"
             },
             "hard": {
               "text": "Scientists warn that accelerating climate change will trigger more violent hurricanes, causing irreversible damage to vulnerable coastal ecosystems.",
-              "meaning": "Health — Group 1 (Hard)",
+              "meaning": "Environment — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/dz/g1-hard.mp3"
             }
           },
@@ -5799,17 +5871,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Trucks collect our garbage weekly.",
-              "meaning": "Health — Group 2 (Easy)",
+              "meaning": "Environment — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/dz/g2-easy.mp3"
             },
             "medium": {
               "text": "City trucks collect household garbage and take recyclable materials to sorting centers.",
-              "meaning": "Health — Group 2 (Medium)",
+              "meaning": "Environment — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/dz/g2-medium.mp3"
             },
             "hard": {
               "text": "When municipalities fail to manage household garbage and treat raw sewage properly, toxic pollutants seep into rivers and endanger public health.",
-              "meaning": "Health — Group 2 (Hard)",
+              "meaning": "Environment — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/dz/g2-hard.mp3"
             }
           },
@@ -5818,17 +5890,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Hot summers cause a water shortage.",
-              "meaning": "Health — Group 3 (Easy)",
+              "meaning": "Environment — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/dz/g3-easy.mp3"
             },
             "medium": {
               "text": "Extreme heat and climate change often cause a severe water shortage in farming towns.",
-              "meaning": "Health — Group 3 (Medium)",
+              "meaning": "Environment — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/dz/g3-medium.mp3"
             },
             "hard": {
               "text": "To prevent a catastrophic water shortage during prolonged droughts, local authorities are encouraging residents to change their daily water habits.",
-              "meaning": "Health — Group 3 (Hard)",
+              "meaning": "Environment — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/dz/g3-hard.mp3"
             }
           }
@@ -5868,7 +5940,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "le",
             "sound": "l",
             "ipa": "/ˌriːˈsaɪ.kəl/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           },
@@ -5879,7 +5951,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "l",
             "sound": "l",
             "ipa": "/sɔɪl/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           },
@@ -5890,7 +5962,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "l",
             "sound": "l",
             "ipa": "/ˈfɒs.əl/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           },
@@ -5901,7 +5973,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "l",
             "sound": "l",
             "ipa": "/ˈɡləʊ.bəl/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           },
@@ -5912,7 +5984,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "l",
             "sound": "l",
             "ipa": "/ˈnætʃ.ər.əl/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /l/ clearly"
           }
@@ -5924,9 +5996,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " metal",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Health",
+            "meaning": "tái chế giấy và kim loại",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "tái chế giấy và kim loại"
           },
           {
             "phrase": "enrich fertile soil",
@@ -5934,9 +6007,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " soil",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Health",
+            "meaning": "làm giàu đất màu mỡ",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "làm giàu đất màu mỡ"
           },
           {
             "phrase": "burn fossil fuels",
@@ -5944,9 +6018,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " fuels",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Health",
+            "meaning": "đốt nhiên liệu hóa thạch",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "đốt nhiên liệu hóa thạch"
           },
           {
             "phrase": "solve global warming",
@@ -5954,9 +6029,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " warming",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Health",
+            "meaning": "giải quyết nóng lên toàn cầu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "giải quyết nóng lên toàn cầu"
           },
           {
             "phrase": "protect natural habitats",
@@ -5964,9 +6040,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " habitats",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Health",
+            "meaning": "bảo vệ môi trường sống tự nhiên",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "bảo vệ môi trường sống tự nhiên"
           }
         ],
         "sentences": [
@@ -5975,17 +6052,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "We should recycle old paper.",
-              "meaning": "Health — Group 1 (Easy)",
+              "meaning": "Environment — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/l/g1-easy.mp3"
             },
             "medium": {
               "text": "Everyone should recycle cardboard, glass, and metal to reduce landfill waste.",
-              "meaning": "Health — Group 1 (Medium)",
+              "meaning": "Environment — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/l/g1-medium.mp3"
             },
             "hard": {
               "text": "When communities actively recycle aluminum and paper products, industries require far less energy and fewer natural resources to manufacture new goods.",
-              "meaning": "Health — Group 1 (Hard)",
+              "meaning": "Environment — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/l/g1-hard.mp3"
             }
           },
@@ -5994,17 +6071,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Healthy soil helps plants grow.",
-              "meaning": "Health — Group 2 (Easy)",
+              "meaning": "Environment — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/l/g2-easy.mp3"
             },
             "medium": {
               "text": "Farmers use natural compost to keep their farm soil rich and healthy.",
-              "meaning": "Health — Group 2 (Medium)",
+              "meaning": "Environment — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/l/g2-medium.mp3"
             },
             "hard": {
               "text": "Avoiding synthetic pesticides protects beneficial microbes in the soil and prevents toxic chemicals from polluting natural groundwater supplies.",
-              "meaning": "Health — Group 2 (Hard)",
+              "meaning": "Environment — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/l/g2-hard.mp3"
             }
           },
@@ -6013,17 +6090,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Fossil fuels cause global warming.",
-              "meaning": "Health — Group 3 (Easy)",
+              "meaning": "Environment — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/l/g3-easy.mp3"
             },
             "medium": {
               "text": "Burning fossil fuels like coal and gas accelerates global warming around the world.",
-              "meaning": "Health — Group 3 (Medium)",
+              "meaning": "Environment — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/l/g3-medium.mp3"
             },
             "hard": {
               "text": "Transitioning from fossil fuels to renewable energy is the most urgent step nations must take to slow down global warming.",
-              "meaning": "Health — Group 3 (Hard)",
+              "meaning": "Environment — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/l/g3-hard.mp3"
             }
           }
@@ -6063,7 +6140,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/træʃ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           },
@@ -6074,7 +6151,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/ˈrʌb.ɪʃ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           },
@@ -6085,7 +6162,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/fɪʃ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           },
@@ -6096,7 +6173,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/freʃ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           },
@@ -6107,7 +6184,7 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": "sh",
             "sound": "ʃ",
             "ipa": "/bʊʃ/",
-            "meaning": "Health",
+            "meaning": "Environment",
             "cefr": "B1",
             "tip": "Articulate ending sound /ʃ/ clearly"
           }
@@ -6119,9 +6196,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " trash",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Health",
+            "meaning": "nhặt rác trên đường",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "nhặt rác trên đường"
           },
           {
             "phrase": "sort household rubbish",
@@ -6129,9 +6207,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " rubbish",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Health",
+            "meaning": "phân loại rác sinh hoạt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "phân loại rác sinh hoạt"
           },
           {
             "phrase": "protect endangered fish",
@@ -6139,9 +6218,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " fish",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Health",
+            "meaning": "bảo vệ loài cá nguy cấp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "bảo vệ loài cá nguy cấp"
           },
           {
             "phrase": "breathe fresh air",
@@ -6149,9 +6229,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " air",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Health",
+            "meaning": "hít thở không khí trong lành",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "hít thở không khí trong lành"
           },
           {
             "phrase": "beat around the bush",
@@ -6159,9 +6240,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " bush",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Health",
+            "meaning": "nói vòng vo tam quốc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "nói vòng vo tam quốc"
           }
         ],
         "sentences": [
@@ -6170,17 +6252,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Please throw your trash away.",
-              "meaning": "Health — Group 1 (Easy)",
+              "meaning": "Environment — Group 1 (Easy)",
               "audio": "audio/topics/environment/sentences/sh/g1-easy.mp3"
             },
             "medium": {
               "text": "Visitors must throw their trash into the recycling bins at the park entrance.",
-              "meaning": "Health — Group 1 (Medium)",
+              "meaning": "Environment — Group 1 (Medium)",
               "audio": "audio/topics/environment/sentences/sh/g1-medium.mp3"
             },
             "hard": {
               "text": "When hikers carelessly leave plastic trash along mountain trails, rain washes the debris into streams and harms native fish populations.",
-              "meaning": "Health — Group 1 (Hard)",
+              "meaning": "Environment — Group 1 (Hard)",
               "audio": "audio/topics/environment/sentences/sh/g1-hard.mp3"
             }
           },
@@ -6189,17 +6271,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Trees give us fresh air.",
-              "meaning": "Health — Group 2 (Easy)",
+              "meaning": "Environment — Group 2 (Easy)",
               "audio": "audio/topics/environment/sentences/sh/g2-easy.mp3"
             },
             "medium": {
               "text": "Planting trees and every green bush in the city helps keep the air fresh.",
-              "meaning": "Health — Group 2 (Medium)",
+              "meaning": "Environment — Group 2 (Medium)",
               "audio": "audio/topics/environment/sentences/sh/g2-medium.mp3"
             },
             "hard": {
               "text": "Urban green spaces filled with dense trees and native flowering bushes filter air pollutants so residents can breathe fresh air every day.",
-              "meaning": "Health — Group 2 (Hard)",
+              "meaning": "Environment — Group 2 (Hard)",
               "audio": "audio/topics/environment/sentences/sh/g2-hard.mp3"
             }
           },
@@ -6208,17 +6290,17 @@ const SPEAKIE_TOPICS_CATALOG = {
             "theme": "",
             "easy": {
               "text": "Dirty water can kill river fish.",
-              "meaning": "Health — Group 3 (Easy)",
+              "meaning": "Environment — Group 3 (Easy)",
               "audio": "audio/topics/environment/sentences/sh/g3-easy.mp3"
             },
             "medium": {
               "text": "Dumping household rubbish near rivers pollutes the water and harms local fish.",
-              "meaning": "Health — Group 3 (Medium)",
+              "meaning": "Environment — Group 3 (Medium)",
               "audio": "audio/topics/environment/sentences/sh/g3-medium.mp3"
             },
             "hard": {
               "text": "Strict laws against dumping industrial rubbish into waterways have helped clean the river and allowed rare fish species to return.",
-              "meaning": "Health — Group 3 (Hard)",
+              "meaning": "Environment — Group 3 (Hard)",
               "audio": "audio/topics/environment/sentences/sh/g3-hard.mp3"
             }
           }
@@ -6246,887 +6328,887 @@ const SPEAKIE_TOPICS_CATALOG = {
     },
     "practiceCurriculum": {
       "topicId": "environment",
-      "topicName": "Health",
+      "topicName": "Environment",
       "level1_words": [
         {
           "index": 1,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "allergies",
-          "ipa": "/ˈælədʒiz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "clouds",
+          "ipa": "/klaʊdz/",
+          "level": "A2",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 2,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "calories",
-          "ipa": "/ˈkæləriz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "storms",
+          "ipa": "/stɔːmz/",
+          "level": "A2",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 3,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "diagnose",
-          "ipa": "/ˈdaɪəɡnəʊz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "fields",
+          "ipa": "/fiːldz/",
+          "level": "A2",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 4,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "pills",
-          "ipa": "/pɪlz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "flowers",
+          "ipa": "/ˈflaʊ.əz/",
+          "level": "A1",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 5,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "muscles",
-          "ipa": "/ˈmʌslz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "mountains",
+          "ipa": "/ˈmaʊn.tɪnz/",
+          "level": "A1",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 6,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "lungs",
-          "ipa": "/lʌŋz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "birds",
+          "ipa": "/bɜːdz/",
+          "level": "A1",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 7,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "nerves",
-          "ipa": "/nɜːvz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "caves",
+          "ipa": "/keɪvz/",
+          "level": "B1",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 8,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "remedies",
-          "ipa": "/ˈremədiz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "hills",
+          "ipa": "/hɪlz/",
+          "level": "A2",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 9,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "symptoms",
-          "ipa": "/ˈsɪmptəmz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "valleys",
+          "ipa": "/ˈvæl.iz/",
+          "level": "B1",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 10,
           "sound": "z",
           "soundSymbol": "/z/",
-          "word": "wheeze",
-          "ipa": "/wiːz/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "glaciers",
+          "ipa": "/ˈɡlæs.i.əz/",
+          "level": "B2",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
-          "sound": "s",
-          "soundSymbol": "/s/",
-          "word": "coughs",
-          "ipa": "/kɒfs/",
-          "meaning": "Health",
-          "level": "B1–B2",
-          "topic": "environment",
-          "topicName": "Health"
-        },
-        {
-          "index": 2,
-          "sound": "s",
-          "soundSymbol": "/s/",
-          "word": "fitness",
-          "ipa": "/ˈfɪtnəs/",
-          "meaning": "Health",
-          "level": "B1–B2",
-          "topic": "environment",
-          "topicName": "Health"
-        },
-        {
-          "index": 3,
-          "sound": "s",
-          "soundSymbol": "/s/",
-          "word": "illness",
-          "ipa": "/ˈɪlnəs/",
-          "meaning": "Health",
-          "level": "B1–B2",
-          "topic": "environment",
-          "topicName": "Health"
-        },
-        {
-          "index": 4,
-          "sound": "s",
-          "soundSymbol": "/s/",
-          "word": "ice",
-          "ipa": "/aɪs/",
-          "meaning": "Health",
-          "level": "B1–B2",
-          "topic": "environment",
-          "topicName": "Health"
-        },
-        {
-          "index": 5,
-          "sound": "s",
-          "soundSymbol": "/s/",
-          "word": "joints",
-          "ipa": "/dʒɔɪnts/",
-          "meaning": "Health",
-          "level": "B1–B2",
-          "topic": "environment",
-          "topicName": "Health"
-        },
-        {
-          "index": 6,
-          "sound": "s",
-          "soundSymbol": "/s/",
-          "word": "lips",
-          "ipa": "/lɪps/",
-          "meaning": "Health",
-          "level": "B1–B2",
-          "topic": "environment",
-          "topicName": "Health"
-        },
-        {
-          "index": 7,
-          "sound": "s",
-          "soundSymbol": "/s/",
-          "word": "hips",
-          "ipa": "/hɪps/",
-          "meaning": "Health",
-          "level": "B1–B2",
-          "topic": "environment",
-          "topicName": "Health"
-        },
-        {
-          "index": 8,
+          "index": 11,
           "sound": "s",
           "soundSymbol": "/s/",
           "word": "reduce",
           "ipa": "/rɪˈdjuːs/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "level": "B1",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 12,
           "sound": "s",
           "soundSymbol": "/s/",
-          "word": "rinse",
-          "ipa": "/rɪns/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "glass",
+          "ipa": "/ɡlɑːs/",
+          "level": "A1",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 13,
           "sound": "s",
           "soundSymbol": "/s/",
-          "word": "weakness",
-          "ipa": "/ˈwiːknəs/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "word": "resource",
+          "ipa": "/rɪˈzɔːs/",
+          "level": "B1",
+          "meaning": "Environment",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 14,
+          "sound": "s",
+          "soundSymbol": "/s/",
+          "word": "habitats",
+          "ipa": "/ˈhæb.ɪ.tæts/",
+          "level": "B2",
+          "meaning": "Environment",
+          "topic": "environment",
+          "topicName": "Environment"
+        },
+        {
+          "index": 15,
+          "sound": "s",
+          "soundSymbol": "/s/",
+          "word": "droughts",
+          "ipa": "/draʊts/",
+          "level": "B2",
+          "meaning": "Environment",
+          "topic": "environment",
+          "topicName": "Environment"
+        },
+        {
+          "index": 16,
+          "sound": "s",
+          "soundSymbol": "/s/",
+          "word": "coast",
+          "ipa": "/kəʊst/",
+          "level": "A2",
+          "meaning": "Environment",
+          "topic": "environment",
+          "topicName": "Environment"
+        },
+        {
+          "index": 17,
+          "sound": "s",
+          "soundSymbol": "/s/",
+          "word": "grass",
+          "ipa": "/ɡrɑːs/",
+          "level": "A1",
+          "meaning": "Environment",
+          "topic": "environment",
+          "topicName": "Environment"
+        },
+        {
+          "index": 18,
+          "sound": "s",
+          "soundSymbol": "/s/",
+          "word": "insects",
+          "ipa": "/ˈɪn.sekts/",
+          "level": "A2",
+          "meaning": "Environment",
+          "topic": "environment",
+          "topicName": "Environment"
+        },
+        {
+          "index": 19,
+          "sound": "s",
+          "soundSymbol": "/s/",
+          "word": "surface",
+          "ipa": "/ˈsɜː.fɪs/",
+          "level": "B1",
+          "meaning": "Environment",
+          "topic": "environment",
+          "topicName": "Environment"
+        },
+        {
+          "index": 20,
+          "sound": "s",
+          "soundSymbol": "/s/",
+          "word": "source",
+          "ipa": "/sɔːs/",
+          "level": "B1",
+          "meaning": "Environment",
+          "topic": "environment",
+          "topicName": "Environment"
+        },
+        {
+          "index": 21,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "sunlight",
           "ipa": "/ˈsʌn.laɪt/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 22,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "habitat",
           "ipa": "/ˈhæb.ɪ.tæt/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 23,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "drought",
           "ipa": "/draʊt/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 24,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "extinct",
           "ipa": "/ɪkˈstɪŋkt/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 25,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "planet",
           "ipa": "/ˈplæn.ɪt/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 26,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "heat",
           "ipa": "/hiːt/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 27,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "melt",
           "ipa": "/melt/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 28,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "threat",
           "ipa": "/θret/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 29,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "desert",
           "ipa": "/ˈdez.ət/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 30,
           "sound": "t",
           "soundSymbol": "/t/",
           "word": "watt",
           "ipa": "/wɒt/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 31,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "solve",
           "ipa": "/sɒlv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 32,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "remove",
           "ipa": "/rɪˈmuːv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 33,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "improve",
           "ipa": "/ɪmˈpruːv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 34,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "reserve",
           "ipa": "/rɪˈzɜːv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 35,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "wave",
           "ipa": "/weɪv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 36,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "cave",
           "ipa": "/keɪv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 37,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "thrive",
           "ipa": "/θraɪv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 38,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "dissolve",
           "ipa": "/dɪˈzɒlv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 39,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "evolve",
           "ipa": "/ɪˈvɒlv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 40,
           "sound": "v",
           "soundSymbol": "/v/",
           "word": "starve",
           "ipa": "/stɑːv/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 41,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "rock",
           "ipa": "/rɒk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 42,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "smoke",
           "ipa": "/sməʊk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 43,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "leak",
           "ipa": "/liːk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 44,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "sink",
           "ipa": "/sɪŋk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 45,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "creek",
           "ipa": "/kriːk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 46,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "arctic",
           "ipa": "/ˈɑːk.tɪk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 47,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "peak",
           "ipa": "/piːk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 48,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "bike",
           "ipa": "/baɪk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 49,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "truck",
           "ipa": "/trʌk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 50,
           "sound": "k",
           "soundSymbol": "/k/",
           "word": "electric",
           "ipa": "/ɪˈlek.trɪk/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 51,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "manage",
           "ipa": "/ˈmæn.ɪdʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 52,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "encourage",
           "ipa": "/ɪnˈkʌr.ɪdʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 53,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "pledge",
           "ipa": "/pledʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 54,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "village",
           "ipa": "/ˈvɪl.ɪdʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 55,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "edge",
           "ipa": "/edʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 56,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "bridge",
           "ipa": "/brɪdʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 57,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "storage",
           "ipa": "/ˈstɔː.rɪdʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 58,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "foliage",
           "ipa": "/ˈfəʊ.li.ɪdʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 59,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "discharge",
           "ipa": "/dɪsˈtʃɑːdʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 60,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "word": "usage",
           "ipa": "/ˈjuː.sɪdʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 61,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "fuel",
           "ipa": "/ˈfjuː.əl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 62,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "coal",
           "ipa": "/kəʊl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 63,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "oil",
           "ipa": "/ɔɪl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 64,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "landfill",
           "ipa": "/ˈlænd.fɪl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 65,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "chemical",
           "ipa": "/ˈkem.ɪ.kəl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 66,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "coastal",
           "ipa": "/ˈkəʊ.stəl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 67,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "tropical",
           "ipa": "/ˈtrɒp.ɪ.kəl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 68,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "disposal",
           "ipa": "/dɪˈspəʊ.zəl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 69,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "survival",
           "ipa": "/səˈvaɪ.vəl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 70,
           "sound": "l",
           "soundSymbol": "/l/",
           "word": "sustainable",
           "ipa": "/səˈsteɪ.nə.bəl/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 71,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "wash",
           "ipa": "/wɒʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 72,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "crash",
           "ipa": "/kræʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 73,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "splash",
           "ipa": "/splæʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 74,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "crush",
           "ipa": "/krʌʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 75,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "extinguish",
           "ipa": "/ɪkˈstɪŋ.ɡwɪʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 76,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "nourish",
           "ipa": "/ˈnʌr.ɪʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 77,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "flourish",
           "ipa": "/ˈflʌr.ɪʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 78,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "vanish",
           "ipa": "/ˈvæn.ɪʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 79,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "marsh",
           "ipa": "/mɑːʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 80,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "word": "brush",
           "ipa": "/brʌʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         }
       ],
       "level2_phrases": [
@@ -7134,881 +7216,881 @@ const SPEAKIE_TOPICS_CATALOG = {
           "index": 1,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "burn excess calories",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "dark rain clouds",
+          "meaning": "những đám mây mưa đen kịt",
+          "viMeaning": "những đám mây mưa đen kịt",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 2,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "suffer from food allergies",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "severe tropical storms",
+          "meaning": "những cơn bão nhiệt đới dữ dội",
+          "viMeaning": "những cơn bão nhiệt đới dữ dội",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 3,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "diagnose an illness",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "green agricultural fields",
+          "meaning": "những cánh đồng nông nghiệp xanh mướt",
+          "viMeaning": "những cánh đồng nông nghiệp xanh mướt",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 4,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "swallow bitter pills",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "water wild flowers",
+          "meaning": "tưới những bông hoa dại",
+          "viMeaning": "tưới những bông hoa dại",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 5,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "strengthen your muscles",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "climb snowy mountains",
+          "meaning": "leo lên những ngọn núi phủ tuyết",
+          "viMeaning": "leo lên những ngọn núi phủ tuyết",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 6,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "clear your lungs",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "protect migratory birds",
+          "meaning": "bảo vệ các loài chim di cư",
+          "viMeaning": "bảo vệ các loài chim di cư",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 7,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "calm your nerves",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "explore underground caves",
+          "meaning": "khám phá các hang động ngầm",
+          "viMeaning": "khám phá các hang động ngầm",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 8,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "try herbal remedies",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "plant grass on hills",
+          "meaning": "trồng cỏ trên các ngọn đồi",
+          "viMeaning": "trồng cỏ trên các ngọn đồi",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 9,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "relieve mild symptoms",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "preserve deep valleys",
+          "meaning": "bảo tồn những thung lũng sâu",
+          "viMeaning": "bảo tồn những thung lũng sâu",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 10,
           "sound": "z",
           "soundSymbol": "/z/",
-          "phrase": "start to wheeze",
-          "ipa": "/z/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "melting polar glaciers",
+          "meaning": "các sông băng vùng cực đang tan chảy",
+          "viMeaning": "các sông băng vùng cực đang tan chảy",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 11,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "improve physical fitness",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "reduce carbon footprint",
+          "meaning": "giảm dấu chân carbon",
+          "viMeaning": "giảm dấu chân carbon",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 12,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "recover from a serious illness",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "recycle empty glass",
+          "meaning": "tái chế thủy tinh rỗng",
+          "viMeaning": "tái chế thủy tinh rỗng",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 13,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "apply an ice pack",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "precious natural resource",
+          "meaning": "tài nguyên thiên nhiên quý giá",
+          "viMeaning": "tài nguyên thiên nhiên quý giá",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 14,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "protect stiff joints",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "destroy wildlife habitats",
+          "meaning": "phá hủy môi trường sống của động vật hoang dã",
+          "viMeaning": "phá hủy môi trường sống của động vật hoang dã",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 15,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "soothe dry lips",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "cause severe droughts",
+          "meaning": "gây ra hạn hán nghiêm trọng",
+          "viMeaning": "gây ra hạn hán nghiêm trọng",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 16,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "stretch tight hips",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "clean the rocky coast",
+          "meaning": "làm sạch bờ biển nhiều đá",
+          "viMeaning": "làm sạch bờ biển nhiều đá",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 17,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "reduce sugar intake",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "cut the tall grass",
+          "meaning": "cắt đám cỏ cao",
+          "viMeaning": "cắt đám cỏ cao",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 18,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "rinse your mouth",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "protect beneficial insects",
+          "meaning": "bảo vệ các loài côn trùng có ích",
+          "viMeaning": "bảo vệ các loài côn trùng có ích",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 19,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "experience muscle weakness",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "the Earth's surface",
+          "meaning": "bề mặt Trái Đất",
+          "viMeaning": "bề mặt Trái Đất",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 20,
           "sound": "s",
           "soundSymbol": "/s/",
-          "phrase": "have dry coughs",
-          "ipa": "/s/",
-          "meaning": "Health",
-          "level": "B1–B2",
+          "phrase": "renewable energy source",
+          "meaning": "nguồn năng lượng tái tạo",
+          "viMeaning": "nguồn năng lượng tái tạo",
+          "level": "B1",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 21,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "natural sunlight",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 22,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "destroy a habitat",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 23,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "survive a drought",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 24,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "become extinct",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 25,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "save the planet",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 26,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "trap heat",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 27,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "melt away",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 28,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "pose a threat",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 29,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "turn into a desert",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 30,
           "sound": "t",
           "soundSymbol": "/t/",
           "phrase": "cut down on waste",
           "ipa": "/t/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 31,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "solve environmental problems",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 32,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "remove toxic waste",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 33,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "improve air quality",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 34,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "nature reserve",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 35,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "tidal wave",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 36,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "limestone cave",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 37,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "thrive in the wild",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 38,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "dissolve in water",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 39,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "adapt and evolve",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 40,
           "sound": "v",
           "soundSymbol": "/v/",
           "phrase": "starve to death",
           "ipa": "/v/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 41,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "black smoke",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 42,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "fix an oil leak",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 43,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "sink to the bottom",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 44,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "mountain creek",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 45,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "arctic ice",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 46,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "mountain peak",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 47,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "ride a bike",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 48,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "garbage truck",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 49,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "electric cars",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 50,
           "sound": "k",
           "soundSymbol": "/k/",
           "phrase": "rock erosion",
           "ipa": "/k/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 51,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "manage natural resources",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 52,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "encourage recycling",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 53,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "sign a green pledge",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 54,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "rural village",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 55,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "edge of the forest",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 56,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "cross the bridge",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 57,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "battery storage",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 58,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "dense foliage",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 59,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "chemical discharge",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 60,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "phrase": "reduce water usage",
           "ipa": "/dʒ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 61,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "clean fuel",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 62,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "burn coal",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 63,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "oil spill",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 64,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "landfill site",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 65,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "chemical waste",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 66,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "coastal erosion",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 67,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "tropical rainforest",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 68,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "waste disposal",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 69,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "fight for survival",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 70,
           "sound": "l",
           "soundSymbol": "/l/",
           "phrase": "sustainable development",
           "ipa": "/l/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 71,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "wash ashore",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 72,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "waves crash",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 73,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "make a splash",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 74,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "crush aluminum cans",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 75,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "extinguish a forest fire",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 6,
+          "index": 76,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "nourish the soil",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 7,
+          "index": 77,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "help wildlife flourish",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 8,
+          "index": 78,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "vanish without a trace",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 9,
+          "index": 79,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "protect a coastal marsh",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 10,
+          "index": 80,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "phrase": "clear dry brush",
           "ipa": "/ʃ/",
-          "meaning": "Health",
+          "meaning": "Environment",
           "level": "B1–B2",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         }
       ],
       "level3_sentences": [
@@ -8016,264 +8098,264 @@ const SPEAKIE_TOPICS_CATALOG = {
           "index": 1,
           "sound": "z",
           "soundSymbol": "/z/",
-          "theme": "",
-          "text": "Running burns many calories.",
+          "theme": "Group 1",
+          "text": "Dark clouds bring heavy storms.",
           "audio": "audio/topics/environment/practice-sentences/z/g1-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Running burns many calories.",
+              "text": "Dark clouds bring heavy storms.",
               "audio": "audio/topics/environment/practice-sentences/z/g1-easy.mp3"
             },
             "medium": {
-              "text": "Running for thirty minutes every morning burns many calories and strengthens your leg muscles.",
+              "text": "Thick dark clouds often bring severe storms to coastal areas in summer.",
               "audio": "audio/topics/environment/practice-sentences/z/g1-medium.mp3"
             },
             "hard": {
-              "text": "If you want to lose weight safely, running for thirty minutes every morning is an effective way to burn excess calories while simultaneously toning your leg muscles.",
+              "text": "Due to rising global temperatures, unusually dark storm clouds are forming more frequently, causing devastating storms that flood low-lying coastal communities.",
               "audio": "audio/topics/environment/practice-sentences/z/g1-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 1",
+          "meaning": "Environment — Group 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 2,
           "sound": "z",
           "soundSymbol": "/z/",
-          "theme": "",
-          "text": "The doctor will diagnose her symptoms.",
+          "theme": "Group 2",
+          "text": "Many flowers grow in the fields.",
           "audio": "audio/topics/environment/practice-sentences/z/g2-easy.mp3",
           "levels": {
             "easy": {
-              "text": "The doctor will diagnose her symptoms.",
+              "text": "Many flowers grow in the fields.",
               "audio": "audio/topics/environment/practice-sentences/z/g2-easy.mp3"
             },
             "medium": {
-              "text": "The specialist will carefully diagnose her symptoms before prescribing any strong pills.",
+              "text": "Colorful wild flowers grow across these wide fields every spring.",
               "audio": "audio/topics/environment/practice-sentences/z/g2-medium.mp3"
             },
             "hard": {
-              "text": "Because she had been struggling with unexplained fatigue, the specialist needed to accurately diagnose her symptoms before prescribing any strong pills or medical treatments.",
+              "text": "When farmers avoid using harmful chemical pesticides, native wild flowers can flourish across open fields and provide essential food for local bees.",
               "audio": "audio/topics/environment/practice-sentences/z/g2-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 2",
+          "meaning": "Environment — Group 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 3,
           "sound": "z",
           "soundSymbol": "/z/",
-          "theme": "",
-          "text": "Cold air makes him wheeze.",
+          "theme": "Group 3",
+          "text": "Birds fly over the mountains.",
           "audio": "audio/topics/environment/practice-sentences/z/g3-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Cold air makes him wheeze.",
+              "text": "Birds fly over the mountains.",
               "audio": "audio/topics/environment/practice-sentences/z/g3-easy.mp3"
             },
             "medium": {
-              "text": "Breathing in cold winter air often makes him wheeze and affects his lungs.",
+              "text": "Thousands of migratory birds fly over these high mountains every autumn.",
               "audio": "audio/topics/environment/practice-sentences/z/g3-medium.mp3"
             },
             "hard": {
-              "text": "People who suffer from severe asthma find that breathing in cold winter air immediately makes them wheeze, putting extra strain on their lungs.",
+              "text": "Every autumn, thousands of migratory birds rely on the air currents above these snow-capped mountains to reach warmer breeding grounds in the south.",
               "audio": "audio/topics/environment/practice-sentences/z/g3-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 3",
+          "meaning": "Environment — Group 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 4,
           "sound": "z",
           "soundSymbol": "/z/",
-          "theme": "",
-          "text": "Many people prefer herbal remedies.",
+          "theme": "Group 4",
+          "text": "The glaciers are melting fast.",
           "audio": "audio/topics/environment/practice-sentences/z/g4-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Many people prefer herbal remedies.",
+              "text": "The glaciers are melting fast.",
               "audio": "audio/topics/environment/practice-sentences/z/g4-easy.mp3"
             },
             "medium": {
-              "text": "Many patients prefer trying natural herbal remedies to calm their nerves before bedtime.",
+              "text": "Huge mountain glaciers are melting rapidly because the Earth is getting warmer.",
               "audio": "audio/topics/environment/practice-sentences/z/g4-medium.mp3"
             },
             "hard": {
-              "text": "Rather than relying immediately on sleeping medication, many patients prefer trying natural herbal remedies to calm their nerves and improve their sleep quality.",
+              "text": "Scientists warn that if polar and mountain glaciers continue melting at this alarming rate, global sea levels will rise and threaten millions of people.",
               "audio": "audio/topics/environment/practice-sentences/z/g4-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 4",
+          "meaning": "Environment — Group 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 5,
           "sound": "z",
           "soundSymbol": "/z/",
-          "theme": "",
-          "text": "Spring brings bad allergies.",
+          "theme": "Group 5",
+          "text": "Green hills surround the valleys.",
           "audio": "audio/topics/environment/practice-sentences/z/g5-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Spring brings bad allergies.",
+              "text": "Green hills surround the valleys.",
               "audio": "audio/topics/environment/practice-sentences/z/g5-easy.mp3"
             },
             "medium": {
-              "text": "The arrival of spring always brings bad allergies that cause unpleasant symptoms.",
+              "text": "Peaceful green hills surround the quiet valleys in this national park.",
               "audio": "audio/topics/environment/practice-sentences/z/g5-medium.mp3"
             },
             "hard": {
-              "text": "For millions of sensitive individuals, the arrival of spring inevitably triggers severe pollen allergies that cause a wide range of unpleasant respiratory symptoms.",
+              "text": "Although deep valleys surrounded by forested hills look untouched, conservationists must constantly monitor the soil quality to prevent erosion from heavy rainfall.",
               "audio": "audio/topics/environment/practice-sentences/z/g5-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 5",
+          "meaning": "Environment — Group 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 6,
           "sound": "s",
           "soundSymbol": "/s/",
-          "theme": "",
-          "text": "Swimming is great for fitness.",
+          "theme": "Group 1",
+          "text": "Water is an important resource.",
           "audio": "audio/topics/environment/practice-sentences/s/g1-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Swimming is great for fitness.",
+              "text": "Water is an important resource.",
               "audio": "audio/topics/environment/practice-sentences/s/g1-easy.mp3"
             },
             "medium": {
-              "text": "Regular swimming is great for improving your overall fitness without hurting your joints.",
+              "text": "Clean fresh water is a precious natural resource that we must not waste.",
               "audio": "audio/topics/environment/practice-sentences/s/g1-medium.mp3"
             },
             "hard": {
-              "text": "Physiotherapists often recommend swimming because it dramatically improves cardiovascular fitness while supporting your body weight so you do not strain your joints.",
+              "text": "Because fresh water is a limited natural resource, modern cities are investing in advanced filtration systems to recycle wastewater efficiently.",
               "audio": "audio/topics/environment/practice-sentences/s/g1-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 1",
+          "meaning": "Environment — Group 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 7,
           "sound": "s",
           "soundSymbol": "/s/",
-          "theme": "",
-          "text": "You should put some ice on your ankle.",
+          "theme": "Group 2",
+          "text": "Please recycle bottles made of glass.",
           "audio": "audio/topics/environment/practice-sentences/s/g2-easy.mp3",
           "levels": {
             "easy": {
-              "text": "You should put some ice on your ankle.",
+              "text": "Please recycle bottles made of glass.",
               "audio": "audio/topics/environment/practice-sentences/s/g2-easy.mp3"
             },
             "medium": {
-              "text": "You should put a pack of ice on your swollen ankle to reduce the pain.",
+              "text": "You should wash and recycle jars made of glass instead of throwing them away.",
               "audio": "audio/topics/environment/practice-sentences/s/g2-medium.mp3"
             },
             "hard": {
-              "text": "Immediately after twisting your ankle during a match, you ought to apply a wrapped pack of ice to reduce internal swelling and numb the sharp pain.",
+              "text": "Unlike plastic, which degrades over time, packaging made of glass can be melted down and recycled endlessly without losing its purity.",
               "audio": "audio/topics/environment/practice-sentences/s/g2-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 2",
+          "meaning": "Environment — Group 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 8,
           "sound": "s",
           "soundSymbol": "/s/",
-          "theme": "",
-          "text": "He had a long illness.",
+          "theme": "Group 3",
+          "text": "Hot weather can cause droughts.",
           "audio": "audio/topics/environment/practice-sentences/s/g3-easy.mp3",
           "levels": {
             "easy": {
-              "text": "He had a long illness.",
+              "text": "Hot weather can cause droughts.",
               "audio": "audio/topics/environment/practice-sentences/s/g3-easy.mp3"
             },
             "medium": {
-              "text": "After a long illness, he felt a lot of physical weakness in his legs.",
+              "text": "Long periods without rain can cause severe droughts in farming regions.",
               "audio": "audio/topics/environment/practice-sentences/s/g3-medium.mp3"
             },
             "hard": {
-              "text": "Although he had finally recovered from a prolonged viral illness, he still experienced noticeable muscle weakness whenever he tried to climb the stairs.",
+              "text": "Climate scientists predict that prolonged heatwaves will trigger more frequent droughts, severely threatening agricultural production and global food security.",
               "audio": "audio/topics/environment/practice-sentences/s/g3-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 3",
+          "meaning": "Environment — Group 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 9,
           "sound": "s",
           "soundSymbol": "/s/",
-          "theme": "",
-          "text": "Please rinse your mouth with water.",
+          "theme": "Group 4",
+          "text": "Many insects live in the grass.",
           "audio": "audio/topics/environment/practice-sentences/s/g4-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Please rinse your mouth with water.",
+              "text": "Many insects live in the grass.",
               "audio": "audio/topics/environment/practice-sentences/s/g4-easy.mp3"
             },
             "medium": {
-              "text": "Dentists advise patients to rinse their mouths with warm salt water to soothe sore gums and dry lips.",
+              "text": "Tiny insects live in the tall grass and help keep the garden healthy.",
               "audio": "audio/topics/environment/practice-sentences/s/g4-medium.mp3"
             },
             "hard": {
-              "text": "Following minor dental surgery, dentists strongly advise patients to gently rinse their mouths with warm saline water to prevent infection and soothe chapped lips.",
+              "text": "When homeowners allow patches of wild grass to grow naturally, they create safe shelters for pollinating insects that are vital to local ecosystems.",
               "audio": "audio/topics/environment/practice-sentences/s/g4-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 4",
+          "meaning": "Environment — Group 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 10,
           "sound": "s",
           "soundSymbol": "/s/",
-          "theme": "",
-          "text": "Cold weather triggers dry coughs.",
+          "theme": "Group 5",
+          "text": "Wind is a clean energy source.",
           "audio": "audio/topics/environment/practice-sentences/s/g5-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Cold weather triggers dry coughs.",
+              "text": "Wind is a clean energy source.",
               "audio": "audio/topics/environment/practice-sentences/s/g5-easy.mp3"
             },
             "medium": {
-              "text": "Sudden changes in temperature often trigger dry coughs and make your hips feel stiff.",
+              "text": "Offshore wind power is a reliable energy source along the windy coast.",
               "audio": "audio/topics/environment/practice-sentences/s/g5-medium.mp3"
             },
             "hard": {
-              "text": "During the winter months, dry indoor heating frequently triggers persistent dry coughs while cold temperatures can make older people's hips and knees feel remarkably stiff.",
+              "text": "By building modern wind turbines along the northern coast, the country has turned strong ocean winds into its primary renewable energy source.",
               "audio": "audio/topics/environment/practice-sentences/s/g5-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 5",
+          "meaning": "Environment — Group 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 11,
           "sound": "t",
           "soundSymbol": "/t/",
           "theme": "",
@@ -8293,13 +8375,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g1-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 1",
+          "meaning": "Environment — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 12,
           "sound": "t",
           "soundSymbol": "/t/",
           "theme": "",
@@ -8319,13 +8401,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g2-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 2",
+          "meaning": "Environment — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 13,
           "sound": "t",
           "soundSymbol": "/t/",
           "theme": "",
@@ -8345,13 +8427,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g3-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 3",
+          "meaning": "Environment — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 14,
           "sound": "t",
           "soundSymbol": "/t/",
           "theme": "",
@@ -8371,13 +8453,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g4-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 4",
+          "meaning": "Environment — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 15,
           "sound": "t",
           "soundSymbol": "/t/",
           "theme": "",
@@ -8397,13 +8479,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/t/g5-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 5",
+          "meaning": "Environment — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 16,
           "sound": "v",
           "soundSymbol": "/v/",
           "theme": "",
@@ -8423,13 +8505,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g1-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 1",
+          "meaning": "Environment — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 17,
           "sound": "v",
           "soundSymbol": "/v/",
           "theme": "",
@@ -8449,13 +8531,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g2-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 2",
+          "meaning": "Environment — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 18,
           "sound": "v",
           "soundSymbol": "/v/",
           "theme": "",
@@ -8475,13 +8557,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g3-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 3",
+          "meaning": "Environment — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 19,
           "sound": "v",
           "soundSymbol": "/v/",
           "theme": "",
@@ -8501,13 +8583,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g4-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 4",
+          "meaning": "Environment — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 20,
           "sound": "v",
           "soundSymbol": "/v/",
           "theme": "",
@@ -8527,13 +8609,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/v/g5-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 5",
+          "meaning": "Environment — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 21,
           "sound": "k",
           "soundSymbol": "/k/",
           "theme": "",
@@ -8553,13 +8635,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g1-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 1",
+          "meaning": "Environment — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 22,
           "sound": "k",
           "soundSymbol": "/k/",
           "theme": "",
@@ -8579,13 +8661,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g2-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 2",
+          "meaning": "Environment — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 23,
           "sound": "k",
           "soundSymbol": "/k/",
           "theme": "",
@@ -8605,13 +8687,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g3-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 3",
+          "meaning": "Environment — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 24,
           "sound": "k",
           "soundSymbol": "/k/",
           "theme": "",
@@ -8631,13 +8713,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g4-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 4",
+          "meaning": "Environment — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 25,
           "sound": "k",
           "soundSymbol": "/k/",
           "theme": "",
@@ -8657,13 +8739,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/k/g5-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 5",
+          "meaning": "Environment — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 26,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "theme": "",
@@ -8683,13 +8765,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g1-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 1",
+          "meaning": "Environment — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 27,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "theme": "",
@@ -8709,13 +8791,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g2-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 2",
+          "meaning": "Environment — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 28,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "theme": "",
@@ -8735,13 +8817,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g3-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 3",
+          "meaning": "Environment — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 29,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "theme": "",
@@ -8761,13 +8843,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g4-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 4",
+          "meaning": "Environment — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 30,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "theme": "",
@@ -8787,13 +8869,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/dz/g5-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 5",
+          "meaning": "Environment — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 31,
           "sound": "l",
           "soundSymbol": "/l/",
           "theme": "",
@@ -8813,13 +8895,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g1-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 1",
+          "meaning": "Environment — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 32,
           "sound": "l",
           "soundSymbol": "/l/",
           "theme": "",
@@ -8839,13 +8921,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g2-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 2",
+          "meaning": "Environment — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 33,
           "sound": "l",
           "soundSymbol": "/l/",
           "theme": "",
@@ -8865,13 +8947,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g3-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 3",
+          "meaning": "Environment — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 34,
           "sound": "l",
           "soundSymbol": "/l/",
           "theme": "",
@@ -8891,13 +8973,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g4-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 4",
+          "meaning": "Environment — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 35,
           "sound": "l",
           "soundSymbol": "/l/",
           "theme": "",
@@ -8917,13 +8999,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/l/g5-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 5",
+          "meaning": "Environment — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 36,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "theme": "",
@@ -8943,13 +9025,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g1-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 1",
+          "meaning": "Environment — Sentence 1",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 37,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "theme": "",
@@ -8969,13 +9051,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g2-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 2",
+          "meaning": "Environment — Sentence 2",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 38,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "theme": "",
@@ -8995,13 +9077,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g3-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 3",
+          "meaning": "Environment — Sentence 3",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 4,
+          "index": 39,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "theme": "",
@@ -9021,13 +9103,13 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g4-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 4",
+          "meaning": "Environment — Sentence 4",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 5,
+          "index": 40,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "theme": "",
@@ -9047,10 +9129,10 @@ const SPEAKIE_TOPICS_CATALOG = {
               "audio": "audio/topics/environment/practice-sentences/sh/g5-hard.mp3"
             }
           },
-          "meaning": "Health — Sentence 5",
+          "meaning": "Environment — Sentence 5",
           "level": "Easy / Medium / Hard",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         }
       ],
       "level4_paragraphs": [
@@ -9060,11 +9142,11 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "Sarah has severe allergies to dust and pollen. In spring, she often starts to wheeze and feels terrible. She goes to the clinic, and the doctor gives her some pills. After taking them, her symptoms disappear.",
+          "text": "Anna loves hiking in the mountains. Yesterday, she walked through green valleys and saw pretty flowers. Suddenly, dark clouds appeared in the sky. She quickly hid inside one of the dry caves until the heavy storms passed.",
           "audio": "audio/topics/environment/practice-paragraphs/z/p-easy.mp3",
-          "meaning": "Health — Easy Paragraph (/z/)",
+          "meaning": "Environment — Easy Paragraph (/z/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 2,
@@ -9072,11 +9154,11 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "Whenever spring arrived, Sarah used to dread the outdoors because of her severe allergies. Dust and pollen would irritate her lungs, causing her to wheeze and feel exhausted. Last month, she visited a specialist to diagnose the exact triggers. Alongside standard pills, he suggested breathing exercises to strengthen her lungs and calm her nerves.",
+          "text": "Behind our old school, there is a hidden valley with tall trees and clean rivers. Last week, students found rare colourful frogs living there, so the principal decided to build wooden fences and put out recycling bins to protect their secret home.",
           "audio": "audio/topics/environment/practice-paragraphs/z/p-medium.mp3",
-          "meaning": "Health — Medium Paragraph (/z/)",
+          "meaning": "Environment — Medium Paragraph (/z/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
           "index": 3,
@@ -9084,263 +9166,263 @@ const SPEAKIE_TOPICS_CATALOG = {
           "soundSymbol": "/z/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "For years, Sarah’s life was disrupted every spring by debilitating seasonal allergies that left her struggling to breathe. Exposure to pollen would instantly inflame her lungs, causing her to wheeze uncontrollably and draining her energy. Determined to find a long-term solution, she consulted an immunologist to thoroughly diagnose her condition. Instead of merely relying on high-dose pills to mask the symptoms, she adopted a holistic plan involving targeted breathing routines to fortify her lungs, herbal remedies to soothe her nerves, and a clean diet to boost her overall resilience.",
+          "text": "While diving to study coral reefs, marine biologist Elena found a waterproof bottle floating in the oceans. Inside was a map drawn by schoolchildren ten years ago, asking whoever found it to plant fifty trees and protect sea animals—a promise Elena gladly fulfilled the very next weekend.",
           "audio": "audio/topics/environment/practice-paragraphs/z/p-hard.mp3",
-          "meaning": "Health — Hard Paragraph (/z/)",
+          "meaning": "Environment — Hard Paragraph (/z/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 4,
           "sound": "s",
           "soundSymbol": "/s/",
           "difficulty": "easy",
           "level": "Easy",
-          "text": "Anna fell down while jogging and hurt her knee. She put some ice on it right away. She also had a cold and some dry coughs. She drank warm tea to soothe her dry lips and rested at home.",
+          "text": "Leo turned his tiny apartment balcony into a mini jungle with fifty plants. His cat loves hiding in the green space, and Leo uses old soup cans to reuse rainwater for his flowers.",
           "audio": "audio/topics/environment/practice-paragraphs/s/p-easy.mp3",
-          "meaning": "Health — Easy Paragraph (/s/)",
+          "meaning": "Environment — Easy Paragraph (/s/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 5,
           "sound": "s",
           "soundSymbol": "/s/",
           "difficulty": "medium",
           "level": "Medium",
-          "text": "While training for a marathon to boost her fitness, Anna tripped on an uneven pavement and twisted her knee. To reduce the swelling around her joints, she immediately applied an ice pack. Unfortunately, the cold weather also left her with dry coughs and a general feeling of weakness, forcing her to take a break from running.",
+          "text": "Early one morning, fishermen noticed a strange shadow moving beneath the ocean's surface. It turned out to be an endangered sea turtle tangled in floating plastic waste, so the crew cut the ropes free and guided the grateful species back toward safe waters.",
           "audio": "audio/topics/environment/practice-paragraphs/s/p-medium.mp3",
-          "meaning": "Health — Medium Paragraph (/s/)",
+          "meaning": "Environment — Medium Paragraph (/s/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 6,
           "sound": "s",
           "soundSymbol": "/s/",
           "difficulty": "hard",
           "level": "Hard",
-          "text": "Determined to reach peak physical fitness before the autumn marathon, Anna pushed herself through grueling daily workouts until an accidental fall left her with a severely bruised knee. Acting quickly, she wrapped some ice in a towel to reduce inflammation in her sensitive joints. Simultaneously, a sudden drop in temperature triggered irritating dry coughs and a lingering sense of weakness, reminding her that recovery from illness and injury is just as vital as intense training.",
+          "text": "In a remote valley surrounded by tropical forests, farmers struggled with mountains of rotting orange peels creating massive agricultural waste. A young engineer discovered how to turn that discarded fruit into a clean energy source, powering streetlamps across the entire community while preventing habitat loss.",
           "audio": "audio/topics/environment/practice-paragraphs/s/p-hard.mp3",
-          "meaning": "Health — Hard Paragraph (/s/)",
+          "meaning": "Environment — Hard Paragraph (/s/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 7,
           "sound": "t",
           "soundSymbol": "/t/",
           "difficulty": "easy",
           "level": "Easy",
           "text": "Liam wants to save the planet. At home, he turns off lights to save every watt of power. He opens the curtains to use natural sunlight during the day. He knows that extreme heat and long drought are a big threat to animals.",
           "audio": "audio/topics/environment/practice-paragraphs/t/p-easy.mp3",
-          "meaning": "Health — Easy Paragraph (/t/)",
+          "meaning": "Environment — Easy Paragraph (/t/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 8,
           "sound": "t",
           "soundSymbol": "/t/",
           "difficulty": "medium",
           "level": "Medium",
           "text": "Liam is an environmental engineer who designs eco-friendly houses to help protect the planet. His latest project uses large windows to maximize natural sunlight and solar roofs to save every watt of grid electricity. He believes sustainable architecture is essential because rising global heat and severe drought pose a growing threat to human communities.",
           "audio": "audio/topics/environment/practice-paragraphs/t/p-medium.mp3",
-          "meaning": "Health — Medium Paragraph (/t/)",
+          "meaning": "Environment — Medium Paragraph (/t/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 9,
           "sound": "t",
           "soundSymbol": "/t/",
           "difficulty": "hard",
           "level": "Hard",
           "text": "Driven by a passion to protect our planet from ecological collapse, Liam specializes in designing zero-emission buildings for arid regions. By orienting structures to capture natural sunlight without trapping excessive heat, his designs reduce cooling costs and save every watt of energy. This innovation is critical as prolonged drought causes fertile land to turn into desert, creating an existential threat that could drive vulnerable wildlife species to become extinct.",
           "audio": "audio/topics/environment/practice-paragraphs/t/p-hard.mp3",
-          "meaning": "Health — Hard Paragraph (/t/)",
+          "meaning": "Environment — Hard Paragraph (/t/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 10,
           "sound": "v",
           "soundSymbol": "/v/",
           "difficulty": "easy",
           "level": "Easy",
           "text": "Elena works at a big nature reserve. Her job is to help wild animals thrive. Yesterday, she helped remove old fishing nets near a sea cave. She loves working to solve nature's problems.",
           "audio": "audio/topics/environment/practice-paragraphs/v/p-easy.mp3",
-          "meaning": "Health — Easy Paragraph (/v/)",
+          "meaning": "Environment — Easy Paragraph (/v/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 11,
           "sound": "v",
           "soundSymbol": "/v/",
           "difficulty": "medium",
           "level": "Medium",
           "text": "Elena is a dedicated conservationist at a coastal nature reserve. Her main goal is to improve the local habitat so that seals and seabirds can thrive without human interference. Yesterday, after a huge ocean wave washed debris into a rocky cave, she led a team to remove the tangled plastic nets before any animals got trapped.",
           "audio": "audio/topics/environment/practice-paragraphs/v/p-medium.mp3",
-          "meaning": "Health — Medium Paragraph (/v/)",
+          "meaning": "Environment — Medium Paragraph (/v/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 12,
           "sound": "v",
           "soundSymbol": "/v/",
           "difficulty": "hard",
           "level": "Hard",
           "text": "As the head ecologist at a marine nature reserve, Elena constantly searches for innovative ways to solve complex environmental challenges. Because toxic plastics do not dissolve in seawater, she organizes weekly patrols to remove hazardous debris from hidden coves and every coastal cave along the shoreline. Thanks to her tireless efforts to improve water cleanliness and protect food sources, native marine species no longer starve during harsh winters and have begun to thrive once again.",
           "audio": "audio/topics/environment/practice-paragraphs/v/p-hard.mp3",
-          "meaning": "Health — Hard Paragraph (/v/)",
+          "meaning": "Environment — Hard Paragraph (/v/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 13,
           "sound": "k",
           "soundSymbol": "/k/",
           "difficulty": "easy",
           "level": "Easy",
           "text": "David rides his electric bike near a quiet creek. Yesterday, he saw dark smoke coming from an old truck. He also noticed an oil leak near a big rock. He called the local rangers to help.",
           "audio": "audio/topics/environment/practice-paragraphs/k/p-easy.mp3",
-          "meaning": "Health — Easy Paragraph (/k/)",
+          "meaning": "Environment — Easy Paragraph (/k/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 14,
           "sound": "k",
           "soundSymbol": "/k/",
           "difficulty": "medium",
           "level": "Medium",
           "text": "David enjoys cycling on his electric bike along the trail beside Silver Creek. Yesterday afternoon, he spotted a broken-down delivery truck blowing black smoke into the trees. Worse still, an oil leak from the engine was dripping onto a mossy rock near the water, so David immediately reported the hazard.",
           "audio": "audio/topics/environment/practice-paragraphs/k/p-medium.mp3",
-          "meaning": "Health — Medium Paragraph (/k/)",
+          "meaning": "Environment — Medium Paragraph (/k/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 15,
           "sound": "k",
           "soundSymbol": "/k/",
           "difficulty": "hard",
           "level": "Hard",
           "text": "As a volunteer environmental monitor, David regularly patrols the valley below Eagle Peak on his electric bike. Yesterday, while inspecting the water clarity of the local creek, he discovered an abandoned diesel truck emitting thick smoke and suffering from a severe fuel leak. Realizing the toxic liquid was spreading across the river rock and threatening to sink into the gravel bed, he alerted emergency cleanup crews to prevent groundwater contamination.",
           "audio": "audio/topics/environment/practice-paragraphs/k/p-hard.mp3",
-          "meaning": "Health — Hard Paragraph (/k/)",
+          "meaning": "Environment — Hard Paragraph (/k/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 16,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "difficulty": "easy",
           "level": "Easy",
           "text": "Leo lives in a small village near a forest. Every morning, he walks across an old bridge to look at the green foliage. He wants to encourage his neighbors to protect the edge of the woods.",
           "audio": "audio/topics/environment/practice-paragraphs/dz/p-easy.mp3",
-          "meaning": "Health — Easy Paragraph (/dʒ/)",
+          "meaning": "Environment — Easy Paragraph (/dʒ/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 17,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "difficulty": "medium",
           "level": "Medium",
           "text": "Leo lives in a peaceful eco-village located right at the edge of a national forest. Last month, while walking across the wooden bridge over the stream, he noticed an illegal chemical discharge coming from an upstream workshop. Determined to manage the crisis, Leo gathered residents to sign a community pledge to clean up the water.",
           "audio": "audio/topics/environment/practice-paragraphs/dz/p-medium.mp3",
-          "meaning": "Health — Medium Paragraph (/dʒ/)",
+          "meaning": "Environment — Medium Paragraph (/dʒ/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 18,
           "sound": "dʒ",
           "soundSymbol": "/dʒ/",
           "difficulty": "hard",
           "level": "Hard",
           "text": "Growing up in an agricultural village nestled along the edge of a protected woodland, Leo developed a deep respect for environmental stewardship. When a factory upstream began releasing toxic discharge into the river near the historic stone bridge, threatening the dense riverside foliage, he organized a local coalition. Through persistent advocacy, they forced the company to install proper waste storage facilities and successfully encouraged regional leaders to enforce stricter ecological protections.",
           "audio": "audio/topics/environment/practice-paragraphs/dz/p-hard.mp3",
-          "meaning": "Health — Hard Paragraph (/dʒ/)",
+          "meaning": "Environment — Hard Paragraph (/dʒ/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 19,
           "sound": "l",
           "soundSymbol": "/l/",
           "difficulty": "easy",
           "level": "Easy",
           "text": "Sofia lives in a coastal town. She wants a sustainable future for her community. She helps clean up oil on the beach and teaches people about safe trash disposal. She knows that clean water is important for animal survival.",
           "audio": "audio/topics/environment/practice-paragraphs/l/p-easy.mp3",
-          "meaning": "Health — Easy Paragraph (/l/)",
+          "meaning": "Environment — Easy Paragraph (/l/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 20,
           "sound": "l",
           "soundSymbol": "/l/",
           "difficulty": "medium",
           "level": "Medium",
           "text": "Sofia works as an environmental educator in a busy coastal city. She visits local schools to explain how burning coal and fossil fuel harms the planet. She also organizes workshops on proper waste disposal so that fewer plastic bags and chemical containers end up in the town landfill.",
           "audio": "audio/topics/environment/practice-paragraphs/l/p-medium.mp3",
-          "meaning": "Health — Medium Paragraph (/l/)",
+          "meaning": "Environment — Medium Paragraph (/l/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 21,
           "sound": "l",
           "soundSymbol": "/l/",
           "difficulty": "hard",
           "level": "Hard",
           "text": "Dedicated to building a truly sustainable society, Sofia leads a non-profit organization in her coastal region. Her team campaigns against offshore oil drilling and advocates for replacing outdated coal plants with clean, renewable fuel sources. By educating residents on responsible waste disposal and preventing toxic chemical runoff from reaching the local landfill, she helps safeguard the long-term survival of both marine and tropical migratory species.",
           "audio": "audio/topics/environment/practice-paragraphs/l/p-hard.mp3",
-          "meaning": "Health — Hard Paragraph (/l/)",
+          "meaning": "Environment — Hard Paragraph (/l/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 1,
+          "index": 22,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "difficulty": "easy",
           "level": "Easy",
           "text": "Ben walks near a quiet marsh every morning. He likes to hear the waves crash and see fish splash in the water. He helps clear dry brush so fires cannot start. He loves watching green plants flourish.",
           "audio": "audio/topics/environment/practice-paragraphs/sh/p-easy.mp3",
-          "meaning": "Health — Easy Paragraph (/ʃ/)",
+          "meaning": "Environment — Easy Paragraph (/ʃ/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 2,
+          "index": 23,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "difficulty": "medium",
           "level": "Medium",
           "text": "Ben works as a conservation volunteer at a protected coastal marsh. Every morning, as ocean waves crash against the outer dunes, he walks the trails to remove dry brush that could fuel summer wildfires. He also collects plastic bottles that wash ashore, ensuring that native reeds and water birds continue to flourish.",
           "audio": "audio/topics/environment/practice-paragraphs/sh/p-medium.mp3",
-          "meaning": "Health — Medium Paragraph (/ʃ/)",
+          "meaning": "Environment — Medium Paragraph (/ʃ/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         },
         {
-          "index": 3,
+          "index": 24,
           "sound": "ʃ",
           "soundSymbol": "/ʃ/",
           "difficulty": "hard",
           "level": "Hard",
           "text": "As a wetland biologist, Ben is dedicated to preventing fragile coastal ecosystems from beginning to vanish due to urban development. His daily routine involves monitoring how tidal waters nourish the salt marsh, listening to frogs splash in the reeds, and clearing flammable brush so firefighters can easily extinguish any accidental sparks. Through his team's efforts to remove debris that waves crash onto the shore, this vital habitat continues to flourish for future generations.",
           "audio": "audio/topics/environment/practice-paragraphs/sh/p-hard.mp3",
-          "meaning": "Health — Hard Paragraph (/ʃ/)",
+          "meaning": "Environment — Hard Paragraph (/ʃ/)",
           "topic": "environment",
-          "topicName": "Health"
+          "topicName": "Environment"
         }
       ]
     }
@@ -9422,9 +9504,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " web",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Technology",
+            "meaning": "lướt web",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "lướt web"
           },
           {
             "phrase": "organize digital files",
@@ -9432,9 +9515,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " files",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Technology",
+            "meaning": "sắp xếp tệp kỹ thuật số",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "sắp xếp tệp kỹ thuật số"
           },
           {
             "phrase": "sync smart devices",
@@ -9442,9 +9526,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " devices",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Technology",
+            "meaning": "đồng bộ thiết bị thông minh",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "đồng bộ thiết bị thông minh"
           },
           {
             "phrase": "use cloud storage",
@@ -9452,9 +9537,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " storage",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Technology",
+            "meaning": "dùng lưu trữ đám mây",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "dùng lưu trữ đám mây"
           },
           {
             "phrase": "online productivity tools",
@@ -9462,9 +9548,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " tools",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Technology",
+            "meaning": "công cụ năng suất trực tuyến",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "công cụ năng suất trực tuyến"
           }
         ],
         "sentences": [
@@ -9617,9 +9704,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " mouse",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Technology",
+            "meaning": "nhấp chuột",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "nhấp chuột"
           },
           {
             "phrase": "gain access to",
@@ -9627,9 +9715,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " to",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Technology",
+            "meaning": "giành quyền truy cập",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "giành quyền truy cập"
           },
           {
             "phrase": "user-friendly interface",
@@ -9637,9 +9726,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " interface",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Technology",
+            "meaning": "giao diện thân thiện",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "giao diện thân thiện"
           },
           {
             "phrase": "search the database",
@@ -9647,9 +9737,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " database",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Technology",
+            "meaning": "tìm kiếm cơ sở dữ liệu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "tìm kiếm cơ sở dữ liệu"
           },
           {
             "phrase": "wireless connection",
@@ -9657,9 +9748,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " connection",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Technology",
+            "meaning": "kết nối không dây",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "kết nối không dây"
           }
         ],
         "sentences": [
@@ -9812,9 +9904,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " internet",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Technology",
+            "meaning": "lướt mạng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "lướt mạng"
           },
           {
             "phrase": "connect to Wi-Fi",
@@ -9822,9 +9915,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " Wi-Fi",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Technology",
+            "meaning": "kết nối Wi-Fi",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "kết nối Wi-Fi"
           },
           {
             "phrase": "install an update",
@@ -9832,9 +9926,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " update",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Technology",
+            "meaning": "cài đặt bản cập nhật",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "cài đặt bản cập nhật"
           },
           {
             "phrase": "create an account",
@@ -9842,9 +9937,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " account",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Technology",
+            "meaning": "tạo tài khoản",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "tạo tài khoản"
           },
           {
             "phrase": "portable tablet",
@@ -9852,9 +9948,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " tablet",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Technology",
+            "meaning": "máy tính bảng di động",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "máy tính bảng di động"
           }
         ],
         "sentences": [
@@ -10007,9 +10104,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " document",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Technology",
+            "meaning": "lưu tài liệu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "lưu tài liệu"
           },
           {
             "phrase": "hard drive",
@@ -10017,9 +10115,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " drive",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Technology",
+            "meaning": "ổ cứng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "ổ cứng"
           },
           {
             "phrase": "live broadcast",
@@ -10027,9 +10126,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " broadcast",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Technology",
+            "meaning": "phát sóng trực tiếp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "phát sóng trực tiếp"
           },
           {
             "phrase": "receive an alert",
@@ -10037,9 +10137,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " alert",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Technology",
+            "meaning": "nhận cảnh báo",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "nhận cảnh báo"
           },
           {
             "phrase": "digital archive",
@@ -10047,9 +10148,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " archive",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Technology",
+            "meaning": "kho lưu trữ số",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "kho lưu trữ số"
           }
         ],
         "sentences": [
@@ -10202,9 +10304,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " icon",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Technology",
+            "meaning": "nhấp đúp biểu tượng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "nhấp đúp biểu tượng"
           },
           {
             "phrase": "hack into a system",
@@ -10212,9 +10315,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " system",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Technology",
+            "meaning": "xâm nhập hệ thống",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "xâm nhập hệ thống"
           },
           {
             "phrase": "share a link",
@@ -10222,9 +10326,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " link",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Technology",
+            "meaning": "chia sẻ liên kết",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "chia sẻ liên kết"
           },
           {
             "phrase": "wireless network",
@@ -10232,9 +10337,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " network",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Technology",
+            "meaning": "mạng không dây",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "mạng không dây"
           },
           {
             "phrase": "back up files",
@@ -10242,9 +10348,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " files",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Technology",
+            "meaning": "sao lưu tệp tin",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "sao lưu tệp tin"
           }
         ],
         "sentences": [
@@ -10397,9 +10504,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " page",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Technology",
+            "meaning": "trang web",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "trang web"
           },
           {
             "phrase": "high-resolution image",
@@ -10407,9 +10515,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " image",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Technology",
+            "meaning": "hình ảnh độ phân giải cao",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "hình ảnh độ phân giải cao"
           },
           {
             "phrase": "cloud storage",
@@ -10417,9 +10526,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " storage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Technology",
+            "meaning": "lưu trữ đám mây",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "lưu trữ đám mây"
           },
           {
             "phrase": "send a text message",
@@ -10427,9 +10537,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " message",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Technology",
+            "meaning": "gửi tin nhắn văn bản",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "gửi tin nhắn văn bản"
           },
           {
             "phrase": "charge the battery",
@@ -10437,9 +10548,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " battery",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Technology",
+            "meaning": "sạc pin",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "sạc pin"
           }
         ],
         "sentences": [
@@ -10592,9 +10704,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " file",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Technology",
+            "meaning": "đính kèm tệp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "đính kèm tệp"
           },
           {
             "phrase": "essential tool",
@@ -10602,9 +10715,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " tool",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Technology",
+            "meaning": "công cụ thiết yếu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "công cụ thiết yếu"
           },
           {
             "phrase": "install an app",
@@ -10612,9 +10726,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " app",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Technology",
+            "meaning": "cài đặt ứng dụng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "cài đặt ứng dụng"
           },
           {
             "phrase": "send an email",
@@ -10622,9 +10737,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " email",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Technology",
+            "meaning": "gửi thư điện tử",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "gửi thư điện tử"
           },
           {
             "phrase": "digital footprint",
@@ -10632,9 +10748,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " footprint",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Technology",
+            "meaning": "dấu chân kỹ thuật số",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "dấu chân kỹ thuật số"
           }
         ],
         "sentences": [
@@ -10787,9 +10904,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " crash",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Technology",
+            "meaning": "sập hệ thống",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "sập hệ thống"
           },
           {
             "phrase": "USB flash drive",
@@ -10797,9 +10915,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " drive",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Technology",
+            "meaning": "ổ đĩa USB",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "ổ đĩa USB"
           },
           {
             "phrase": "refresh the page",
@@ -10807,9 +10926,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " page",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Technology",
+            "meaning": "tải lại trang",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "tải lại trang"
           },
           {
             "phrase": "publish an article",
@@ -10817,9 +10937,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " article",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Technology",
+            "meaning": "xuất bản bài viết",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "xuất bản bài viết"
           },
           {
             "phrase": "try to phish users",
@@ -10827,9 +10948,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " users",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Technology",
+            "meaning": "tìm cách lừa đảo người dùng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "tìm cách lừa đảo người dùng"
           }
         ],
         "sentences": [
@@ -14090,9 +14212,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " songs",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Music & Sound",
+            "meaning": "nghe các bài hát nổi tiếng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "nghe các bài hát nổi tiếng"
           },
           {
             "phrase": "Release new albums",
@@ -14100,9 +14223,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " albums",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Music & Sound",
+            "meaning": "phát hành album mới",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "phát hành album mới"
           },
           {
             "phrase": "Create beautiful melodies",
@@ -14110,9 +14234,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " melodies",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Music & Sound",
+            "meaning": "tạo ra giai điệu đẹp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "tạo ra giai điệu đẹp"
           },
           {
             "phrase": "Attract music fans",
@@ -14120,9 +14245,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " fans",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Music & Sound",
+            "meaning": "thu hút người hâm mộ nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "thu hút người hâm mộ nhạc"
           },
           {
             "phrase": "Explore different music genres",
@@ -14130,9 +14256,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " genres",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Music & Sound",
+            "meaning": "khám phá nhiều thể loại nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "khám phá nhiều thể loại nhạc"
           }
         ],
         "sentences": [
@@ -14285,9 +14412,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " tracks",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Music & Sound",
+            "meaning": "nghe những bản nhạc mới",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "nghe những bản nhạc mới"
           },
           {
             "phrase": "Follow the rhythm and beats",
@@ -14295,9 +14423,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " beats",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Music & Sound",
+            "meaning": "theo nhịp điệu và phách",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "theo nhịp điệu và phách"
           },
           {
             "phrase": "Read musical notes",
@@ -14305,9 +14434,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " notes",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Music & Sound",
+            "meaning": "đọc nốt nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "đọc nốt nhạc"
           },
           {
             "phrase": "Watch short music clips",
@@ -14315,9 +14445,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " clips",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Music & Sound",
+            "meaning": "xem các đoạn nhạc ngắn",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "xem các đoạn nhạc ngắn"
           },
           {
             "phrase": "Play the bass",
@@ -14325,9 +14456,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " bass",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Music & Sound",
+            "meaning": "chơi đàn bass",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "chơi đàn bass"
           }
         ],
         "sentences": [
@@ -14480,9 +14612,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " concert",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Music & Sound",
+            "meaning": "đi xem hòa nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "đi xem hòa nhạc"
           },
           {
             "phrase": "Support a talented artist",
@@ -14490,9 +14623,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " artist",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Music & Sound",
+            "meaning": "ủng hộ nghệ sĩ tài năng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "ủng hộ nghệ sĩ tài năng"
           },
           {
             "phrase": "Watch a professional guitarist",
@@ -14500,9 +14634,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " guitarist",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Music & Sound",
+            "meaning": "xem nghệ sĩ guitar chuyên nghiệp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "xem nghệ sĩ guitar chuyên nghiệp"
           },
           {
             "phrase": "Create a music playlist",
@@ -14510,9 +14645,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " playlist",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Music & Sound",
+            "meaning": "tạo danh sách phát nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "tạo danh sách phát nhạc"
           },
           {
             "phrase": "Learn a musical instrument",
@@ -14520,9 +14656,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " instrument",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Music & Sound",
+            "meaning": "học chơi nhạc cụ",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "học chơi nhạc cụ"
           }
         ],
         "sentences": [
@@ -14675,9 +14812,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " music",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Music & Sound",
+            "meaning": "thích nghe nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "thích nghe nhạc"
           },
           {
             "phrase": "Watch live performances",
@@ -14685,9 +14823,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " performances",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Music & Sound",
+            "meaning": "xem biểu diễn trực tiếp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "xem biểu diễn trực tiếp"
           },
           {
             "phrase": "Give a great performance",
@@ -14695,9 +14834,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " performance",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Music & Sound",
+            "meaning": "biểu diễn thật tuyệt vời",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "biểu diễn thật tuyệt vời"
           },
           {
             "phrase": "Believe in your musical ability",
@@ -14705,9 +14845,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " ability",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Music & Sound",
+            "meaning": "tin vào khả năng âm nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "tin vào khả năng âm nhạc"
           },
           {
             "phrase": "Improve your singing skills",
@@ -14715,9 +14856,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " skills",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Music & Sound",
+            "meaning": "cải thiện kỹ năng hát",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "cải thiện kỹ năng hát"
           }
         ],
         "sentences": [
@@ -14870,9 +15012,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " music",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Music & Sound",
+            "meaning": "nghe nhạc rock",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "nghe nhạc rock"
           },
           {
             "phrase": "Discover a new music track",
@@ -14880,9 +15023,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " track",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Music & Sound",
+            "meaning": "khám phá bản nhạc mới",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "khám phá bản nhạc mới"
           },
           {
             "phrase": "Enjoy acoustic music",
@@ -14890,9 +15034,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " music",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Music & Sound",
+            "meaning": "thưởng thức nhạc acoustic",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "thưởng thức nhạc acoustic"
           },
           {
             "phrase": "Explore traditional folk music",
@@ -14900,9 +15045,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " music",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Music & Sound",
+            "meaning": "khám phá nhạc dân gian truyền thống",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "khám phá nhạc dân gian truyền thống"
           },
           {
             "phrase": "Choose your favourite music",
@@ -14910,9 +15056,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " music",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Music & Sound",
+            "meaning": "chọn dòng nhạc yêu thích",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "chọn dòng nhạc yêu thích"
           }
         ],
         "sentences": [
@@ -15065,9 +15212,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " stage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Music & Sound",
+            "meaning": "biểu diễn trên sân khấu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "biểu diễn trên sân khấu"
           },
           {
             "phrase": "Create a positive image",
@@ -15075,9 +15223,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " image",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Music & Sound",
+            "meaning": "tạo dựng hình ảnh tích cực",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "tạo dựng hình ảnh tích cực"
           },
           {
             "phrase": "Share a musical message",
@@ -15085,9 +15234,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " message",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Music & Sound",
+            "meaning": "chia sẻ thông điệp âm nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "chia sẻ thông điệp âm nhạc"
           },
           {
             "phrase": "Build a bridge between cultures",
@@ -15095,9 +15245,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " cultures",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Music & Sound",
+            "meaning": "kết nối giữa các nền văn hóa",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "kết nối giữa các nền văn hóa"
           },
           {
             "phrase": "Manage a music event",
@@ -15105,9 +15256,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " event",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Music & Sound",
+            "meaning": "quản lý sự kiện âm nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "quản lý sự kiện âm nhạc"
           }
         ],
         "sentences": [
@@ -15260,9 +15412,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " skills",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Music & Sound",
+            "meaning": "cải thiện kỹ năng thanh nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "cải thiện kỹ năng thanh nhạc"
           },
           {
             "phrase": "Enjoy musical performances",
@@ -15270,9 +15423,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " performances",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Music & Sound",
+            "meaning": "thưởng thức tiết mục âm nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "thưởng thức tiết mục âm nhạc"
           },
           {
             "phrase": "Listen to classical music",
@@ -15280,9 +15434,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " music",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Music & Sound",
+            "meaning": "nghe nhạc cổ điển",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "nghe nhạc cổ điển"
           },
           {
             "phrase": "Attend a music festival",
@@ -15290,9 +15445,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " festival",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Music & Sound",
+            "meaning": "tham dự lễ hội âm nhạc",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "tham dự lễ hội âm nhạc"
           },
           {
             "phrase": "Create instrumental music",
@@ -15300,9 +15456,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " music",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Music & Sound",
+            "meaning": "sáng tác nhạc không lời",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "sáng tác nhạc không lời"
           }
         ],
         "sentences": [
@@ -15455,9 +15612,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " song",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Music & Sound",
+            "meaning": "viết xong một bài hát",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "viết xong một bài hát"
           },
           {
             "phrase": "Polish your singing skills",
@@ -15465,9 +15623,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " skills",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Music & Sound",
+            "meaning": "trau dồi kỹ năng hát",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "trau dồi kỹ năng hát"
           },
           {
             "phrase": "Listen to English songs",
@@ -15475,9 +15634,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " songs",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Music & Sound",
+            "meaning": "nghe bài hát tiếng Anh",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "nghe bài hát tiếng Anh"
           },
           {
             "phrase": "Learn Spanish songs",
@@ -15485,9 +15645,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " songs",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Music & Sound",
+            "meaning": "học bài hát tiếng Tây Ban Nha",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "học bài hát tiếng Tây Ban Nha"
           },
           {
             "phrase": "Enjoy British music",
@@ -15495,9 +15656,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " music",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Music & Sound",
+            "meaning": "thưởng thức âm nhạc Anh",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "thưởng thức âm nhạc Anh"
           }
         ],
         "sentences": [
@@ -18758,9 +18920,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " safely",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Transportation",
+            "meaning": "lái ô tô an toàn",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "lái ô tô an toàn"
           },
           {
             "phrase": "Take long train journeys",
@@ -18768,9 +18931,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " journeys",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Transportation",
+            "meaning": "đi tàu đường dài",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "đi tàu đường dài"
           },
           {
             "phrase": "Improve city roads",
@@ -18778,9 +18942,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " roads",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Transportation",
+            "meaning": "cải thiện đường phố",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "cải thiện đường phố"
           },
           {
             "phrase": "Experienced bus drivers",
@@ -18788,9 +18953,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " drivers",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Transportation",
+            "meaning": "tài xế xe buýt dày dạn",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "tài xế xe buýt dày dạn"
           },
           {
             "phrase": "Plan daily journeys",
@@ -18798,9 +18964,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " journeys",
             "sound": "z",
             "ipa": "/z/",
-            "meaning": "Transportation",
+            "meaning": "lên kế hoạch đi lại hàng ngày",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /z/ clearly in connected speech"
+            "tip": "Pronounce ending sound /z/ clearly in connected speech",
+            "viMeaning": "lên kế hoạch đi lại hàng ngày"
           }
         ],
         "sentences": [
@@ -18953,9 +19120,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " work",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Transportation",
+            "meaning": "đi làm bằng xe buýt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "đi làm bằng xe buýt"
           },
           {
             "phrase": "Buy a monthly bus pass",
@@ -18963,9 +19131,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " pass",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Transportation",
+            "meaning": "mua vé xe buýt tháng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "mua vé xe buýt tháng"
           },
           {
             "phrase": "Follow the railway tracks",
@@ -18973,9 +19142,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " tracks",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Transportation",
+            "meaning": "đi theo đường ray tàu hỏa",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "đi theo đường ray tàu hỏa"
           },
           {
             "phrase": "Get off at the next stop",
@@ -18983,9 +19153,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " stop",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Transportation",
+            "meaning": "xuống ở trạm kế tiếp",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "xuống ở trạm kế tiếp"
           },
           {
             "phrase": "Check the city maps",
@@ -18993,9 +19164,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " maps",
             "sound": "s",
             "ipa": "/s/",
-            "meaning": "Transportation",
+            "meaning": "xem bản đồ thành phố",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /s/ clearly in connected speech"
+            "tip": "Pronounce ending sound /s/ clearly in connected speech",
+            "viMeaning": "xem bản đồ thành phố"
           }
         ],
         "sentences": [
@@ -19148,9 +19320,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " ticket",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Transportation",
+            "meaning": "mua vé tàu hỏa",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "mua vé tàu hỏa"
           },
           {
             "phrase": "Arrive at the airport",
@@ -19158,9 +19331,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " airport",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Transportation",
+            "meaning": "đến sân bay",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "đến sân bay"
           },
           {
             "phrase": "Wear a safety helmet",
@@ -19168,9 +19342,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " helmet",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Transportation",
+            "meaning": "đội mũ bảo hiểm",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "đội mũ bảo hiểm"
           },
           {
             "phrase": "Reserve a comfortable seat",
@@ -19178,9 +19353,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " seat",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Transportation",
+            "meaning": "đặt trước chỗ ngồi thoải mái",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "đặt trước chỗ ngồi thoải mái"
           },
           {
             "phrase": "Use public transport",
@@ -19188,9 +19364,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " transport",
             "sound": "t",
             "ipa": "/t/",
-            "meaning": "Transportation",
+            "meaning": "sử dụng phương tiện công cộng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /t/ clearly in connected speech"
+            "tip": "Pronounce ending sound /t/ clearly in connected speech",
+            "viMeaning": "sử dụng phương tiện công cộng"
           }
         ],
         "sentences": [
@@ -19343,9 +19520,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " carefully",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Transportation",
+            "meaning": "lái xe cẩn thận",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "lái xe cẩn thận"
           },
           {
             "phrase": "Arrive at the station",
@@ -19353,9 +19531,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " station",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Transportation",
+            "meaning": "đến nhà ga",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "đến nhà ga"
           },
           {
             "phrase": "Leave home early",
@@ -19363,9 +19542,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " early",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Transportation",
+            "meaning": "rời nhà sớm",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "rời nhà sớm"
           },
           {
             "phrase": "Move heavy luggage",
@@ -19373,9 +19553,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " luggage",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Transportation",
+            "meaning": "di chuyển hành lý nặng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "di chuyển hành lý nặng"
           },
           {
             "phrase": "Save travel time",
@@ -19383,9 +19564,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " time",
             "sound": "v",
             "ipa": "/v/",
-            "meaning": "Transportation",
+            "meaning": "tiết kiệm thời gian đi lại",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /v/ clearly in connected speech"
+            "tip": "Pronounce ending sound /v/ clearly in connected speech",
+            "viMeaning": "tiết kiệm thời gian đi lại"
           }
         ],
         "sentences": [
@@ -19538,9 +19720,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " truck",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Transportation",
+            "meaning": "lái xe tải lớn",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "lái xe tải lớn"
           },
           {
             "phrase": "Ride a bike to school",
@@ -19548,9 +19731,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " school",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Transportation",
+            "meaning": "đạp xe đi học",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "đạp xe đi học"
           },
           {
             "phrase": "Walk to the bus stop",
@@ -19558,9 +19742,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " stop",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Transportation",
+            "meaning": "đi bộ ra trạm xe buýt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "đi bộ ra trạm xe buýt"
           },
           {
             "phrase": "Check the vehicle condition",
@@ -19568,9 +19753,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " condition",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Transportation",
+            "meaning": "kiểm tra tình trạng xe",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "kiểm tra tình trạng xe"
           },
           {
             "phrase": "Avoid heavy traffic",
@@ -19578,9 +19764,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " traffic",
             "sound": "k",
             "ipa": "/k/",
-            "meaning": "Transportation",
+            "meaning": "tránh kẹt xe",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /k/ clearly in connected speech"
+            "tip": "Pronounce ending sound /k/ clearly in connected speech",
+            "viMeaning": "tránh kẹt xe"
           }
         ],
         "sentences": [
@@ -19733,9 +19920,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " bridge",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Transportation",
+            "meaning": "qua cầu",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "qua cầu"
           },
           {
             "phrase": "Travel in a train carriage",
@@ -19743,9 +19931,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " carriage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Transportation",
+            "meaning": "đi trong toa tàu hỏa",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "đi trong toa tàu hỏa"
           },
           {
             "phrase": "Carry heavy luggage",
@@ -19753,9 +19942,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " luggage",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Transportation",
+            "meaning": "mang hành lý nặng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "mang hành lý nặng"
           },
           {
             "phrase": "Manage traffic effectively",
@@ -19763,9 +19953,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " effectively",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Transportation",
+            "meaning": "điều phối giao thông hiệu quả",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "điều phối giao thông hiệu quả"
           },
           {
             "phrase": "Have knowledge of road safety",
@@ -19773,9 +19964,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " safety",
             "sound": "dʒ",
             "ipa": "/dʒ/",
-            "meaning": "Transportation",
+            "meaning": "hiểu biết về an toàn giao thông",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /dʒ/ clearly in connected speech",
+            "viMeaning": "hiểu biết về an toàn giao thông"
           }
         ],
         "sentences": [
@@ -19928,9 +20120,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " transport",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Transportation",
+            "meaning": "đi bằng phương tiện công cộng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "đi bằng phương tiện công cộng"
           },
           {
             "phrase": "Cycle around the city",
@@ -19938,9 +20131,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " city",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Transportation",
+            "meaning": "đạp xe quanh thành phố",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "đạp xe quanh thành phố"
           },
           {
             "phrase": "Use the rail network",
@@ -19948,9 +20142,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " network",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Transportation",
+            "meaning": "sử dụng mạng lưới đường sắt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "sử dụng mạng lưới đường sắt"
           },
           {
             "phrase": "Take a local bus",
@@ -19958,9 +20153,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " bus",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Transportation",
+            "meaning": "đi xe buýt nội thành",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "đi xe buýt nội thành"
           },
           {
             "phrase": "Wait at the airport terminal",
@@ -19968,9 +20164,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " terminal",
             "sound": "l",
             "ipa": "/l/",
-            "meaning": "Transportation",
+            "meaning": "chờ tại nhà ga sân bay",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /l/ clearly in connected speech"
+            "tip": "Pronounce ending sound /l/ clearly in connected speech",
+            "viMeaning": "chờ tại nhà ga sân bay"
           }
         ],
         "sentences": [
@@ -20123,9 +20320,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " crash",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Transportation",
+            "meaning": "tránh tai nạn nghiêm trọng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "tránh tai nạn nghiêm trọng"
           },
           {
             "phrase": "Travel during rush hour",
@@ -20133,9 +20331,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " hour",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Transportation",
+            "meaning": "di chuyển vào giờ cao điểm",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "di chuyển vào giờ cao điểm"
           },
           {
             "phrase": "Pay for tickets in cash",
@@ -20143,9 +20342,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " cash",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Transportation",
+            "meaning": "trả tiền vé bằng tiền mặt",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "trả tiền vé bằng tiền mặt"
           },
           {
             "phrase": "Push a broken bicycle",
@@ -20153,9 +20353,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " bicycle",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Transportation",
+            "meaning": "dắt chiếc xe đạp hỏng",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "dắt chiếc xe đạp hỏng"
           },
           {
             "phrase": "Finish the journey safely",
@@ -20163,9 +20364,10 @@ const SPEAKIE_TOPICS_CATALOG = {
             "target": " safely",
             "sound": "ʃ",
             "ipa": "/ʃ/",
-            "meaning": "Transportation",
+            "meaning": "hoàn thành chuyến đi an toàn",
             "cefr": "B1",
-            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech"
+            "tip": "Pronounce ending sound /ʃ/ clearly in connected speech",
+            "viMeaning": "hoàn thành chuyến đi an toàn"
           }
         ],
         "sentences": [

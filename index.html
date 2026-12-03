@@ -2868,8 +2868,9 @@
       border-radius: 14px;
       padding: 0.65rem 0.95rem;
       box-shadow: 0 14px 28px -4px rgba(37, 99, 235, 0.28), 0 6px 12px -2px rgba(0, 0, 0, 0.08);
-      min-width: 140px;
-      max-width: 230px;
+      width: max-content;
+      min-width: 155px;
+      max-width: 280px;
       text-align: center;
       pointer-events: none;
       opacity: 0;
@@ -2892,13 +2893,20 @@
       display: flex;
       align-items: center;
       justify-content: center;
+      flex-wrap: nowrap;
       gap: 0.5rem;
       margin-bottom: 0.35rem;
     }
-    .bubble-pop-ipa {
+    .bubble-pop-ipa,
+    .bubble-ipa-badge,
+    .word-popover-bubble .ipa,
+    .speaKie-bubble-popover .ipa {
       font-size: 0.925rem;
       color: #2563eb;
       font-weight: 800;
+      white-space: nowrap !important;
+      word-break: keep-all !important;
+      flex-shrink: 0;
     }
     .bubble-pop-meaning {
       font-size: 0.85rem;
@@ -3822,7 +3830,7 @@
                 <span style="font-weight:900; font-size:0.9rem; color:#1e3a8a;">📚 Select Learning Topic:</span>
                 <div style="display:flex; flex-wrap:wrap; gap:0.45rem;" id="globalTopicSelectorBar">
                   <button type="button" class="speakie-topic-pill active" data-topic-id="daily-routine" onclick="selectCurriculumTopic('daily-routine')" style="padding:0.32rem 0.85rem; border-radius:999px; font-size:0.8rem; font-weight:800; cursor:pointer; border:1.5px solid #2563eb; background:#2563eb; color:#ffffff;">☀️ Topic 1: Daily Routine</button>
-                  <button type="button" class="speakie-topic-pill" data-topic-id="environment" onclick="selectCurriculumTopic('environment')" style="padding:0.32rem 0.85rem; border-radius:999px; font-size:0.8rem; font-weight:800; cursor:pointer; border:1.5px solid #bfdbfe; background:#ffffff; color:#1e3a8a;">❤️ Topic 2: Health</button>
+                  <button type="button" class="speakie-topic-pill" data-topic-id="environment" onclick="selectCurriculumTopic('environment')" style="padding:0.32rem 0.85rem; border-radius:999px; font-size:0.8rem; font-weight:800; cursor:pointer; border:1.5px solid #bfdbfe; background:#ffffff; color:#1e3a8a;">🌱 Topic 2: Environment</button>
                   <button type="button" class="speakie-topic-pill" data-topic-id="technology" onclick="selectCurriculumTopic('technology')" style="padding:0.32rem 0.85rem; border-radius:999px; font-size:0.8rem; font-weight:800; cursor:pointer; border:1.5px solid #bfdbfe; background:#ffffff; color:#1e3a8a;">💻 Topic 3: Technology</button>
                   <button type="button" class="speakie-topic-pill" data-topic-id="music-sound" onclick="selectCurriculumTopic('music-sound')" style="padding:0.32rem 0.85rem; border-radius:999px; font-size:0.8rem; font-weight:800; cursor:pointer; border:1.5px solid #bfdbfe; background:#ffffff; color:#1e3a8a;">🎵 Topic 4: Music &amp; Sound</button>
                   <button type="button" class="speakie-topic-pill" data-topic-id="transportation" onclick="selectCurriculumTopic('transportation')" style="padding:0.32rem 0.85rem; border-radius:999px; font-size:0.8rem; font-weight:800; cursor:pointer; border:1.5px solid #bfdbfe; background:#ffffff; color:#1e3a8a;">🚆 Topic 5: Transportation</button>
@@ -4100,7 +4108,7 @@
                   <!-- Hidden transparent select overlay for 100% native picker support without duplicate arrow -->
                   <select id="wordTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer;">
                     <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
-                    <option value="environment">❤️ Topic 2: Health</option>
+                    <option value="environment">🌱 Topic 2: Environment</option>
                     <option value="technology">💻 Topic 3: Technology</option>
                     <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
                     <option value="transportation">🚆 Topic 5: Transportation</option>
@@ -4259,7 +4267,7 @@
                   <!-- Hidden transparent select overlay for 100% native picker support without duplicate arrow -->
                   <select id="phraseTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="position:absolute; inset:0; width:100%; height:100%; opacity:0; cursor:pointer;">
                     <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
-                    <option value="environment">❤️ Topic 2: Health</option>
+                    <option value="environment">🌱 Topic 2: Environment</option>
                     <option value="technology">💻 Topic 3: Technology</option>
                     <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
                     <option value="transportation">🚆 Topic 5: Transportation</option>
@@ -4302,6 +4310,9 @@
                 <div class="display-word-huge" id="bigPhraseDisplay" style="overflow:visible; font-size:2.35rem; line-height:1.75;" onclick="playPhraseWithHighlight()" title="Click to hear full phrase, or hover each word for CEFR, IPA & Vietnamese meaning">
                   <span id="phraseLead"></span><span class="final-sound-spark" id="finalSoundPhraseTarget"></span>
                 </div>
+
+                <!-- Full Vietnamese Meaning of the Phrase -->
+                <div id="phraseViMeaningDisplay" style="font-size:1.05rem; color:#475569; font-weight:700; margin-top:0.55rem; margin-bottom:0.2rem; padding:0.28rem 0.95rem; background:#f8fafc; border-radius:999px; border:1px solid #e2e8f0; display:inline-block;"></div>
 
                 <div class="word-hover-hint">💡 Hover over individual words to view CEFR Level, IPA &amp; Vietnamese meaning</div>
               </div>
@@ -4370,7 +4381,7 @@
                 <!-- Topic Select for Sentences -->
                 <select id="sentenceTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="padding:0.35rem 0.85rem; border-radius:var(--radius-full); border:1.5px solid var(--card-border); background:var(--card-bg); color:var(--text-main); font-weight:800; font-family:inherit; font-size:0.85rem;">
                   <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
-                  <option value="environment">❤️ Topic 2: Health</option>
+                  <option value="environment">🌱 Topic 2: Environment</option>
                   <option value="technology">💻 Topic 3: Technology</option>
                   <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
                   <option value="transportation">🚆 Topic 5: Transportation</option>
@@ -4468,7 +4479,7 @@
                 <!-- Topic Select for Paragraphs -->
                 <select id="shadowTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="padding:0.42rem 0.95rem; border-radius:var(--radius-full); border:1.5px solid var(--card-border); background:var(--card-bg); color:var(--text-main); font-weight:800; font-family:inherit; font-size:0.875rem;">
                   <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
-                  <option value="environment">❤️ Topic 2: Health</option>
+                  <option value="environment">🌱 Topic 2: Environment</option>
                   <option value="technology">💻 Topic 3: Technology</option>
                   <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
                   <option value="transportation">🚆 Topic 5: Transportation</option>
@@ -4580,7 +4591,7 @@
       <div style="display:flex; align-items:center; gap:0.5rem;">
         <select id="practiceTopicSelect" class="speakie-topic-select" onchange="selectCurriculumTopic(this.value)" style="background:#eff6ff; border:1.5px solid #bfdbfe; padding:0.45rem 0.95rem; border-radius:var(--radius-full); font-weight:800; font-size:0.85rem; color:#1d4ed8; font-family:inherit; cursor:pointer;">
           <option value="daily-routine" selected>☀️ Topic 1: Daily Routine</option>
-          <option value="environment">❤️ Topic 2: Health</option>
+          <option value="environment">🌱 Topic 2: Environment</option>
           <option value="technology">💻 Topic 3: Technology</option>
           <option value="music-sound">🎵 Topic 4: Music &amp; Sound</option>
           <option value="transportation">🚆 Topic 5: Transportation</option>
@@ -5210,9 +5221,9 @@
 
   <!-- TRAVEL & TOURISM UNIFIED 8 SOUNDS CURRICULUM & PRACTICE LAB CONTROLLER -->
   <script src="scroll-lock.js?v=20261203_flex2"></script>
-  <script src="word-dict-vi.js?v=20261203_v1"></script>
-  <script src="travel-curriculum-data.js?v=20261203_sync"></script>
-  <script src="practice-lab.js?v=20261203_tooltip"></script>
+  <script src="word-dict-vi.js?v=20261203_env2"></script>
+  <script src="travel-curriculum-data.js?v=20261203_env2"></script>
+  <script src="practice-lab.js?v=20261203_env2"></script>
   <script src="ocean-pool.js?v=20261203_flex2"></script>
   <script src="review-engine.js?v=20261201_rev5topics"></script>
 
@@ -8519,8 +8530,9 @@ function matchWordEndingForSound(token, targetSound) {
     if (voicedSExceptions.has(clean)) return null;
     if (/ce$/i.test(token)) m = token.match(/ce$/i);
     else if (/ss$/i.test(token)) m = token.match(/ss$/i);
-    else if (/se$/i.test(token) && /(?:house|mouse|case|base|chase|lease|crease|pose|mise|chase|cense|sense|tense|dense|course|source|force|horse|nurse|purse|worse|verse|else|pulse|false|loose|goose|moose)$/i.test(clean)) m = token.match(/se$/i);
-    else if (/[ptkf]s$/i.test(token) || /^(?:this|bus|us|yes|plus|gas|focus|campus|status|virus|bonus|minus|basis|crisis|thesis|analysis|diagnosis|emphasis|its)$/i.test(clean)) m = token.match(/s$/i);
+    else if (/se$/i.test(token) && /(?:house|mouse|case|base|chase|lease|crease|pose|mise|cense|sense|tense|dense|course|source|force|horse|nurse|purse|worse|verse|else|pulse|false|loose|goose|moose)$/i.test(clean)) m = token.match(/se$/i);
+    else if (/[ptkf]s$/i.test(token) || /^(?:this|bus|us|yes|plus|gas|focus|campus|status|virus|bonus|minus|basis|crisis|thesis|analysis|diagnosis|emphasis|its|species)$/i.test(clean)) m = token.match(/s$/i);
+    else if (/^(?:waste|wastewater|coast)$/i.test(clean)) m = token.match(/st(?:e)?$/i);
     else if (/x$/i.test(token)) m = token.match(/x$/i);
   } else if (targetSound === 't') {
     if (/th$/i.test(token)) return null;
@@ -9306,6 +9318,21 @@ function renderCurrentPhraseCard() {
   const phraseDisplay = document.getElementById('bigPhraseDisplay');
   if (phraseDisplay) {
     phraseDisplay.innerHTML = renderInteractiveText(pObj.phrase, currentSoundKey);
+  }
+
+  // Full Vietnamese meaning of the entire phrase
+  const phraseViEl = document.getElementById('phraseViMeaningDisplay');
+  if (phraseViEl) {
+    const topicNames = /^(Daily Routine|Health|Environment|Technology|Music & Sound|Transportation)$/i;
+    const viText = (pObj.viMeaning && !topicNames.test(pObj.viMeaning))
+      ? pObj.viMeaning
+      : ((pObj.meaning && !topicNames.test(pObj.meaning)) ? pObj.meaning : '');
+    if (viText) {
+      phraseViEl.textContent = viText;
+      phraseViEl.style.display = 'inline-block';
+    } else {
+      phraseViEl.style.display = 'none';
+    }
   }
 
   resetAudioButtons('phrase');

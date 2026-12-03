@@ -255,8 +255,10 @@ function renderCurrentPracticeCard() {
     `;
   } else if (currentPracticeStep === 'phrases') {
     stepBadgeText = `LEVEL 2: PHRASES (${currentPracticeStepIndex + 1} / ${items.length})`;
+    const pVi = item.viMeaning || (item.meaning && !/^(Daily Routine|Health|Environment|Technology|Music & Sound|Transportation)$/i.test(item.meaning) ? item.meaning : '');
     subInfoHTML = `
-      <div style="margin-top:0.75rem; font-size:1.05rem; color:#475569; font-weight:700; line-height:1.5;">
+      ${pVi ? `<div style="margin-top:0.55rem; font-size:1.02rem; color:#334155; font-weight:700;">🇻🇳 ${pVi}</div>` : ''}
+      <div style="margin-top:0.45rem; font-size:0.92rem; color:#64748b; font-weight:700; line-height:1.5;">
         💡 Topic context: <span style="color:#0f172a;">${activeTopicTitle}</span>
       </div>
     `;
