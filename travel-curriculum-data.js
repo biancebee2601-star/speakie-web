@@ -4905,22 +4905,21 @@ const SPEAKIE_TOPICS_CATALOG = {
         ],
         "paragraphs": [
           {
-            "level": "easy",
-            "text": "Last weekend, my friends and I visited a big park. We saw many tall trees and clear rivers. There were colorful birds in the leaves. We picked up plastic bottles to keep the area clean for the animals.",
-            "translation": "Environment — Sound /z/ (Easy Level)",
-            "audio": "audio/topics/environment/paragraphs/z/p-easy.mp3"
-          },
-          {
-            "level": "medium",
-            "text": "Tom and his classmates decide to create a beautiful garden behind their school. They plant small trees, colorful flowers, and vegetables. Every afternoon, they water the plants and remove fallen leaves. After a few weeks, many birds and butterflies visit their garden.",
-            "translation": "Environment — Sound /z/ (Medium Level)",
-            "audio": "audio/topics/environment/paragraphs/z/p-medium.mp3"
-          },
-          {
-            "level": "hard",
-            "text": "A group of young environmental activists launches a campaign to protect marine life. During their first activity, they discover plastic waste along the beaches and notice that several sea animals are affected by pollution. They organize cleanup events, encourage local businesses to reduce plastic products, and share useful information about protecting the oceans. Their efforts inspire more communities to take responsibility for the environment.",
-            "translation": "Environment — Sound /z/ (Hard Level)",
-            "audio": "audio/topics/environment/paragraphs/z/p-hard.mp3"
+            "easy": {
+              "text": "Last weekend, my friends and I visited a big park. We saw many tall trees and clear rivers. There were colorful birds in the leaves. We picked up plastic bottles to keep the area clean for the animals.",
+              "translation": "Environment — Sound /z/ (Easy Level)",
+              "audio": "audio/topics/environment/paragraphs/z/p-easy.mp3"
+            },
+            "medium": {
+              "text": "Tom and his classmates decide to create a beautiful garden behind their school. They plant small trees, colorful flowers, and vegetables. Every afternoon, they water the plants and remove fallen leaves. After a few weeks, many birds and butterflies visit their garden.",
+              "translation": "Environment — Sound /z/ (Medium Level)",
+              "audio": "audio/topics/environment/paragraphs/z/p-medium.mp3"
+            },
+            "hard": {
+              "text": "A group of young environmental activists launches a campaign to protect marine life. During their first activity, they discover plastic waste along the beaches and notice that several sea animals are affected by pollution. They organize cleanup events, encourage local businesses to reduce plastic products, and share useful information about protecting the oceans. Their efforts inspire more communities to take responsibility for the environment.",
+              "translation": "Environment — Sound /z/ (Hard Level)",
+              "audio": "audio/topics/environment/paragraphs/z/p-hard.mp3"
+            }
           }
         ]
       },
@@ -5106,22 +5105,21 @@ const SPEAKIE_TOPICS_CATALOG = {
         ],
         "paragraphs": [
           {
-            "level": "easy",
-            "text": "Uncle Sam built a tiny shed out of old green glass bottles. When the sun shines through the walls, the grass outside glows like emeralds, and everyone in the village wants to reduce their rubbish to build one too.",
-            "translation": "Environment — Sound /s/ (Easy Level)",
-            "audio": "audio/topics/environment/paragraphs/s/p-easy.mp3"
-          },
-          {
-            "level": "medium",
-            "text": "While filming polar bears on Arctic ice, a camera crew spotted a shiny metal capsule frozen deep inside a glacier. When they melted the ice, they found a letter from 1920 warning future generations to reduce factory gas before the frozen sea disappeared.",
-            "translation": "Environment — Sound /s/ (Medium Level)",
-            "audio": "audio/topics/environment/paragraphs/s/p-medium.mp3"
-          },
-          {
-            "level": "hard",
-            "text": "Tired of noisy petrol lawnmowers burning gas every Sunday morning, a neighborhood held a funny competition to see who could reduce yard pollution best. The winner was Mrs. Gable, who borrowed two hungry goats to trim her tall grass while she sipped lemonade from a recycled glass jar.",
-            "translation": "Environment — Sound /s/ (Hard Level)",
-            "audio": "audio/topics/environment/paragraphs/s/p-hard.mp3"
+            "easy": {
+              "text": "Uncle Sam built a tiny shed out of old green glass bottles. When the sun shines through the walls, the grass outside glows like emeralds, and everyone in the village wants to reduce their rubbish to build one too.",
+              "translation": "Environment — Sound /s/ (Easy Level)",
+              "audio": "audio/topics/environment/paragraphs/s/p-easy.mp3"
+            },
+            "medium": {
+              "text": "While filming polar bears on Arctic ice, a camera crew spotted a shiny metal capsule frozen deep inside a glacier. When they melted the ice, they found a letter from 1920 warning future generations to reduce factory gas before the frozen sea disappeared.",
+              "translation": "Environment — Sound /s/ (Medium Level)",
+              "audio": "audio/topics/environment/paragraphs/s/p-medium.mp3"
+            },
+            "hard": {
+              "text": "Tired of noisy petrol lawnmowers burning gas every Sunday morning, a neighborhood held a funny competition to see who could reduce yard pollution best. The winner was Mrs. Gable, who borrowed two hungry goats to trim her tall grass while she sipped lemonade from a recycled glass jar.",
+              "translation": "Environment — Sound /s/ (Hard Level)",
+              "audio": "audio/topics/environment/paragraphs/s/p-hard.mp3"
+            }
           }
         ]
       },
