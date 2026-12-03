@@ -233,20 +233,24 @@ function renderCurrentPracticeCard() {
     : null;
   const targetText = (activeSentVariant ? activeSentVariant.text : (item.word || item.phrase || item.text || '')).trim();
 
-  // Format chữ cái âm cuối in đậm và gạch chân chuẩn
-  const highlightedContent = formatEndingSoundInText(targetText, currentPracticeSound);
+  // Format từng từ với ending sound nổi bật + word-level hover tooltip (CEFR + IPA + nghĩa tiếng Việt)
+  const highlightedContent = (typeof window.renderInteractiveText === 'function')
+    ? window.renderInteractiveText(targetText, currentPracticeSound)
+    : formatEndingSoundInText(targetText, currentPracticeSound);
 
   let stepBadgeText = '';
   let subInfoHTML = '';
   let isPeerCheckEligible = (currentPracticeStep === 'sentences' || currentPracticeStep === 'paragraphs');
 
   if (currentPracticeStep === 'words') {
+    const wInfo = (typeof window.lookupWordInfo === 'function') ? window.lookupWordInfo(targetText, item) : item;
+    const wCefr = (wInfo.cefr || item.level || 'B1').toUpperCase();
     stepBadgeText = `LEVEL 1: SINGLE WORDS (${currentPracticeStepIndex + 1} / ${items.length})`;
     subInfoHTML = `
       <div style="display:flex; align-items:center; gap:0.75rem; flex-wrap:wrap; margin-top:0.75rem;">
-        <span class="ipa" style="font-size:1.25rem; font-weight:800; color:#2563eb;">${item.ipa}</span>
-        <span class="cefr-badge cefr-${(item.level || 'B1').toLowerCase()}">${item.level || 'B1'}</span>
-        <span style="font-size:1rem; color:#475569; font-weight:700;">• ${activeTopicTitle}</span>
+        <span class="ipa" style="font-size:1.25rem; font-weight:800; color:#2563eb;">${wInfo.ipa || item.ipa}</span>
+        <span class="cefr-badge cefr-${wCefr.toLowerCase()}">${wCefr}</span>
+        <span style="font-size:1rem; color:#1e293b; font-weight:700;">• ${wInfo.meaning || activeTopicTitle}</span>
       </div>
     `;
   } else if (currentPracticeStep === 'phrases') {
@@ -308,10 +312,11 @@ function renderCurrentPracticeCard() {
     </div>
 
     <!-- Presentation Area -->
-    <div style="background:#ffffff; border:2px solid #e2e8f0; border-radius:var(--radius-xl); padding:1.75rem; margin-bottom:1.25rem; box-shadow:0 4px 16px rgba(0,0,0,0.03);">
-      <div style="font-size:${currentPracticeStep === 'words' ? '2.5rem' : (currentPracticeStep === 'phrases' ? '1.9rem' : (currentPracticeStep === 'sentences' ? '1.45rem' : '1.2rem'))}; font-weight:800; color:#1e293b; line-height:${currentPracticeStep === 'paragraphs' ? '1.9' : '1.5'};">
+    <div style="background:#ffffff; border:2px solid #e2e8f0; border-radius:var(--radius-xl); padding:1.75rem; margin-bottom:1.25rem; box-shadow:0 4px 16px rgba(0,0,0,0.03); overflow:visible; position:relative;">
+      <div style="font-size:${currentPracticeStep === 'words' ? '2.5rem' : (currentPracticeStep === 'phrases' ? '1.9rem' : (currentPracticeStep === 'sentences' ? '1.45rem' : '1.2rem'))}; font-weight:800; color:#1e293b; line-height:${currentPracticeStep === 'paragraphs' ? '2.1' : '1.75'}; overflow:visible;">
         ${highlightedContent}
       </div>
+      <div class="word-hover-hint" style="margin-top:0.55rem; font-size:0.78rem; color:#64748b; font-weight:700;">💡 Hover over individual words to view CEFR Level, IPA &amp; Vietnamese meaning</div>
       ${subInfoHTML}
     </div>
 
