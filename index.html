@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
   <title>SpeaKie - Speak it till you make it ♡</title>
   
   <!-- Google Fonts: Nunito for cute rounded friendly typography & Noto Sans for standard IPA -->
@@ -8813,7 +8814,47 @@ function speakText(text, options = {}, onEndCallback = null) {
     }
   };
 
-  speakNativeSpeech(cleanText, options, finish);
+  // Phát âm trực tiếp bằng Audio MP3 TTS (Google TTS no-referrer -> Youdao US -> Web Speech API fallback)
+  // Bảo đảm 100% Word & Phrase luôn phát ra tiếng rõ ràng trên Chrome (kể cả khi speechSynthesis của OS bị kẹt)
+  const rate = (typeof options.rate === 'number' && options.rate > 0) ? options.rate : 0.9;
+  const audioSources = [
+    `https://translate.google.com/translate_tts?ie=UTF-8&client=tw-ob&tl=en&q=${encodeURIComponent(cleanText)}`,
+    `https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(cleanText)}&type=2`
+  ];
+
+  const tryAudioSource = (idx) => {
+    if (finished || window._currentPlayingAudioKey !== cleanText) return;
+    if (idx >= audioSources.length) {
+      speakNativeSpeech(cleanText, options, finish);
+      return;
+    }
+    try {
+      const a = new Audio();
+      activeNaturalAudio = a;
+      a.volume = 1.0;
+      a.playbackRate = Math.min(1.25, Math.max(0.75, rate));
+      let advanced = false;
+      const advance = () => {
+        if (advanced || finished || window._currentPlayingAudioKey !== cleanText) return;
+        advanced = true;
+        try { a.pause(); } catch (e) {}
+        tryAudioSource(idx + 1);
+      };
+      a.onended = () => {
+        if (!advanced) finish();
+      };
+      a.onerror = advance;
+      a.src = audioSources[idx];
+      const p = a.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch(advance);
+      }
+    } catch (e) {
+      tryAudioSource(idx + 1);
+    }
+  };
+
+  tryAudioSource(0);
 }
 window.speakText = speakText;
 
