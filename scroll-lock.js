@@ -41,9 +41,9 @@
       }
 
       /* 3. Modal / Popup / Dialog Content Containers: 85dvh + smooth inner scroll + contain */
-      .cute-modal-window,
-      .cute-modal-card,
-      .auth-modal-card,
+      .cute-modal-window:not(.modal-flex-shell),
+      .cute-modal-card:not(.modal-flex-shell),
+      .auth-modal-card:not(.modal-flex-shell),
       .sk-dialog-card {
         max-height: 85vh !important;
         max-height: 85dvh !important;
@@ -53,12 +53,43 @@
         touch-action: pan-y;
       }
 
+      /* 3b. 3-Part Flexbox Modals (Fixed Header + Scrollable Middle Body + Fixed Footer) */
+      .modal-flex-shell {
+        display: flex !important;
+        flex-direction: column !important;
+        max-height: 85vh !important;
+        max-height: 85dvh !important;
+        overflow: hidden !important;
+        overscroll-behavior: none !important;
+      }
+      .modal-flex-header,
+      .modal-flex-footer {
+        flex-shrink: 0 !important;
+      }
+      .modal-flex-body {
+        flex: 1 1 0% !important;
+        min-height: 0 !important;
+        overflow-y: auto !important;
+        overscroll-behavior: contain !important;
+        -webkit-overflow-scrolling: touch;
+        touch-action: pan-y;
+      }
+      /* Prevent flex children inside scrollable column bodies from ever squishing & clipping */
+      .modal-flex-body > *,
+      #learningHistoryContainer > *,
+      #achFeedbackHistoryList > *,
+      #selectPeerFriendsList > * {
+        flex-shrink: 0 !important;
+      }
+
       /* 4. Nested Scrollable Regions inside Flex Modals & Expandable Dropdowns */
       #learningHistoryContainer,
       #achievementsModal [style*="overflow-y:auto"],
       #achievementsModal [style*="overflow-y: auto"],
+      #selectPeerFriendsList,
       .fb-search-dropdown-menu,
       [data-scroll-contain] {
+        min-height: 0;
         overscroll-behavior: contain !important;
         -webkit-overflow-scrolling: touch;
         touch-action: pan-y;
