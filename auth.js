@@ -307,6 +307,92 @@ async function signInWithGitHub(opts = {}) {
 }
 
 /**
+ * 4b. ĐĂNG NHẬP TÀI KHOẢN TESTER (Supabase Email/Password Auth + Đồng bộ profiles)
+ * Cho phép nhập tên đăng nhập ngắn (vd: "examiner" -> "examiner.speakie@gmail.com") hoặc email đầy đủ.
+ */
+async function signInAsTester(username, password) {
+  const cleanUser = String(username || '').trim().toLowerCase();
+  const cleanPass = String(password || '');
+  if (!cleanUser || !cleanPass) {
+    return { success: false, message: 'Vui lòng nhập đầy đủ Tên đăng nhập và Mật khẩu.' };
+  }
+
+  if (typeof initSupabase === 'function' && !supabaseClient) {
+    supabaseClient = initSupabase();
+  }
+  if (!supabaseClient) {
+    return { success: false, message: 'Không thể kết nối máy chủ Supabase. Vui lòng thử lại.' };
+  }
+
+  // Ánh xạ tên đăng nhập tester (vd: "examiner") sang email Supabase Auth tương ứng
+  const email = cleanUser.includes('@') ? cleanUser : `${cleanUser}.speakie@gmail.com`;
+
+  try {
+    // Xóa phiên cục bộ cũ nếu có
+    try { await supabaseClient.auth.signOut({ scope: 'local' }); } catch (e) {}
+
+    const { data, error } = await supabaseClient.auth.signInWithPassword({
+      email: email,
+      password: cleanPass
+    });
+
+    if (error || !data?.user) {
+      const msg = (error?.message || '').toLowerCase();
+      if (msg.includes('email not confirmed')) {
+        return { success: false, message: 'Tài khoản Tester chưa được xác nhận trên Supabase Auth.' };
+      }
+      return { success: false, message: 'Sai tên đăng nhập hoặc mật khẩu Tester. Vui lòng kiểm tra lại!' };
+    }
+
+    const supaUser = data.user;
+    const nick = (supaUser.user_metadata?.nickname || cleanUser.split('@')[0] || 'examiner').trim();
+    const nickLower = nick.toLowerCase();
+    const displayName = supaUser.user_metadata?.full_name || `${nick.charAt(0).toUpperCase() + nick.slice(1)} (Tester)`;
+
+    // Đồng bộ hồ sơ vào bảng public.profiles trên Supabase
+    try {
+      await supabaseClient.from('profiles').upsert({
+        id: supaUser.id,
+        nickname: nick,
+        nickname_lower: nickLower,
+        full_name: displayName,
+        email: supaUser.email,
+        avatar_url: supaUser.user_metadata?.avatar_url || null,
+        updated_at: new Date().toISOString()
+      }, { onConflict: 'id' });
+    } catch (profErr) {
+      console.warn('Tester profile upsert warning:', profErr);
+    }
+
+    const cachedUser = {
+      id: supaUser.id,
+      uid: supaUser.id,
+      email: supaUser.email,
+      displayName: displayName,
+      photoURL: supaUser.user_metadata?.avatar_url || null,
+      nickname: nick,
+      nicknameLower: nickLower,
+      role: 'tester',
+      user_metadata: supaUser.user_metadata || { nickname: nick, full_name: displayName }
+    };
+
+    localStorage.setItem(`speaKie_nick_${supaUser.id}`, nick);
+    localStorage.setItem('speaKie_current_nickname', nick);
+    localStorage.setItem('speaKie_user', JSON.stringify(cachedUser));
+
+    return {
+      success: true,
+      user: cachedUser,
+      needsNickname: false
+    };
+  } catch (err) {
+    console.error('Tester login exception:', err);
+    return { success: false, message: err.message || 'Đăng nhập Tester thất bại. Vui lòng thử lại.' };
+  }
+}
+window.signInAsTester = signInAsTester;
+
+/**
  * Chế độ kiểm thử GitHub Auth nhanh (Mock mode khi chưa bật GitHub OAuth trên Supabase)
  */
 async function handleMockGitHubSignIn() {
