@@ -22221,11 +22221,11 @@ const SPEAKIE_TOPICS_CATALOG = {
           "sound": "z",
           "soundSymbol": "/z/",
           "theme": "Bicycles",
-          "text": "Although private cars provide flexibility and comfort, their increasing use creates several challenges for urban transportation. Large numbers of cars contribute to traffic congestion, air pollution, and a shortage of parking spaces. Therefore, cities should improve public transportation systems and encourage people to consider alternative ways of traveling.",
+          "text": "Bicycles are popular vehicles.",
           "audio": "audio/topics/transportation/practice-sentences/z/g1-easy.mp3",
           "levels": {
             "easy": {
-              "text": "Although private cars provide flexibility and comfort, their increasing use creates several challenges for urban transportation. Large numbers of cars contribute to traffic congestion, air pollution, and a shortage of parking spaces. Therefore, cities should improve public transportation systems and encourage people to consider alternative ways of traveling.",
+              "text": "Bicycles are popular vehicles.",
               "audio": "audio/topics/transportation/practice-sentences/z/g1-easy.mp3"
             },
             "medium": {
